@@ -1,0 +1,2 @@
+Dataset,Model,Total_Images,Correct_Predictions,Incorrect_Predictions,Exact_Word_Accuracy,CER,WER
+RxHandBD,PaddleOCR,1115,177,938,15.87,44.66,86.18
