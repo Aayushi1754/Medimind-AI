@@ -1,0 +1,4835 @@
+ID,Image_File,Report_Type,Date,Hemoglobin,WBC,Platelets,Glucose,RBC,Hematocrit,MCV,MCH,MCHC,Blood_Group,Fasting_Glucose,Post_Meal_Glucose,HbA1c,Random_Glucose,Total_Cholesterol,HDL_Cholesterol,LDL_Cholesterol,Triglycerides,VLDL_Cholesterol,TSH,T3,T4,SGOT_AST,SGPT_ALT,Bilirubin_Total,Alkaline_Phosphatase,Creatinine,Urea,Uric_Acid,BUN,Urine_Color,Urine_pH,Urine_Specific_Gravity,Urine_Protein,Urine_Glucose,Urine_Pus_Cells,Urine_RBC,Average_Blood_Glucose,Vitamin_D,Vitamin_B12,Folate,Sodium,Potassium,Chloride,Bicarbonate,PT,INR,APTT,Troponin,CK_MB,CRP,Rapid_Test_Name,Rapid_Test_Result,Rapid_Test_Titre,Serum_Iron,Ferritin,TIBC,Doctor_Name,Medicine_1_Name,Medicine_2_Name,Medicine_3_Name,Ground_Truth_Text
+P001,reports/report_001.png,Blood Glucose,11/09/2025,,,,,,,,,,,108,187,5.4,215,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P001
+Date: 11/09/2025
+Blood Glucose Profile
+Fasting Glucose: 108 mg/dL
+Post Meal Glucose: 187 mg/dL
+HbA1c: 5.4 %
+Random Glucose: 215 mg/dL"
+P002,reports/report_002.png,Rapid Test (Malaria/Dengue/Typhoid),25/10/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Malaria (MP),Positive,,,,,,,,,"LABORATORY REPORT
+Patient ID: P002
+Date: 25/10/2026
+Rapid Diagnostic Test
+Test: Malaria (MP)
+Result: Positive"
+P003,reports/report_003.png,Blood Glucose,04/05/2025,,,,,,,,,,,101,184,5.1,191,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P003
+Date: 04/05/2025
+Blood Glucose Profile
+Fasting Glucose: 101 mg/dL
+Post Meal Glucose: 184 mg/dL
+HbA1c: 5.1 %
+Random Glucose: 191 mg/dL"
+P004,reports/report_004.png,Liver Function Test,12/06/2026,,,,,,,,,,,,,,,,,,,,,,,40,11,0.85,55,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P004
+Date: 12/06/2026
+Liver Function Test
+SGOT (AST): 40 U/L
+SGPT (ALT): 11 U/L
+Bilirubin Total: 0.85 mg/dL
+Alkaline Phosphatase: 55 U/L"
+P005,reports/report_005.png,Vitamin Panel,18/05/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,73.8,801,7.3,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P005
+Date: 18/05/2026
+Vitamin Panel
+Vitamin D (25-OH): 73.8 ng/mL
+Vitamin B12: 801 pg/mL
+Folate: 7.3 ng/mL"
+P006,reports/report_006.png,Iron Studies,23/06/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,71,228,399,,,,,"LABORATORY REPORT
+Patient ID: P006
+Date: 23/06/2026
+Iron Studies
+Serum Iron: 71 ug/dL
+Ferritin: 228 ng/mL
+TIBC: 399 ug/dL"
+P007,reports/report_007.png,Vitamin Panel,16/02/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,67.5,824,15.3,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P007
+Date: 16/02/2026
+Vitamin Panel
+Vitamin D (25-OH): 67.5 ng/mL
+Vitamin B12: 824 pg/mL
+Folate: 15.3 ng/mL"
+P008,reports/report_008.png,Urine Routine,17/05/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Straw Colored,6.5,1.025,Nil,Nil,1,0,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P008
+Date: 17/05/2026
+Urine Routine & Microscopy
+Color: Straw Colored
+pH: 6.5
+Specific Gravity: 1.025
+Protein: Nil
+Glucose: Nil
+Pus Cells: 1 /hpf
+RBC: 0 /hpf"
+P009,reports/report_009.png,Iron Studies,02/12/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,114,264,286,,,,,"LABORATORY REPORT
+Patient ID: P009
+Date: 02/12/2025
+Iron Studies
+Serum Iron: 114 ug/dL
+Ferritin: 264 ng/mL
+TIBC: 286 ug/dL"
+P010,reports/report_010.png,HbA1c / Diabetic Panel,08/02/2026,,,,,,,,,,,,,5.6,,,,,,,,,,,,,,,,,,,,,,,,,114,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P010
+Date: 08/02/2026
+HbA1c / Diabetic Panel
+HbA1c: 5.6 %
+Average Blood Glucose: 114 mg/dL"
+P011,reports/report_011.png,Vitamin Panel,09/09/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,45.4,872,10.0,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P011
+Date: 09/09/2026
+Vitamin Panel
+Vitamin D (25-OH): 45.4 ng/mL
+Vitamin B12: 872 pg/mL
+Folate: 10.0 ng/mL"
+P012,reports/report_012.png,HbA1c / Diabetic Panel,26/07/2026,,,,,,,,,,,,,8.9,,,,,,,,,,,,,,,,,,,,,,,,,208,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P012
+Date: 26/07/2026
+HbA1c / Diabetic Panel
+HbA1c: 8.9 %
+Average Blood Glucose: 208 mg/dL"
+P013,reports/report_013.png,CBC,02/03/2026,16.4,6948,391568,82,4.72,44.9,91.8,32.4,35.4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P013
+Date: 02/03/2026
+Complete Blood Count
+Hemoglobin: 16.4 g/dL
+WBC: 6948 /uL
+Platelets: 391568 /uL
+Glucose: 82 mg/dL
+RBC: 4.72 million/uL
+Hematocrit: 44.9 %
+MCV: 91.8 fL
+MCH: 32.4 pg
+MCHC: 35.4 g/dL"
+P014,reports/report_014.png,Coagulation Profile,02/05/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,13.0,1.03,32.2,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P014
+Date: 02/05/2026
+Coagulation Profile
+Prothrombin Time (PT): 13.0 sec
+INR: 1.03
+APTT: 32.2 sec"
+P015,reports/report_015.png,Vitamin Panel,09/08/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,72.1,700,16.2,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P015
+Date: 09/08/2025
+Vitamin Panel
+Vitamin D (25-OH): 72.1 ng/mL
+Vitamin B12: 700 pg/mL
+Folate: 16.2 ng/mL"
+P016,reports/report_016.png,Coagulation Profile,09/08/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,20.2,2.03,45.6,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P016
+Date: 09/08/2026
+Coagulation Profile
+Prothrombin Time (PT): 20.2 sec
+INR: 2.03
+APTT: 45.6 sec"
+P017,reports/report_017.png,CBC,03/01/2026,16.5,4680,309942,82,4.7,46.2,98.3,33.6,34.7,AB-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P017
+Date: 03/01/2026
+Complete Blood Count
+Hemoglobin: 16.5 g/dL
+WBC: 4680 /uL
+Platelets: 309942 /uL
+Glucose: 82 mg/dL
+RBC: 4.7 million/uL
+Hematocrit: 46.2 %
+MCV: 98.3 fL
+MCH: 33.6 pg
+MCHC: 34.7 g/dL
+Blood Group: AB-"
+P018,reports/report_018.png,Lipid Profile,01/06/2026,,,,,,,,,,,,,,,148,57,93,115,23,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P018
+Date: 01/06/2026
+Lipid Profile
+Total Cholesterol: 148 mg/dL
+HDL Cholesterol: 57 mg/dL
+LDL Cholesterol: 93 mg/dL
+Triglycerides: 115 mg/dL
+VLDL Cholesterol: 23 mg/dL"
+P019,reports/report_019.png,Electrolyte Panel,05/10/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,130,5.7,91,19,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P019
+Date: 05/10/2026
+Electrolyte Panel
+Sodium (Na+): 130 mmol/L
+Potassium (K+): 5.7 mmol/L
+Chloride (Cl-): 91 mmol/L
+Bicarbonate (HCO3-): 19 mmol/L"
+P020,reports/report_020.png,Liver Function Test,17/07/2026,,,,,,,,,,,,,,,,,,,,,,,20,31,0.21,57,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P020
+Date: 17/07/2026
+Liver Function Test
+SGOT (AST): 20 U/L
+SGPT (ALT): 31 U/L
+Bilirubin Total: 0.21 mg/dL
+Alkaline Phosphatase: 57 U/L"
+P021,reports/report_021.png,Urine Routine,03/01/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Pale Yellow,5.1,1.017,Nil,Nil,2,1,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P021
+Date: 03/01/2026
+Urine Routine & Microscopy
+Color: Pale Yellow
+pH: 5.1
+Specific Gravity: 1.017
+Protein: Nil
+Glucose: Nil
+Pus Cells: 2 /hpf
+RBC: 1 /hpf"
+P022,reports/report_022.png,Kidney Function Test,04/08/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,1.16,16,5.3,10,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P022
+Date: 04/08/2026
+Kidney Function Test
+Creatinine: 1.16 mg/dL
+Urea: 16 mg/dL
+Uric Acid: 5.3 mg/dL
+BUN: 10 mg/dL"
+P023,reports/report_023.png,Urine Routine,20/06/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Pale Yellow,6.6,1.006,Nil,Nil,1,0,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P023
+Date: 20/06/2026
+Urine Routine & Microscopy
+Color: Pale Yellow
+pH: 6.6
+Specific Gravity: 1.006
+Protein: Nil
+Glucose: Nil
+Pus Cells: 1 /hpf
+RBC: 0 /hpf"
+P024,reports/report_024.png,Coagulation Profile,18/01/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,12.6,1.05,31.8,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P024
+Date: 18/01/2026
+Coagulation Profile
+Prothrombin Time (PT): 12.6 sec
+INR: 1.05
+APTT: 31.8 sec"
+P025,reports/report_025.png,CBC,05/11/2025,14.5,5128,192045,112,5.65,43.9,89.5,28.7,31.4,AB+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P025
+Date: 05/11/2025
+Complete Blood Count
+Hemoglobin: 14.5 g/dL
+WBC: 5128 /uL
+Platelets: 192045 /uL
+Glucose: 112 mg/dL
+RBC: 5.65 million/uL
+Hematocrit: 43.9 %
+MCV: 89.5 fL
+MCH: 28.7 pg
+MCHC: 31.4 g/dL
+Blood Group: AB+"
+P026,reports/report_026.png,Lipid Profile,12/03/2026,,,,,,,,,,,,,,,189,66,118,91,18,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P026
+Date: 12/03/2026
+Lipid Profile
+Total Cholesterol: 189 mg/dL
+HDL Cholesterol: 66 mg/dL
+LDL Cholesterol: 118 mg/dL
+Triglycerides: 91 mg/dL
+VLDL Cholesterol: 18 mg/dL"
+P027,reports/report_027.png,HbA1c / Diabetic Panel,06/06/2026,,,,,,,,,,,,,5.4,,,,,,,,,,,,,,,,,,,,,,,,,108,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P027
+Date: 06/06/2026
+HbA1c / Diabetic Panel
+HbA1c: 5.4 %
+Average Blood Glucose: 108 mg/dL"
+P028,reports/report_028.png,Vitamin Panel,26/05/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,41.6,305,15.3,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P028
+Date: 26/05/2025
+Vitamin Panel
+Vitamin D (25-OH): 41.6 ng/mL
+Vitamin B12: 305 pg/mL
+Folate: 15.3 ng/mL"
+P029,reports/report_029.png,Coagulation Profile,11/07/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,11.9,0.95,30.6,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P029
+Date: 11/07/2025
+Coagulation Profile
+Prothrombin Time (PT): 11.9 sec
+INR: 0.95
+APTT: 30.6 sec"
+P030,reports/report_030.png,Electrolyte Panel,26/09/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,131,5.9,96,19,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P030
+Date: 26/09/2025
+Electrolyte Panel
+Sodium (Na+): 131 mmol/L
+Potassium (K+): 5.9 mmol/L
+Chloride (Cl-): 96 mmol/L
+Bicarbonate (HCO3-): 19 mmol/L"
+P031,reports/report_031.png,Cardiac Markers,07/10/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.02,7,0.7,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P031
+Date: 07/10/2026
+Cardiac Markers
+Troponin I: 0.02 ng/mL
+CK-MB: 7 U/L
+CRP: 0.7 mg/L"
+P032,reports/report_032.png,Liver Function Test,04/07/2025,,,,,,,,,,,,,,,,,,,,,,,52,90,2.89,197,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P032
+Date: 04/07/2025
+Liver Function Test
+SGOT (AST): 52 U/L
+SGPT (ALT): 90 U/L
+Bilirubin Total: 2.89 mg/dL
+Alkaline Phosphatase: 197 U/L"
+P033,reports/report_033.png,Coagulation Profile,21/02/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,20.9,1.88,43.3,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P033
+Date: 21/02/2026
+Coagulation Profile
+Prothrombin Time (PT): 20.9 sec
+INR: 1.88
+APTT: 43.3 sec"
+P034,reports/report_034.png,Liver Function Test,09/02/2025,,,,,,,,,,,,,,,,,,,,,,,24,33,1.07,51,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P034
+Date: 09/02/2025
+Liver Function Test
+SGOT (AST): 24 U/L
+SGPT (ALT): 33 U/L
+Bilirubin Total: 1.07 mg/dL
+Alkaline Phosphatase: 51 U/L"
+P035,reports/report_035.png,Blood Glucose,08/01/2026,,,,,,,,,,,202,277,7.8,179,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P035
+Date: 08/01/2026
+Blood Glucose Profile
+Fasting Glucose: 202 mg/dL
+Post Meal Glucose: 277 mg/dL
+HbA1c: 7.8 %
+Random Glucose: 179 mg/dL"
+P036,reports/report_036.png,Kidney Function Test,25/08/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,0.82,18,5.3,13,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P036
+Date: 25/08/2025
+Kidney Function Test
+Creatinine: 0.82 mg/dL
+Urea: 18 mg/dL
+Uric Acid: 5.3 mg/dL
+BUN: 13 mg/dL"
+P037,reports/report_037.png,Coagulation Profile,04/11/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,12.7,1.18,28.9,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P037
+Date: 04/11/2026
+Coagulation Profile
+Prothrombin Time (PT): 12.7 sec
+INR: 1.18
+APTT: 28.9 sec"
+P038,reports/report_038.png,Iron Studies,12/01/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,96,193,324,,,,,"LABORATORY REPORT
+Patient ID: P038
+Date: 12/01/2026
+Iron Studies
+Serum Iron: 96 ug/dL
+Ferritin: 193 ng/mL
+TIBC: 324 ug/dL"
+P039,reports/report_039.png,Cardiac Markers,25/02/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.01,3,3.2,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P039
+Date: 25/02/2026
+Cardiac Markers
+Troponin I: 0.01 ng/mL
+CK-MB: 3 U/L
+CRP: 3.2 mg/L"
+P040,reports/report_040.png,Kidney Function Test,07/09/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,0.68,31,3.9,7,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P040
+Date: 07/09/2025
+Kidney Function Test
+Creatinine: 0.68 mg/dL
+Urea: 31 mg/dL
+Uric Acid: 3.9 mg/dL
+BUN: 7 mg/dL"
+P041,reports/report_041.png,Lipid Profile,17/06/2026,,,,,,,,,,,,,,,284,30,162,286,57,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P041
+Date: 17/06/2026
+Lipid Profile
+Total Cholesterol: 284 mg/dL
+HDL Cholesterol: 30 mg/dL
+LDL Cholesterol: 162 mg/dL
+Triglycerides: 286 mg/dL
+VLDL Cholesterol: 57 mg/dL"
+P042,reports/report_042.png,Urine Routine,13/04/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Yellow,5.6,1.006,Nil,Nil,3,1,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P042
+Date: 13/04/2026
+Urine Routine & Microscopy
+Color: Yellow
+pH: 5.6
+Specific Gravity: 1.006
+Protein: Nil
+Glucose: Nil
+Pus Cells: 3 /hpf
+RBC: 1 /hpf"
+P043,reports/report_043.png,Rapid Test (Malaria/Dengue/Typhoid),05/04/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Malaria (MP),Negative,,,,,,,,,"LABORATORY REPORT
+Patient ID: P043
+Date: 05/04/2025
+Rapid Diagnostic Test
+Test: Malaria (MP)
+Result: Negative"
+P044,reports/report_044.png,HbA1c / Diabetic Panel,14/05/2026,,,,,,,,,,,,,8.3,,,,,,,,,,,,,,,,,,,,,,,,,191,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P044
+Date: 14/05/2026
+HbA1c / Diabetic Panel
+HbA1c: 8.3 %
+Average Blood Glucose: 191 mg/dL"
+P045,reports/report_045.png,Blood Glucose,27/03/2025,,,,,,,,,,,102,158,5.2,171,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P045
+Date: 27/03/2025
+Blood Glucose Profile
+Fasting Glucose: 102 mg/dL
+Post Meal Glucose: 158 mg/dL
+HbA1c: 5.2 %
+Random Glucose: 171 mg/dL"
+P046,reports/report_046.png,CBC,22/01/2025,16.7,9563,283331,79,5.78,49.1,88.8,33.8,36.2,B-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P046
+Date: 22/01/2025
+Complete Blood Count
+Hemoglobin: 16.7 g/dL
+WBC: 9563 /uL
+Platelets: 283331 /uL
+Glucose: 79 mg/dL
+RBC: 5.78 million/uL
+Hematocrit: 49.1 %
+MCV: 88.8 fL
+MCH: 33.8 pg
+MCHC: 36.2 g/dL
+Blood Group: B-"
+P047,reports/report_047.png,Vitamin Panel,27/05/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,48.7,680,11.9,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P047
+Date: 27/05/2026
+Vitamin Panel
+Vitamin D (25-OH): 48.7 ng/mL
+Vitamin B12: 680 pg/mL
+Folate: 11.9 ng/mL"
+P048,reports/report_048.png,Vitamin Panel,26/08/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,14.9,139,2.2,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P048
+Date: 26/08/2026
+Vitamin Panel
+Vitamin D (25-OH): 14.9 ng/mL
+Vitamin B12: 139 pg/mL
+Folate: 2.2 ng/mL"
+P049,reports/report_049.png,CBC,12/09/2026,15.1,4689,228390,93,5.17,42.7,97.3,25.9,36.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P049
+Date: 12/09/2026
+Complete Blood Count
+Hemoglobin: 15.1 g/dL
+WBC: 4689 /uL
+Platelets: 228390 /uL
+Glucose: 93 mg/dL
+RBC: 5.17 million/uL
+Hematocrit: 42.7 %
+MCV: 97.3 fL
+MCH: 25.9 pg
+MCHC: 36.0 g/dL"
+P050,reports/report_050.png,Thyroid Profile,28/12/2026,,,,,,,,,,,,,,,,,,,,4.32,1.26,11.7,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P050
+Date: 28/12/2026
+Thyroid Profile
+TSH: 4.32 uIU/mL
+T3: 1.26 ng/mL
+T4: 11.7 ug/dL"
+P051,reports/report_051.png,Vitamin Panel,26/11/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,35.2,355,13.3,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P051
+Date: 26/11/2025
+Vitamin Panel
+Vitamin D (25-OH): 35.2 ng/mL
+Vitamin B12: 355 pg/mL
+Folate: 13.3 ng/mL"
+P052,reports/report_052.png,Kidney Function Test,18/05/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,2.11,57,7.6,31,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P052
+Date: 18/05/2026
+Kidney Function Test
+Creatinine: 2.11 mg/dL
+Urea: 57 mg/dL
+Uric Acid: 7.6 mg/dL
+BUN: 31 mg/dL"
+P053,reports/report_053.png,Liver Function Test,18/05/2026,,,,,,,,,,,,,,,,,,,,,,,94,69,3.45,311,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P053
+Date: 18/05/2026
+Liver Function Test
+SGOT (AST): 94 U/L
+SGPT (ALT): 69 U/L
+Bilirubin Total: 3.45 mg/dL
+Alkaline Phosphatase: 311 U/L"
+P054,reports/report_054.png,CBC,28/10/2026,13.7,10327,386487,104,4.57,45.2,82.8,29.9,31.9,A-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P054
+Date: 28/10/2026
+Complete Blood Count
+Hemoglobin: 13.7 g/dL
+WBC: 10327 /uL
+Platelets: 386487 /uL
+Glucose: 104 mg/dL
+RBC: 4.57 million/uL
+Hematocrit: 45.2 %
+MCV: 82.8 fL
+MCH: 29.9 pg
+MCHC: 31.9 g/dL
+Blood Group: A-"
+P055,reports/report_055.png,Vitamin Panel,22/12/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,33.2,519,6.0,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P055
+Date: 22/12/2025
+Vitamin Panel
+Vitamin D (25-OH): 33.2 ng/mL
+Vitamin B12: 519 pg/mL
+Folate: 6.0 ng/mL"
+P056,reports/report_056.png,Lipid Profile,20/10/2025,,,,,,,,,,,,,,,251,35,146,198,40,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P056
+Date: 20/10/2025
+Lipid Profile
+Total Cholesterol: 251 mg/dL
+HDL Cholesterol: 35 mg/dL
+LDL Cholesterol: 146 mg/dL
+Triglycerides: 198 mg/dL
+VLDL Cholesterol: 40 mg/dL"
+P057,reports/report_057.png,Urine Routine,09/10/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dark Yellow,6.4,1.017,Nil,Nil,1,1,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P057
+Date: 09/10/2026
+Urine Routine & Microscopy
+Color: Dark Yellow
+pH: 6.4
+Specific Gravity: 1.017
+Protein: Nil
+Glucose: Nil
+Pus Cells: 1 /hpf
+RBC: 1 /hpf"
+P058,reports/report_058.png,Coagulation Profile,27/08/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,20.5,1.61,46.4,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P058
+Date: 27/08/2026
+Coagulation Profile
+Prothrombin Time (PT): 20.5 sec
+INR: 1.61
+APTT: 46.4 sec"
+P059,reports/report_059.png,Liver Function Test,09/11/2025,,,,,,,,,,,,,,,,,,,,,,,100,109,2.54,232,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P059
+Date: 09/11/2025
+Liver Function Test
+SGOT (AST): 100 U/L
+SGPT (ALT): 109 U/L
+Bilirubin Total: 2.54 mg/dL
+Alkaline Phosphatase: 232 U/L"
+P060,reports/report_060.png,Prescription,24/11/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dr. Reddy,Losartan 50 mg - Once daily - 1 month,Paracetamol 650 mg - Thrice daily - 10 days,,"PRESCRIPTION
+Patient ID: P060
+Date: 24/11/2026
+Prescription
+Doctor: Dr. Reddy
+Medicine 1: Losartan 50 mg - Once daily - 1 month
+Medicine 2: Paracetamol 650 mg - Thrice daily - 10 days"
+P061,reports/report_061.png,Iron Studies,26/10/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,39,9,465,,,,,"LABORATORY REPORT
+Patient ID: P061
+Date: 26/10/2026
+Iron Studies
+Serum Iron: 39 ug/dL
+Ferritin: 9 ng/mL
+TIBC: 465 ug/dL"
+P062,reports/report_062.png,Liver Function Test,11/02/2026,,,,,,,,,,,,,,,,,,,,,,,101,78,1.62,310,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P062
+Date: 11/02/2026
+Liver Function Test
+SGOT (AST): 101 U/L
+SGPT (ALT): 78 U/L
+Bilirubin Total: 1.62 mg/dL
+Alkaline Phosphatase: 310 U/L"
+P063,reports/report_063.png,Liver Function Test,08/06/2025,,,,,,,,,,,,,,,,,,,,,,,15,24,0.46,102,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P063
+Date: 08/06/2025
+Liver Function Test
+SGOT (AST): 15 U/L
+SGPT (ALT): 24 U/L
+Bilirubin Total: 0.46 mg/dL
+Alkaline Phosphatase: 102 U/L"
+P064,reports/report_064.png,Coagulation Profile,13/07/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,11.8,1.02,26.0,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P064
+Date: 13/07/2025
+Coagulation Profile
+Prothrombin Time (PT): 11.8 sec
+INR: 1.02
+APTT: 26.0 sec"
+P065,reports/report_065.png,Rapid Test (Malaria/Dengue/Typhoid),16/11/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dengue NS1,Negative,,,,,,,,,"LABORATORY REPORT
+Patient ID: P065
+Date: 16/11/2025
+Rapid Diagnostic Test
+Test: Dengue NS1
+Result: Negative"
+P066,reports/report_066.png,Kidney Function Test,02/07/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,2.07,61,7.5,40,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P066
+Date: 02/07/2025
+Kidney Function Test
+Creatinine: 2.07 mg/dL
+Urea: 61 mg/dL
+Uric Acid: 7.5 mg/dL
+BUN: 40 mg/dL"
+P067,reports/report_067.png,Coagulation Profile,20/07/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,12.2,0.9,32.6,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P067
+Date: 20/07/2026
+Coagulation Profile
+Prothrombin Time (PT): 12.2 sec
+INR: 0.9
+APTT: 32.6 sec"
+P068,reports/report_068.png,Coagulation Profile,04/11/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,12.9,1.14,30.1,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P068
+Date: 04/11/2026
+Coagulation Profile
+Prothrombin Time (PT): 12.9 sec
+INR: 1.14
+APTT: 30.1 sec"
+P069,reports/report_069.png,Electrolyte Panel,21/06/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,138,4.4,97,22,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P069
+Date: 21/06/2025
+Electrolyte Panel
+Sodium (Na+): 138 mmol/L
+Potassium (K+): 4.4 mmol/L
+Chloride (Cl-): 97 mmol/L
+Bicarbonate (HCO3-): 22 mmol/L"
+P070,reports/report_070.png,Lipid Profile,11/04/2026,,,,,,,,,,,,,,,231,32,145,286,57,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P070
+Date: 11/04/2026
+Lipid Profile
+Total Cholesterol: 231 mg/dL
+HDL Cholesterol: 32 mg/dL
+LDL Cholesterol: 145 mg/dL
+Triglycerides: 286 mg/dL
+VLDL Cholesterol: 57 mg/dL"
+P071,reports/report_071.png,Cardiac Markers,17/11/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.288,56,9.4,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P071
+Date: 17/11/2025
+Cardiac Markers
+Troponin I: 0.288 ng/mL
+CK-MB: 56 U/L
+CRP: 9.4 mg/L"
+P072,reports/report_072.png,Vitamin Panel,24/09/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,75.5,883,12.3,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P072
+Date: 24/09/2025
+Vitamin Panel
+Vitamin D (25-OH): 75.5 ng/mL
+Vitamin B12: 883 pg/mL
+Folate: 12.3 ng/mL"
+P073,reports/report_073.png,Kidney Function Test,12/06/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,2.46,61,7.3,37,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P073
+Date: 12/06/2026
+Kidney Function Test
+Creatinine: 2.46 mg/dL
+Urea: 61 mg/dL
+Uric Acid: 7.3 mg/dL
+BUN: 37 mg/dL"
+P074,reports/report_074.png,Lipid Profile,01/08/2026,,,,,,,,,,,,,,,269,31,163,250,50,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P074
+Date: 01/08/2026
+Lipid Profile
+Total Cholesterol: 269 mg/dL
+HDL Cholesterol: 31 mg/dL
+LDL Cholesterol: 163 mg/dL
+Triglycerides: 250 mg/dL
+VLDL Cholesterol: 50 mg/dL"
+P075,reports/report_075.png,Vitamin Panel,27/12/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,14.4,172,2.7,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P075
+Date: 27/12/2026
+Vitamin Panel
+Vitamin D (25-OH): 14.4 ng/mL
+Vitamin B12: 172 pg/mL
+Folate: 2.7 ng/mL"
+P076,reports/report_076.png,Cardiac Markers,24/11/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.018,19,5.8,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P076
+Date: 24/11/2026
+Cardiac Markers
+Troponin I: 0.018 ng/mL
+CK-MB: 19 U/L
+CRP: 5.8 mg/L"
+P077,reports/report_077.png,Electrolyte Panel,11/08/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,140,3.8,105,28,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P077
+Date: 11/08/2026
+Electrolyte Panel
+Sodium (Na+): 140 mmol/L
+Potassium (K+): 3.8 mmol/L
+Chloride (Cl-): 105 mmol/L
+Bicarbonate (HCO3-): 28 mmol/L"
+P078,reports/report_078.png,Rapid Test (Malaria/Dengue/Typhoid),06/05/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Typhoid (Widal),Positive,1:320,,,,,,,,"LABORATORY REPORT
+Patient ID: P078
+Date: 06/05/2026
+Rapid Diagnostic Test
+Test: Typhoid (Widal)
+Result: Positive
+Titre: 1:320"
+P079,reports/report_079.png,Thyroid Profile,01/08/2025,,,,,,,,,,,,,,,,,,,,8.8,0.63,4.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P079
+Date: 01/08/2025
+Thyroid Profile
+TSH: 8.8 uIU/mL
+T3: 0.63 ng/mL
+T4: 4.0 ug/dL"
+P080,reports/report_080.png,Rapid Test (Malaria/Dengue/Typhoid),28/05/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Malaria (MP),Negative,,,,,,,,,"LABORATORY REPORT
+Patient ID: P080
+Date: 28/05/2026
+Rapid Diagnostic Test
+Test: Malaria (MP)
+Result: Negative"
+P081,reports/report_081.png,Iron Studies,28/06/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,110,296,388,,,,,"LABORATORY REPORT
+Patient ID: P081
+Date: 28/06/2026
+Iron Studies
+Serum Iron: 110 ug/dL
+Ferritin: 296 ng/mL
+TIBC: 388 ug/dL"
+P082,reports/report_082.png,Thyroid Profile,05/10/2025,,,,,,,,,,,,,,,,,,,,0.94,1.78,9.6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P082
+Date: 05/10/2025
+Thyroid Profile
+TSH: 0.94 uIU/mL
+T3: 1.78 ng/mL
+T4: 9.6 ug/dL"
+P083,reports/report_083.png,CBC,26/11/2025,9.5,5140,130410,203,3.62,35.7,83.0,25.5,32.0,B+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P083
+Date: 26/11/2025
+Complete Blood Count
+Hemoglobin: 9.5 g/dL
+WBC: 5140 /uL
+Platelets: 130410 /uL
+Glucose: 203 mg/dL
+RBC: 3.62 million/uL
+Hematocrit: 35.7 %
+MCV: 83.0 fL
+MCH: 25.5 pg
+MCHC: 32.0 g/dL
+Blood Group: B+"
+P084,reports/report_084.png,Urine Routine,21/10/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Pale Yellow,5.9,1.018,Nil,Nil,0,1,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P084
+Date: 21/10/2026
+Urine Routine & Microscopy
+Color: Pale Yellow
+pH: 5.9
+Specific Gravity: 1.018
+Protein: Nil
+Glucose: Nil
+Pus Cells: 0 /hpf
+RBC: 1 /hpf"
+P085,reports/report_085.png,Coagulation Profile,24/07/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,11.4,1.05,29.7,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P085
+Date: 24/07/2025
+Coagulation Profile
+Prothrombin Time (PT): 11.4 sec
+INR: 1.05
+APTT: 29.7 sec"
+P086,reports/report_086.png,CBC,04/06/2026,12.1,8122,200155,75,4.98,44.3,100.5,26.5,32.2,O-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P086
+Date: 04/06/2026
+Complete Blood Count
+Hemoglobin: 12.1 g/dL
+WBC: 8122 /uL
+Platelets: 200155 /uL
+Glucose: 75 mg/dL
+RBC: 4.98 million/uL
+Hematocrit: 44.3 %
+MCV: 100.5 fL
+MCH: 26.5 pg
+MCHC: 32.2 g/dL
+Blood Group: O-"
+P087,reports/report_087.png,Thyroid Profile,12/03/2026,,,,,,,,,,,,,,,,,,,,2.28,1.24,6.5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P087
+Date: 12/03/2026
+Thyroid Profile
+TSH: 2.28 uIU/mL
+T3: 1.24 ng/mL
+T4: 6.5 ug/dL"
+P088,reports/report_088.png,Liver Function Test,21/12/2026,,,,,,,,,,,,,,,,,,,,,,,38,12,0.99,71,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P088
+Date: 21/12/2026
+Liver Function Test
+SGOT (AST): 38 U/L
+SGPT (ALT): 12 U/L
+Bilirubin Total: 0.99 mg/dL
+Alkaline Phosphatase: 71 U/L"
+P089,reports/report_089.png,Cardiac Markers,07/02/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.02,8,0.8,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P089
+Date: 07/02/2025
+Cardiac Markers
+Troponin I: 0.02 ng/mL
+CK-MB: 8 U/L
+CRP: 0.8 mg/L"
+P090,reports/report_090.png,Thyroid Profile,21/07/2025,,,,,,,,,,,,,,,,,,,,4.36,1.31,8.8,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P090
+Date: 21/07/2025
+Thyroid Profile
+TSH: 4.36 uIU/mL
+T3: 1.31 ng/mL
+T4: 8.8 ug/dL"
+P091,reports/report_091.png,Lipid Profile,21/11/2026,,,,,,,,,,,,,,,256,34,140,302,60,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P091
+Date: 21/11/2026
+Lipid Profile
+Total Cholesterol: 256 mg/dL
+HDL Cholesterol: 34 mg/dL
+LDL Cholesterol: 140 mg/dL
+Triglycerides: 302 mg/dL
+VLDL Cholesterol: 60 mg/dL"
+P092,reports/report_092.png,Vitamin Panel,15/05/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,36.9,357,10.8,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P092
+Date: 15/05/2026
+Vitamin Panel
+Vitamin D (25-OH): 36.9 ng/mL
+Vitamin B12: 357 pg/mL
+Folate: 10.8 ng/mL"
+P093,reports/report_093.png,Kidney Function Test,15/07/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,1.07,22,5.8,17,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P093
+Date: 15/07/2025
+Kidney Function Test
+Creatinine: 1.07 mg/dL
+Urea: 22 mg/dL
+Uric Acid: 5.8 mg/dL
+BUN: 17 mg/dL"
+P094,reports/report_094.png,Blood Glucose,15/08/2026,,,,,,,,,,,103,176,5.8,160,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P094
+Date: 15/08/2026
+Blood Glucose Profile
+Fasting Glucose: 103 mg/dL
+Post Meal Glucose: 176 mg/dL
+HbA1c: 5.8 %
+Random Glucose: 160 mg/dL"
+P095,reports/report_095.png,Liver Function Test,02/02/2025,,,,,,,,,,,,,,,,,,,,,,,102,117,1.54,315,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P095
+Date: 02/02/2025
+Liver Function Test
+SGOT (AST): 102 U/L
+SGPT (ALT): 117 U/L
+Bilirubin Total: 1.54 mg/dL
+Alkaline Phosphatase: 315 U/L"
+P096,reports/report_096.png,Rapid Test (Malaria/Dengue/Typhoid),19/08/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Typhoid (Widal),Positive,1:160,,,,,,,,"LABORATORY REPORT
+Patient ID: P096
+Date: 19/08/2026
+Rapid Diagnostic Test
+Test: Typhoid (Widal)
+Result: Positive
+Titre: 1:160"
+P097,reports/report_097.png,Lipid Profile,01/02/2026,,,,,,,,,,,,,,,278,32,141,191,38,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P097
+Date: 01/02/2026
+Lipid Profile
+Total Cholesterol: 278 mg/dL
+HDL Cholesterol: 32 mg/dL
+LDL Cholesterol: 141 mg/dL
+Triglycerides: 191 mg/dL
+VLDL Cholesterol: 38 mg/dL"
+P098,reports/report_098.png,Cardiac Markers,03/10/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.026,13,4.3,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P098
+Date: 03/10/2025
+Cardiac Markers
+Troponin I: 0.026 ng/mL
+CK-MB: 13 U/L
+CRP: 4.3 mg/L"
+P099,reports/report_099.png,Liver Function Test,16/04/2026,,,,,,,,,,,,,,,,,,,,,,,37,22,0.56,109,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P099
+Date: 16/04/2026
+Liver Function Test
+SGOT (AST): 37 U/L
+SGPT (ALT): 22 U/L
+Bilirubin Total: 0.56 mg/dL
+Alkaline Phosphatase: 109 U/L"
+P100,reports/report_100.png,Iron Studies,28/06/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,32,10,466,,,,,"LABORATORY REPORT
+Patient ID: P100
+Date: 28/06/2026
+Iron Studies
+Serum Iron: 32 ug/dL
+Ferritin: 10 ng/mL
+TIBC: 466 ug/dL"
+P101,reports/report_101.png,Thyroid Profile,25/02/2026,,,,,,,,,,,,,,,,,,,,2.38,0.82,11.6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P101
+Date: 25/02/2026
+Thyroid Profile
+TSH: 2.38 uIU/mL
+T3: 0.82 ng/mL
+T4: 11.6 ug/dL"
+P102,reports/report_102.png,Urine Routine,24/01/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dark Yellow,5.7,1.018,Nil,Nil,2,1,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P102
+Date: 24/01/2026
+Urine Routine & Microscopy
+Color: Dark Yellow
+pH: 5.7
+Specific Gravity: 1.018
+Protein: Nil
+Glucose: Nil
+Pus Cells: 2 /hpf
+RBC: 1 /hpf"
+P103,reports/report_103.png,Iron Studies,24/10/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,126,109,385,,,,,"LABORATORY REPORT
+Patient ID: P103
+Date: 24/10/2025
+Iron Studies
+Serum Iron: 126 ug/dL
+Ferritin: 109 ng/mL
+TIBC: 385 ug/dL"
+P104,reports/report_104.png,Blood Glucose,19/06/2025,,,,,,,,,,,105,155,5.3,118,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P104
+Date: 19/06/2025
+Blood Glucose Profile
+Fasting Glucose: 105 mg/dL
+Post Meal Glucose: 155 mg/dL
+HbA1c: 5.3 %
+Random Glucose: 118 mg/dL"
+P105,reports/report_105.png,Rapid Test (Malaria/Dengue/Typhoid),04/07/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Malaria (MP),Positive,,,,,,,,,"LABORATORY REPORT
+Patient ID: P105
+Date: 04/07/2026
+Rapid Diagnostic Test
+Test: Malaria (MP)
+Result: Positive"
+P106,reports/report_106.png,CBC,09/03/2026,12.4,5373,395558,72,4.65,48.4,99.7,30.1,35.9,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P106
+Date: 09/03/2026
+Complete Blood Count
+Hemoglobin: 12.4 g/dL
+WBC: 5373 /uL
+Platelets: 395558 /uL
+Glucose: 72 mg/dL
+RBC: 4.65 million/uL
+Hematocrit: 48.4 %
+MCV: 99.7 fL
+MCH: 30.1 pg
+MCHC: 35.9 g/dL"
+P107,reports/report_107.png,Coagulation Profile,02/06/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,12.3,1.18,34.6,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P107
+Date: 02/06/2026
+Coagulation Profile
+Prothrombin Time (PT): 12.3 sec
+INR: 1.18
+APTT: 34.6 sec"
+P108,reports/report_108.png,Prescription,28/04/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dr. Verma,Amlodipine 5 mg - Once daily - 7 days,,,"PRESCRIPTION
+Patient ID: P108
+Date: 28/04/2026
+Prescription
+Doctor: Dr. Verma
+Medicine 1: Amlodipine 5 mg - Once daily - 7 days"
+P109,reports/report_109.png,Thyroid Profile,01/05/2025,,,,,,,,,,,,,,,,,,,,1.46,1.86,10.1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P109
+Date: 01/05/2025
+Thyroid Profile
+TSH: 1.46 uIU/mL
+T3: 1.86 ng/mL
+T4: 10.1 ug/dL"
+P110,reports/report_110.png,Lipid Profile,18/11/2025,,,,,,,,,,,,,,,143,57,110,84,17,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P110
+Date: 18/11/2025
+Lipid Profile
+Total Cholesterol: 143 mg/dL
+HDL Cholesterol: 57 mg/dL
+LDL Cholesterol: 110 mg/dL
+Triglycerides: 84 mg/dL
+VLDL Cholesterol: 17 mg/dL"
+P111,reports/report_111.png,Vitamin Panel,13/08/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,8.2,169,2.3,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P111
+Date: 13/08/2025
+Vitamin Panel
+Vitamin D (25-OH): 8.2 ng/mL
+Vitamin B12: 169 pg/mL
+Folate: 2.3 ng/mL"
+P112,reports/report_112.png,HbA1c / Diabetic Panel,22/10/2025,,,,,,,,,,,,,6.7,,,,,,,,,,,,,,,,,,,,,,,,,145,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P112
+Date: 22/10/2025
+HbA1c / Diabetic Panel
+HbA1c: 6.7 %
+Average Blood Glucose: 145 mg/dL"
+P113,reports/report_113.png,Thyroid Profile,17/06/2026,,,,,,,,,,,,,,,,,,,,9.7,0.54,3.6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P113
+Date: 17/06/2026
+Thyroid Profile
+TSH: 9.7 uIU/mL
+T3: 0.54 ng/mL
+T4: 3.6 ug/dL"
+P114,reports/report_114.png,Kidney Function Test,03/12/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,28,5.8,20,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P114
+Date: 03/12/2025
+Kidney Function Test
+Creatinine: 1.0 mg/dL
+Urea: 28 mg/dL
+Uric Acid: 5.8 mg/dL
+BUN: 20 mg/dL"
+P115,reports/report_115.png,Iron Studies,16/12/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,101,113,376,,,,,"LABORATORY REPORT
+Patient ID: P115
+Date: 16/12/2025
+Iron Studies
+Serum Iron: 101 ug/dL
+Ferritin: 113 ng/mL
+TIBC: 376 ug/dL"
+P116,reports/report_116.png,Vitamin Panel,04/03/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,34.5,719,11.8,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P116
+Date: 04/03/2025
+Vitamin Panel
+Vitamin D (25-OH): 34.5 ng/mL
+Vitamin B12: 719 pg/mL
+Folate: 11.8 ng/mL"
+P117,reports/report_117.png,Coagulation Profile,19/06/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,19.8,1.53,42.3,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P117
+Date: 19/06/2026
+Coagulation Profile
+Prothrombin Time (PT): 19.8 sec
+INR: 1.53
+APTT: 42.3 sec"
+P118,reports/report_118.png,Blood Glucose,13/04/2026,,,,,,,,,,,106,189,5.9,135,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P118
+Date: 13/04/2026
+Blood Glucose Profile
+Fasting Glucose: 106 mg/dL
+Post Meal Glucose: 189 mg/dL
+HbA1c: 5.9 %
+Random Glucose: 135 mg/dL"
+P119,reports/report_119.png,Liver Function Test,24/09/2025,,,,,,,,,,,,,,,,,,,,,,,29,18,0.84,119,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P119
+Date: 24/09/2025
+Liver Function Test
+SGOT (AST): 29 U/L
+SGPT (ALT): 18 U/L
+Bilirubin Total: 0.84 mg/dL
+Alkaline Phosphatase: 119 U/L"
+P120,reports/report_120.png,Blood Glucose,08/11/2026,,,,,,,,,,,80,158,5.8,212,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P120
+Date: 08/11/2026
+Blood Glucose Profile
+Fasting Glucose: 80 mg/dL
+Post Meal Glucose: 158 mg/dL
+HbA1c: 5.8 %
+Random Glucose: 212 mg/dL"
+P121,reports/report_121.png,Blood Glucose,03/03/2025,,,,,,,,,,,89,138,5.2,154,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P121
+Date: 03/03/2025
+Blood Glucose Profile
+Fasting Glucose: 89 mg/dL
+Post Meal Glucose: 138 mg/dL
+HbA1c: 5.2 %
+Random Glucose: 154 mg/dL"
+P122,reports/report_122.png,CBC,15/10/2026,13.8,9122,151313,98,5.24,41.0,100.5,29.0,31.4,O+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P122
+Date: 15/10/2026
+Complete Blood Count
+Hemoglobin: 13.8 g/dL
+WBC: 9122 /uL
+Platelets: 151313 /uL
+Glucose: 98 mg/dL
+RBC: 5.24 million/uL
+Hematocrit: 41.0 %
+MCV: 100.5 fL
+MCH: 29.0 pg
+MCHC: 31.4 g/dL
+Blood Group: O+"
+P123,reports/report_123.png,Liver Function Test,15/08/2026,,,,,,,,,,,,,,,,,,,,,,,97,105,1.95,230,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P123
+Date: 15/08/2026
+Liver Function Test
+SGOT (AST): 97 U/L
+SGPT (ALT): 105 U/L
+Bilirubin Total: 1.95 mg/dL
+Alkaline Phosphatase: 230 U/L"
+P124,reports/report_124.png,Iron Studies,06/02/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,47,14,461,,,,,"LABORATORY REPORT
+Patient ID: P124
+Date: 06/02/2025
+Iron Studies
+Serum Iron: 47 ug/dL
+Ferritin: 14 ng/mL
+TIBC: 461 ug/dL"
+P125,reports/report_125.png,Thyroid Profile,28/12/2026,,,,,,,,,,,,,,,,,,,,6.16,0.6,4.1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P125
+Date: 28/12/2026
+Thyroid Profile
+TSH: 6.16 uIU/mL
+T3: 0.6 ng/mL
+T4: 4.1 ug/dL"
+P126,reports/report_126.png,Coagulation Profile,18/07/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,11.8,1.06,34.7,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P126
+Date: 18/07/2025
+Coagulation Profile
+Prothrombin Time (PT): 11.8 sec
+INR: 1.06
+APTT: 34.7 sec"
+P127,reports/report_127.png,Cardiac Markers,09/06/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.487,32,31.5,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P127
+Date: 09/06/2026
+Cardiac Markers
+Troponin I: 0.487 ng/mL
+CK-MB: 32 U/L
+CRP: 31.5 mg/L"
+P128,reports/report_128.png,Iron Studies,07/05/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,145,88,363,,,,,"LABORATORY REPORT
+Patient ID: P128
+Date: 07/05/2025
+Iron Studies
+Serum Iron: 145 ug/dL
+Ferritin: 88 ng/mL
+TIBC: 363 ug/dL"
+P129,reports/report_129.png,Urine Routine,21/08/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Pale Yellow,7.4,1.018,Nil,Nil,2,1,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P129
+Date: 21/08/2025
+Urine Routine & Microscopy
+Color: Pale Yellow
+pH: 7.4
+Specific Gravity: 1.018
+Protein: Nil
+Glucose: Nil
+Pus Cells: 2 /hpf
+RBC: 1 /hpf"
+P130,reports/report_130.png,Thyroid Profile,23/11/2026,,,,,,,,,,,,,,,,,,,,3.81,1.54,7.5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P130
+Date: 23/11/2026
+Thyroid Profile
+TSH: 3.81 uIU/mL
+T3: 1.54 ng/mL
+T4: 7.5 ug/dL"
+P131,reports/report_131.png,Kidney Function Test,25/07/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,2.03,69,8.6,33,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P131
+Date: 25/07/2025
+Kidney Function Test
+Creatinine: 2.03 mg/dL
+Urea: 69 mg/dL
+Uric Acid: 8.6 mg/dL
+BUN: 33 mg/dL"
+P132,reports/report_132.png,Iron Studies,26/04/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,155,38,277,,,,,"LABORATORY REPORT
+Patient ID: P132
+Date: 26/04/2026
+Iron Studies
+Serum Iron: 155 ug/dL
+Ferritin: 38 ng/mL
+TIBC: 277 ug/dL"
+P133,reports/report_133.png,Thyroid Profile,07/03/2026,,,,,,,,,,,,,,,,,,,,2.34,1.78,8.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P133
+Date: 07/03/2026
+Thyroid Profile
+TSH: 2.34 uIU/mL
+T3: 1.78 ng/mL
+T4: 8.0 ug/dL"
+P134,reports/report_134.png,Thyroid Profile,12/01/2025,,,,,,,,,,,,,,,,,,,,0.88,1.28,8.2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P134
+Date: 12/01/2025
+Thyroid Profile
+TSH: 0.88 uIU/mL
+T3: 1.28 ng/mL
+T4: 8.2 ug/dL"
+P135,reports/report_135.png,Kidney Function Test,21/09/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,0.82,40,3.5,8,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P135
+Date: 21/09/2025
+Kidney Function Test
+Creatinine: 0.82 mg/dL
+Urea: 40 mg/dL
+Uric Acid: 3.5 mg/dL
+BUN: 8 mg/dL"
+P136,reports/report_136.png,Rapid Test (Malaria/Dengue/Typhoid),11/11/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dengue NS1,Negative,,,,,,,,,"LABORATORY REPORT
+Patient ID: P136
+Date: 11/11/2025
+Rapid Diagnostic Test
+Test: Dengue NS1
+Result: Negative"
+P137,reports/report_137.png,Blood Glucose,21/02/2025,,,,,,,,,,,105,176,5.2,136,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P137
+Date: 21/02/2025
+Blood Glucose Profile
+Fasting Glucose: 105 mg/dL
+Post Meal Glucose: 176 mg/dL
+HbA1c: 5.2 %
+Random Glucose: 136 mg/dL"
+P138,reports/report_138.png,Blood Glucose,03/06/2025,,,,,,,,,,,174,220,8.8,198,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P138
+Date: 03/06/2025
+Blood Glucose Profile
+Fasting Glucose: 174 mg/dL
+Post Meal Glucose: 220 mg/dL
+HbA1c: 8.8 %
+Random Glucose: 198 mg/dL"
+P139,reports/report_139.png,Rapid Test (Malaria/Dengue/Typhoid),05/02/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Typhoid (Widal),Negative,,,,,,,,,"LABORATORY REPORT
+Patient ID: P139
+Date: 05/02/2025
+Rapid Diagnostic Test
+Test: Typhoid (Widal)
+Result: Negative"
+P140,reports/report_140.png,Prescription,03/08/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dr. Joshi,Azithromycin 500 mg - Once daily - 3 days,,,"PRESCRIPTION
+Patient ID: P140
+Date: 03/08/2026
+Prescription
+Doctor: Dr. Joshi
+Medicine 1: Azithromycin 500 mg - Once daily - 3 days"
+P141,reports/report_141.png,Urine Routine,06/07/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Yellow,6.3,1.014,Trace,Nil,6,12,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P141
+Date: 06/07/2025
+Urine Routine & Microscopy
+Color: Yellow
+pH: 6.3
+Specific Gravity: 1.014
+Protein: Trace
+Glucose: Nil
+Pus Cells: 6 /hpf
+RBC: 12 /hpf"
+P142,reports/report_142.png,Electrolyte Panel,26/05/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,141,4.8,100,24,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P142
+Date: 26/05/2026
+Electrolyte Panel
+Sodium (Na+): 141 mmol/L
+Potassium (K+): 4.8 mmol/L
+Chloride (Cl-): 100 mmol/L
+Bicarbonate (HCO3-): 24 mmol/L"
+P143,reports/report_143.png,Prescription,25/02/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dr. Iyer,Amoxicillin 500 mg - Thrice daily - 14 days,Levothyroxine 100 mcg - Once daily on empty stomach - 5 days,Pantoprazole 40 mg - Once daily - 7 days,"PRESCRIPTION
+Patient ID: P143
+Date: 25/02/2026
+Prescription
+Doctor: Dr. Iyer
+Medicine 1: Amoxicillin 500 mg - Thrice daily - 14 days
+Medicine 2: Levothyroxine 100 mcg - Once daily on empty stomach - 5 days
+Medicine 3: Pantoprazole 40 mg - Once daily - 7 days"
+P144,reports/report_144.png,CBC,18/10/2026,13.4,10049,373421,86,4.63,49.3,97.7,29.0,33.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P144
+Date: 18/10/2026
+Complete Blood Count
+Hemoglobin: 13.4 g/dL
+WBC: 10049 /uL
+Platelets: 373421 /uL
+Glucose: 86 mg/dL
+RBC: 4.63 million/uL
+Hematocrit: 49.3 %
+MCV: 97.7 fL
+MCH: 29.0 pg
+MCHC: 33.0 g/dL"
+P145,reports/report_145.png,Liver Function Test,09/05/2025,,,,,,,,,,,,,,,,,,,,,,,23,7,1.03,120,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P145
+Date: 09/05/2025
+Liver Function Test
+SGOT (AST): 23 U/L
+SGPT (ALT): 7 U/L
+Bilirubin Total: 1.03 mg/dL
+Alkaline Phosphatase: 120 U/L"
+P146,reports/report_146.png,Electrolyte Panel,11/12/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,145,3.7,102,25,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P146
+Date: 11/12/2026
+Electrolyte Panel
+Sodium (Na+): 145 mmol/L
+Potassium (K+): 3.7 mmol/L
+Chloride (Cl-): 102 mmol/L
+Bicarbonate (HCO3-): 25 mmol/L"
+P147,reports/report_147.png,Coagulation Profile,14/10/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,12.7,1.19,33.7,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P147
+Date: 14/10/2026
+Coagulation Profile
+Prothrombin Time (PT): 12.7 sec
+INR: 1.19
+APTT: 33.7 sec"
+P148,reports/report_148.png,Urine Routine,25/11/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Straw Colored,6.1,1.024,Nil,Nil,3,2,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P148
+Date: 25/11/2026
+Urine Routine & Microscopy
+Color: Straw Colored
+pH: 6.1
+Specific Gravity: 1.024
+Protein: Nil
+Glucose: Nil
+Pus Cells: 3 /hpf
+RBC: 2 /hpf"
+P149,reports/report_149.png,Kidney Function Test,26/05/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,1.9,47,8.6,44,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P149
+Date: 26/05/2026
+Kidney Function Test
+Creatinine: 1.9 mg/dL
+Urea: 47 mg/dL
+Uric Acid: 8.6 mg/dL
+BUN: 44 mg/dL"
+P150,reports/report_150.png,Liver Function Test,18/09/2025,,,,,,,,,,,,,,,,,,,,,,,87,100,1.88,226,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P150
+Date: 18/09/2025
+Liver Function Test
+SGOT (AST): 87 U/L
+SGPT (ALT): 100 U/L
+Bilirubin Total: 1.88 mg/dL
+Alkaline Phosphatase: 226 U/L"
+P151,reports/report_151.png,Prescription,28/12/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dr. Reddy,Atorvastatin 10 mg - Once daily at night - 5 days,,,"PRESCRIPTION
+Patient ID: P151
+Date: 28/12/2026
+Prescription
+Doctor: Dr. Reddy
+Medicine 1: Atorvastatin 10 mg - Once daily at night - 5 days"
+P152,reports/report_152.png,Lipid Profile,02/12/2026,,,,,,,,,,,,,,,179,57,123,68,14,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P152
+Date: 02/12/2026
+Lipid Profile
+Total Cholesterol: 179 mg/dL
+HDL Cholesterol: 57 mg/dL
+LDL Cholesterol: 123 mg/dL
+Triglycerides: 68 mg/dL
+VLDL Cholesterol: 14 mg/dL"
+P153,reports/report_153.png,Coagulation Profile,20/09/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,15.8,2.04,40.0,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P153
+Date: 20/09/2025
+Coagulation Profile
+Prothrombin Time (PT): 15.8 sec
+INR: 2.04
+APTT: 40.0 sec"
+P154,reports/report_154.png,Blood Glucose,04/02/2026,,,,,,,,,,,171,246,8.3,163,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P154
+Date: 04/02/2026
+Blood Glucose Profile
+Fasting Glucose: 171 mg/dL
+Post Meal Glucose: 246 mg/dL
+HbA1c: 8.3 %
+Random Glucose: 163 mg/dL"
+P155,reports/report_155.png,Urine Routine,12/09/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Pale Yellow,6.2,1.009,Trace,+,10,3,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P155
+Date: 12/09/2026
+Urine Routine & Microscopy
+Color: Pale Yellow
+pH: 6.2
+Specific Gravity: 1.009
+Protein: Trace
+Glucose: +
+Pus Cells: 10 /hpf
+RBC: 3 /hpf"
+P156,reports/report_156.png,Blood Glucose,15/10/2026,,,,,,,,,,,98,178,5.5,90,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P156
+Date: 15/10/2026
+Blood Glucose Profile
+Fasting Glucose: 98 mg/dL
+Post Meal Glucose: 178 mg/dL
+HbA1c: 5.5 %
+Random Glucose: 90 mg/dL"
+P157,reports/report_157.png,Liver Function Test,25/02/2025,,,,,,,,,,,,,,,,,,,,,,,25,36,0.67,63,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P157
+Date: 25/02/2025
+Liver Function Test
+SGOT (AST): 25 U/L
+SGPT (ALT): 36 U/L
+Bilirubin Total: 0.67 mg/dL
+Alkaline Phosphatase: 63 U/L"
+P158,reports/report_158.png,Thyroid Profile,11/03/2026,,,,,,,,,,,,,,,,,,,,6.17,0.62,3.6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P158
+Date: 11/03/2026
+Thyroid Profile
+TSH: 6.17 uIU/mL
+T3: 0.62 ng/mL
+T4: 3.6 ug/dL"
+P159,reports/report_159.png,Urine Routine,03/01/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Pale Yellow,5.8,1.01,Nil,Nil,2,1,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P159
+Date: 03/01/2026
+Urine Routine & Microscopy
+Color: Pale Yellow
+pH: 5.8
+Specific Gravity: 1.01
+Protein: Nil
+Glucose: Nil
+Pus Cells: 2 /hpf
+RBC: 1 /hpf"
+P160,reports/report_160.png,Blood Glucose,10/09/2025,,,,,,,,,,,74,158,5.0,179,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P160
+Date: 10/09/2025
+Blood Glucose Profile
+Fasting Glucose: 74 mg/dL
+Post Meal Glucose: 158 mg/dL
+HbA1c: 5.0 %
+Random Glucose: 179 mg/dL"
+P161,reports/report_161.png,Rapid Test (Malaria/Dengue/Typhoid),26/03/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Malaria (MP),Positive,,,,,,,,,"LABORATORY REPORT
+Patient ID: P161
+Date: 26/03/2025
+Rapid Diagnostic Test
+Test: Malaria (MP)
+Result: Positive"
+P162,reports/report_162.png,Liver Function Test,22/02/2026,,,,,,,,,,,,,,,,,,,,,,,105,91,1.72,195,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P162
+Date: 22/02/2026
+Liver Function Test
+SGOT (AST): 105 U/L
+SGPT (ALT): 91 U/L
+Bilirubin Total: 1.72 mg/dL
+Alkaline Phosphatase: 195 U/L"
+P163,reports/report_163.png,Kidney Function Test,16/02/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,0.8,37,5.1,15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P163
+Date: 16/02/2025
+Kidney Function Test
+Creatinine: 0.8 mg/dL
+Urea: 37 mg/dL
+Uric Acid: 5.1 mg/dL
+BUN: 15 mg/dL"
+P164,reports/report_164.png,Kidney Function Test,28/04/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,1.25,21,4.0,14,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P164
+Date: 28/04/2026
+Kidney Function Test
+Creatinine: 1.25 mg/dL
+Urea: 21 mg/dL
+Uric Acid: 4.0 mg/dL
+BUN: 14 mg/dL"
+P165,reports/report_165.png,Urine Routine,26/12/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Pale Yellow,5.8,1.022,++,Nil,11,8,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P165
+Date: 26/12/2025
+Urine Routine & Microscopy
+Color: Pale Yellow
+pH: 5.8
+Specific Gravity: 1.022
+Protein: ++
+Glucose: Nil
+Pus Cells: 11 /hpf
+RBC: 8 /hpf"
+P166,reports/report_166.png,Liver Function Test,10/03/2025,,,,,,,,,,,,,,,,,,,,,,,26,34,0.28,69,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P166
+Date: 10/03/2025
+Liver Function Test
+SGOT (AST): 26 U/L
+SGPT (ALT): 34 U/L
+Bilirubin Total: 0.28 mg/dL
+Alkaline Phosphatase: 69 U/L"
+P167,reports/report_167.png,Coagulation Profile,07/09/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,17.2,1.54,52.3,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P167
+Date: 07/09/2025
+Coagulation Profile
+Prothrombin Time (PT): 17.2 sec
+INR: 1.54
+APTT: 52.3 sec"
+P168,reports/report_168.png,Blood Glucose,09/08/2026,,,,,,,,,,,104,191,5.5,100,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P168
+Date: 09/08/2026
+Blood Glucose Profile
+Fasting Glucose: 104 mg/dL
+Post Meal Glucose: 191 mg/dL
+HbA1c: 5.5 %
+Random Glucose: 100 mg/dL"
+P169,reports/report_169.png,Kidney Function Test,27/11/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,0.94,25,3.7,17,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P169
+Date: 27/11/2026
+Kidney Function Test
+Creatinine: 0.94 mg/dL
+Urea: 25 mg/dL
+Uric Acid: 3.7 mg/dL
+BUN: 17 mg/dL"
+P170,reports/report_170.png,Kidney Function Test,28/06/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,0.78,32,5.1,19,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P170
+Date: 28/06/2025
+Kidney Function Test
+Creatinine: 0.78 mg/dL
+Urea: 32 mg/dL
+Uric Acid: 5.1 mg/dL
+BUN: 19 mg/dL"
+P171,reports/report_171.png,Urine Routine,18/02/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Pale Yellow,6.9,1.006,Nil,Nil,1,2,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P171
+Date: 18/02/2025
+Urine Routine & Microscopy
+Color: Pale Yellow
+pH: 6.9
+Specific Gravity: 1.006
+Protein: Nil
+Glucose: Nil
+Pus Cells: 1 /hpf
+RBC: 2 /hpf"
+P172,reports/report_172.png,HbA1c / Diabetic Panel,13/02/2026,,,,,,,,,,,,,5.1,,,,,,,,,,,,,,,,,,,,,,,,,99,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P172
+Date: 13/02/2026
+HbA1c / Diabetic Panel
+HbA1c: 5.1 %
+Average Blood Glucose: 99 mg/dL"
+P173,reports/report_173.png,Thyroid Profile,14/04/2025,,,,,,,,,,,,,,,,,,,,6.89,0.74,3.5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P173
+Date: 14/04/2025
+Thyroid Profile
+TSH: 6.89 uIU/mL
+T3: 0.74 ng/mL
+T4: 3.5 ug/dL"
+P174,reports/report_174.png,CBC,24/09/2026,13.9,10574,397854,111,4.51,42.0,94.3,26.6,35.1,AB+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P174
+Date: 24/09/2026
+Complete Blood Count
+Hemoglobin: 13.9 g/dL
+WBC: 10574 /uL
+Platelets: 397854 /uL
+Glucose: 111 mg/dL
+RBC: 4.51 million/uL
+Hematocrit: 42.0 %
+MCV: 94.3 fL
+MCH: 26.6 pg
+MCHC: 35.1 g/dL
+Blood Group: AB+"
+P175,reports/report_175.png,Urine Routine,27/07/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Straw Colored,6.1,1.014,Trace,+,12,12,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P175
+Date: 27/07/2026
+Urine Routine & Microscopy
+Color: Straw Colored
+pH: 6.1
+Specific Gravity: 1.014
+Protein: Trace
+Glucose: +
+Pus Cells: 12 /hpf
+RBC: 12 /hpf"
+P176,reports/report_176.png,Electrolyte Panel,25/12/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,125,6.5,91,20,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P176
+Date: 25/12/2026
+Electrolyte Panel
+Sodium (Na+): 125 mmol/L
+Potassium (K+): 6.5 mmol/L
+Chloride (Cl-): 91 mmol/L
+Bicarbonate (HCO3-): 20 mmol/L"
+P177,reports/report_177.png,Prescription,26/12/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dr. Gupta,Amoxicillin 250 mg - Thrice daily - 5 days,Atorvastatin 10 mg - Once daily at night - 7 days,Amlodipine 10 mg - Once daily - 10 days,"PRESCRIPTION
+Patient ID: P177
+Date: 26/12/2026
+Prescription
+Doctor: Dr. Gupta
+Medicine 1: Amoxicillin 250 mg - Thrice daily - 5 days
+Medicine 2: Atorvastatin 10 mg - Once daily at night - 7 days
+Medicine 3: Amlodipine 10 mg - Once daily - 10 days"
+P178,reports/report_178.png,CBC,09/12/2026,15.0,6260,368521,99,4.84,48.1,98.5,33.0,33.8,AB-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P178
+Date: 09/12/2026
+Complete Blood Count
+Hemoglobin: 15.0 g/dL
+WBC: 6260 /uL
+Platelets: 368521 /uL
+Glucose: 99 mg/dL
+RBC: 4.84 million/uL
+Hematocrit: 48.1 %
+MCV: 98.5 fL
+MCH: 33.0 pg
+MCHC: 33.8 g/dL
+Blood Group: AB-"
+P179,reports/report_179.png,Urine Routine,03/02/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Pale Yellow,6.6,1.008,+,+,9,6,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P179
+Date: 03/02/2026
+Urine Routine & Microscopy
+Color: Pale Yellow
+pH: 6.6
+Specific Gravity: 1.008
+Protein: +
+Glucose: +
+Pus Cells: 9 /hpf
+RBC: 6 /hpf"
+P180,reports/report_180.png,Liver Function Test,20/11/2026,,,,,,,,,,,,,,,,,,,,,,,81,66,2.54,220,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P180
+Date: 20/11/2026
+Liver Function Test
+SGOT (AST): 81 U/L
+SGPT (ALT): 66 U/L
+Bilirubin Total: 2.54 mg/dL
+Alkaline Phosphatase: 220 U/L"
+P181,reports/report_181.png,Rapid Test (Malaria/Dengue/Typhoid),16/05/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Typhoid (Widal),Negative,,,,,,,,,"LABORATORY REPORT
+Patient ID: P181
+Date: 16/05/2026
+Rapid Diagnostic Test
+Test: Typhoid (Widal)
+Result: Negative"
+P182,reports/report_182.png,Cardiac Markers,03/09/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.008,3,1.1,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P182
+Date: 03/09/2025
+Cardiac Markers
+Troponin I: 0.008 ng/mL
+CK-MB: 3 U/L
+CRP: 1.1 mg/L"
+P183,reports/report_183.png,Blood Glucose,20/06/2026,,,,,,,,,,,70,157,5.4,107,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P183
+Date: 20/06/2026
+Blood Glucose Profile
+Fasting Glucose: 70 mg/dL
+Post Meal Glucose: 157 mg/dL
+HbA1c: 5.4 %
+Random Glucose: 107 mg/dL"
+P184,reports/report_184.png,CBC,01/12/2025,15.0,4152,155514,101,4.38,40.2,103.5,29.0,31.3,B+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P184
+Date: 01/12/2025
+Complete Blood Count
+Hemoglobin: 15.0 g/dL
+WBC: 4152 /uL
+Platelets: 155514 /uL
+Glucose: 101 mg/dL
+RBC: 4.38 million/uL
+Hematocrit: 40.2 %
+MCV: 103.5 fL
+MCH: 29.0 pg
+MCHC: 31.3 g/dL
+Blood Group: B+"
+P185,reports/report_185.png,HbA1c / Diabetic Panel,07/04/2025,,,,,,,,,,,,,4.8,,,,,,,,,,,,,,,,,,,,,,,,,91,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P185
+Date: 07/04/2025
+HbA1c / Diabetic Panel
+HbA1c: 4.8 %
+Average Blood Glucose: 91 mg/dL"
+P186,reports/report_186.png,CBC,10/09/2026,14.5,10298,175264,96,5.85,44.0,80.1,25.9,33.2,AB-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P186
+Date: 10/09/2026
+Complete Blood Count
+Hemoglobin: 14.5 g/dL
+WBC: 10298 /uL
+Platelets: 175264 /uL
+Glucose: 96 mg/dL
+RBC: 5.85 million/uL
+Hematocrit: 44.0 %
+MCV: 80.1 fL
+MCH: 25.9 pg
+MCHC: 33.2 g/dL
+Blood Group: AB-"
+P187,reports/report_187.png,Blood Glucose,03/01/2025,,,,,,,,,,,180,235,8.9,102,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P187
+Date: 03/01/2025
+Blood Glucose Profile
+Fasting Glucose: 180 mg/dL
+Post Meal Glucose: 235 mg/dL
+HbA1c: 8.9 %
+Random Glucose: 102 mg/dL"
+P188,reports/report_188.png,Iron Studies,10/01/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,25,14,431,,,,,"LABORATORY REPORT
+Patient ID: P188
+Date: 10/01/2025
+Iron Studies
+Serum Iron: 25 ug/dL
+Ferritin: 14 ng/mL
+TIBC: 431 ug/dL"
+P189,reports/report_189.png,Urine Routine,07/08/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Straw Colored,5.3,1.028,Nil,Nil,1,2,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P189
+Date: 07/08/2025
+Urine Routine & Microscopy
+Color: Straw Colored
+pH: 5.3
+Specific Gravity: 1.028
+Protein: Nil
+Glucose: Nil
+Pus Cells: 1 /hpf
+RBC: 2 /hpf"
+P190,reports/report_190.png,Thyroid Profile,02/02/2025,,,,,,,,,,,,,,,,,,,,0.57,1.65,10.5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P190
+Date: 02/02/2025
+Thyroid Profile
+TSH: 0.57 uIU/mL
+T3: 1.65 ng/mL
+T4: 10.5 ug/dL"
+P191,reports/report_191.png,Rapid Test (Malaria/Dengue/Typhoid),20/08/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Malaria (MP),Negative,,,,,,,,,"LABORATORY REPORT
+Patient ID: P191
+Date: 20/08/2026
+Rapid Diagnostic Test
+Test: Malaria (MP)
+Result: Negative"
+P192,reports/report_192.png,Rapid Test (Malaria/Dengue/Typhoid),16/10/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Typhoid (Widal),Negative,,,,,,,,,"LABORATORY REPORT
+Patient ID: P192
+Date: 16/10/2025
+Rapid Diagnostic Test
+Test: Typhoid (Widal)
+Result: Negative"
+P193,reports/report_193.png,Lipid Profile,07/10/2025,,,,,,,,,,,,,,,197,46,90,117,23,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P193
+Date: 07/10/2025
+Lipid Profile
+Total Cholesterol: 197 mg/dL
+HDL Cholesterol: 46 mg/dL
+LDL Cholesterol: 90 mg/dL
+Triglycerides: 117 mg/dL
+VLDL Cholesterol: 23 mg/dL"
+P194,reports/report_194.png,CBC,27/03/2026,12.5,7436,182244,93,5.19,41.2,99.9,32.7,34.3,A-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P194
+Date: 27/03/2026
+Complete Blood Count
+Hemoglobin: 12.5 g/dL
+WBC: 7436 /uL
+Platelets: 182244 /uL
+Glucose: 93 mg/dL
+RBC: 5.19 million/uL
+Hematocrit: 41.2 %
+MCV: 99.9 fL
+MCH: 32.7 pg
+MCHC: 34.3 g/dL
+Blood Group: A-"
+P195,reports/report_195.png,Prescription,10/08/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dr. Khan,Omeprazole 40 mg - Once daily before breakfast - 3 days,Azithromycin 500 mg - Once daily - 5 days,Losartan 50 mg - Once daily - 10 days,"PRESCRIPTION
+Patient ID: P195
+Date: 10/08/2025
+Prescription
+Doctor: Dr. Khan
+Medicine 1: Omeprazole 40 mg - Once daily before breakfast - 3 days
+Medicine 2: Azithromycin 500 mg - Once daily - 5 days
+Medicine 3: Losartan 50 mg - Once daily - 10 days"
+P196,reports/report_196.png,HbA1c / Diabetic Panel,14/09/2025,,,,,,,,,,,,,5.7,,,,,,,,,,,,,,,,,,,,,,,,,116,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P196
+Date: 14/09/2025
+HbA1c / Diabetic Panel
+HbA1c: 5.7 %
+Average Blood Glucose: 116 mg/dL"
+P197,reports/report_197.png,Electrolyte Panel,15/04/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,136,3.7,98,25,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P197
+Date: 15/04/2026
+Electrolyte Panel
+Sodium (Na+): 136 mmol/L
+Potassium (K+): 3.7 mmol/L
+Chloride (Cl-): 98 mmol/L
+Bicarbonate (HCO3-): 25 mmol/L"
+P198,reports/report_198.png,Prescription,22/11/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dr. Rao,Amlodipine 10 mg - Once daily - 5 days,Atorvastatin 40 mg - Once daily at night - 14 days,,"PRESCRIPTION
+Patient ID: P198
+Date: 22/11/2025
+Prescription
+Doctor: Dr. Rao
+Medicine 1: Amlodipine 10 mg - Once daily - 5 days
+Medicine 2: Atorvastatin 40 mg - Once daily at night - 14 days"
+P199,reports/report_199.png,CBC,22/10/2025,10.9,13740,105114,195,3.44,37.5,81.7,26.5,32.2,O-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P199
+Date: 22/10/2025
+Complete Blood Count
+Hemoglobin: 10.9 g/dL
+WBC: 13740 /uL
+Platelets: 105114 /uL
+Glucose: 195 mg/dL
+RBC: 3.44 million/uL
+Hematocrit: 37.5 %
+MCV: 81.7 fL
+MCH: 26.5 pg
+MCHC: 32.2 g/dL
+Blood Group: O-"
+P200,reports/report_200.png,Cardiac Markers,01/11/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.111,71,11.8,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P200
+Date: 01/11/2026
+Cardiac Markers
+Troponin I: 0.111 ng/mL
+CK-MB: 71 U/L
+CRP: 11.8 mg/L"
+P201,reports/report_201.png,Vitamin Panel,19/11/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,9.3,135,2.1,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P201
+Date: 19/11/2026
+Vitamin Panel
+Vitamin D (25-OH): 9.3 ng/mL
+Vitamin B12: 135 pg/mL
+Folate: 2.1 ng/mL"
+P202,reports/report_202.png,Vitamin Panel,02/02/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,14.9,163,2.7,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P202
+Date: 02/02/2025
+Vitamin Panel
+Vitamin D (25-OH): 14.9 ng/mL
+Vitamin B12: 163 pg/mL
+Folate: 2.7 ng/mL"
+P203,reports/report_203.png,Urine Routine,19/06/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Yellow,8.0,1.017,Nil,Nil,1,1,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P203
+Date: 19/06/2026
+Urine Routine & Microscopy
+Color: Yellow
+pH: 8.0
+Specific Gravity: 1.017
+Protein: Nil
+Glucose: Nil
+Pus Cells: 1 /hpf
+RBC: 1 /hpf"
+P204,reports/report_204.png,Urine Routine,23/01/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Straw Colored,6.9,1.009,Trace,+,9,9,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P204
+Date: 23/01/2025
+Urine Routine & Microscopy
+Color: Straw Colored
+pH: 6.9
+Specific Gravity: 1.009
+Protein: Trace
+Glucose: +
+Pus Cells: 9 /hpf
+RBC: 9 /hpf"
+P205,reports/report_205.png,CBC,15/01/2025,9.2,13939,108408,148,3.5,35.9,99.0,32.8,35.7,A+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P205
+Date: 15/01/2025
+Complete Blood Count
+Hemoglobin: 9.2 g/dL
+WBC: 13939 /uL
+Platelets: 108408 /uL
+Glucose: 148 mg/dL
+RBC: 3.5 million/uL
+Hematocrit: 35.9 %
+MCV: 99.0 fL
+MCH: 32.8 pg
+MCHC: 35.7 g/dL
+Blood Group: A+"
+P206,reports/report_206.png,Blood Glucose,07/12/2026,,,,,,,,,,,208,293,8.9,103,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P206
+Date: 07/12/2026
+Blood Glucose Profile
+Fasting Glucose: 208 mg/dL
+Post Meal Glucose: 293 mg/dL
+HbA1c: 8.9 %
+Random Glucose: 103 mg/dL"
+P207,reports/report_207.png,Urine Routine,07/12/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Straw Colored,5.2,1.021,Nil,Nil,1,1,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P207
+Date: 07/12/2026
+Urine Routine & Microscopy
+Color: Straw Colored
+pH: 5.2
+Specific Gravity: 1.021
+Protein: Nil
+Glucose: Nil
+Pus Cells: 1 /hpf
+RBC: 1 /hpf"
+P208,reports/report_208.png,Thyroid Profile,08/11/2026,,,,,,,,,,,,,,,,,,,,7.7,0.59,4.1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P208
+Date: 08/11/2026
+Thyroid Profile
+TSH: 7.7 uIU/mL
+T3: 0.59 ng/mL
+T4: 4.1 ug/dL"
+P209,reports/report_209.png,Vitamin Panel,21/07/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,46.2,432,4.5,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P209
+Date: 21/07/2025
+Vitamin Panel
+Vitamin D (25-OH): 46.2 ng/mL
+Vitamin B12: 432 pg/mL
+Folate: 4.5 ng/mL"
+P210,reports/report_210.png,Blood Glucose,02/04/2025,,,,,,,,,,,159,199,6.6,180,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P210
+Date: 02/04/2025
+Blood Glucose Profile
+Fasting Glucose: 159 mg/dL
+Post Meal Glucose: 199 mg/dL
+HbA1c: 6.6 %
+Random Glucose: 180 mg/dL"
+P211,reports/report_211.png,Iron Studies,06/01/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,75,67,319,,,,,"LABORATORY REPORT
+Patient ID: P211
+Date: 06/01/2026
+Iron Studies
+Serum Iron: 75 ug/dL
+Ferritin: 67 ng/mL
+TIBC: 319 ug/dL"
+P212,reports/report_212.png,Vitamin Panel,05/10/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,70.4,426,7.0,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P212
+Date: 05/10/2026
+Vitamin Panel
+Vitamin D (25-OH): 70.4 ng/mL
+Vitamin B12: 426 pg/mL
+Folate: 7.0 ng/mL"
+P213,reports/report_213.png,Electrolyte Panel,01/09/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,143,4.1,107,22,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P213
+Date: 01/09/2025
+Electrolyte Panel
+Sodium (Na+): 143 mmol/L
+Potassium (K+): 4.1 mmol/L
+Chloride (Cl-): 107 mmol/L
+Bicarbonate (HCO3-): 22 mmol/L"
+P214,reports/report_214.png,Iron Studies,08/06/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,152,90,297,,,,,"LABORATORY REPORT
+Patient ID: P214
+Date: 08/06/2025
+Iron Studies
+Serum Iron: 152 ug/dL
+Ferritin: 90 ng/mL
+TIBC: 297 ug/dL"
+P215,reports/report_215.png,Lipid Profile,07/12/2026,,,,,,,,,,,,,,,278,35,171,281,56,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P215
+Date: 07/12/2026
+Lipid Profile
+Total Cholesterol: 278 mg/dL
+HDL Cholesterol: 35 mg/dL
+LDL Cholesterol: 171 mg/dL
+Triglycerides: 281 mg/dL
+VLDL Cholesterol: 56 mg/dL"
+P216,reports/report_216.png,CBC,10/12/2025,16.4,6344,371012,94,5.13,43.3,96.3,27.3,35.2,O+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P216
+Date: 10/12/2025
+Complete Blood Count
+Hemoglobin: 16.4 g/dL
+WBC: 6344 /uL
+Platelets: 371012 /uL
+Glucose: 94 mg/dL
+RBC: 5.13 million/uL
+Hematocrit: 43.3 %
+MCV: 96.3 fL
+MCH: 27.3 pg
+MCHC: 35.2 g/dL
+Blood Group: O+"
+P217,reports/report_217.png,Liver Function Test,27/02/2025,,,,,,,,,,,,,,,,,,,,,,,39,26,0.43,124,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P217
+Date: 27/02/2025
+Liver Function Test
+SGOT (AST): 39 U/L
+SGPT (ALT): 26 U/L
+Bilirubin Total: 0.43 mg/dL
+Alkaline Phosphatase: 124 U/L"
+P218,reports/report_218.png,HbA1c / Diabetic Panel,13/07/2025,,,,,,,,,,,,,9.5,,,,,,,,,,,,,,,,,,,,,,,,,225,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P218
+Date: 13/07/2025
+HbA1c / Diabetic Panel
+HbA1c: 9.5 %
+Average Blood Glucose: 225 mg/dL"
+P219,reports/report_219.png,Cardiac Markers,15/02/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.012,4,3.9,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P219
+Date: 15/02/2025
+Cardiac Markers
+Troponin I: 0.012 ng/mL
+CK-MB: 4 U/L
+CRP: 3.9 mg/L"
+P220,reports/report_220.png,Kidney Function Test,01/05/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,0.92,30,4.7,12,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P220
+Date: 01/05/2026
+Kidney Function Test
+Creatinine: 0.92 mg/dL
+Urea: 30 mg/dL
+Uric Acid: 4.7 mg/dL
+BUN: 12 mg/dL"
+P221,reports/report_221.png,Urine Routine,09/12/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Straw Colored,7.8,1.026,Trace,Trace,12,10,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P221
+Date: 09/12/2025
+Urine Routine & Microscopy
+Color: Straw Colored
+pH: 7.8
+Specific Gravity: 1.026
+Protein: Trace
+Glucose: Trace
+Pus Cells: 12 /hpf
+RBC: 10 /hpf"
+P222,reports/report_222.png,HbA1c / Diabetic Panel,04/01/2026,,,,,,,,,,,,,7.1,,,,,,,,,,,,,,,,,,,,,,,,,157,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P222
+Date: 04/01/2026
+HbA1c / Diabetic Panel
+HbA1c: 7.1 %
+Average Blood Glucose: 157 mg/dL"
+P223,reports/report_223.png,Iron Studies,20/05/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,118,115,256,,,,,"LABORATORY REPORT
+Patient ID: P223
+Date: 20/05/2025
+Iron Studies
+Serum Iron: 118 ug/dL
+Ferritin: 115 ng/mL
+TIBC: 256 ug/dL"
+P224,reports/report_224.png,Kidney Function Test,14/09/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,1.24,38,4.8,17,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P224
+Date: 14/09/2025
+Kidney Function Test
+Creatinine: 1.24 mg/dL
+Urea: 38 mg/dL
+Uric Acid: 4.8 mg/dL
+BUN: 17 mg/dL"
+P225,reports/report_225.png,Prescription,01/08/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dr. Nair,Cetirizine 10 mg - Once daily at night - 10 days,Levothyroxine 100 mcg - Once daily on empty stomach - 14 days,,"PRESCRIPTION
+Patient ID: P225
+Date: 01/08/2026
+Prescription
+Doctor: Dr. Nair
+Medicine 1: Cetirizine 10 mg - Once daily at night - 10 days
+Medicine 2: Levothyroxine 100 mcg - Once daily on empty stomach - 14 days"
+P226,reports/report_226.png,CBC,16/09/2025,11.6,3682,106841,119,3.82,36.2,89.9,30.2,32.4,O-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P226
+Date: 16/09/2025
+Complete Blood Count
+Hemoglobin: 11.6 g/dL
+WBC: 3682 /uL
+Platelets: 106841 /uL
+Glucose: 119 mg/dL
+RBC: 3.82 million/uL
+Hematocrit: 36.2 %
+MCV: 89.9 fL
+MCH: 30.2 pg
+MCHC: 32.4 g/dL
+Blood Group: O-"
+P227,reports/report_227.png,Blood Glucose,04/01/2025,,,,,,,,,,,103,181,5.7,194,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P227
+Date: 04/01/2025
+Blood Glucose Profile
+Fasting Glucose: 103 mg/dL
+Post Meal Glucose: 181 mg/dL
+HbA1c: 5.7 %
+Random Glucose: 194 mg/dL"
+P228,reports/report_228.png,Coagulation Profile,01/01/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,13.0,0.95,25.1,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P228
+Date: 01/01/2025
+Coagulation Profile
+Prothrombin Time (PT): 13.0 sec
+INR: 0.95
+APTT: 25.1 sec"
+P229,reports/report_229.png,HbA1c / Diabetic Panel,01/02/2026,,,,,,,,,,,,,5.0,,,,,,,,,,,,,,,,,,,,,,,,,96,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P229
+Date: 01/02/2026
+HbA1c / Diabetic Panel
+HbA1c: 5.0 %
+Average Blood Glucose: 96 mg/dL"
+P230,reports/report_230.png,Electrolyte Panel,17/05/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,127,6.1,90,20,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P230
+Date: 17/05/2026
+Electrolyte Panel
+Sodium (Na+): 127 mmol/L
+Potassium (K+): 6.1 mmol/L
+Chloride (Cl-): 90 mmol/L
+Bicarbonate (HCO3-): 20 mmol/L"
+P231,reports/report_231.png,Urine Routine,24/03/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Yellow,5.2,1.017,Nil,Nil,3,1,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P231
+Date: 24/03/2026
+Urine Routine & Microscopy
+Color: Yellow
+pH: 5.2
+Specific Gravity: 1.017
+Protein: Nil
+Glucose: Nil
+Pus Cells: 3 /hpf
+RBC: 1 /hpf"
+P232,reports/report_232.png,Urine Routine,26/07/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Yellow,5.3,1.022,++,Trace,13,5,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P232
+Date: 26/07/2026
+Urine Routine & Microscopy
+Color: Yellow
+pH: 5.3
+Specific Gravity: 1.022
+Protein: ++
+Glucose: Trace
+Pus Cells: 13 /hpf
+RBC: 5 /hpf"
+P233,reports/report_233.png,Blood Glucose,10/02/2026,,,,,,,,,,,83,171,5.9,166,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P233
+Date: 10/02/2026
+Blood Glucose Profile
+Fasting Glucose: 83 mg/dL
+Post Meal Glucose: 171 mg/dL
+HbA1c: 5.9 %
+Random Glucose: 166 mg/dL"
+P234,reports/report_234.png,HbA1c / Diabetic Panel,21/10/2026,,,,,,,,,,,,,5.5,,,,,,,,,,,,,,,,,,,,,,,,,111,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P234
+Date: 21/10/2026
+HbA1c / Diabetic Panel
+HbA1c: 5.5 %
+Average Blood Glucose: 111 mg/dL"
+P235,reports/report_235.png,Iron Studies,06/02/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,87,110,268,,,,,"LABORATORY REPORT
+Patient ID: P235
+Date: 06/02/2025
+Iron Studies
+Serum Iron: 87 ug/dL
+Ferritin: 110 ng/mL
+TIBC: 268 ug/dL"
+P236,reports/report_236.png,Lipid Profile,24/07/2026,,,,,,,,,,,,,,,177,45,86,114,23,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P236
+Date: 24/07/2026
+Lipid Profile
+Total Cholesterol: 177 mg/dL
+HDL Cholesterol: 45 mg/dL
+LDL Cholesterol: 86 mg/dL
+Triglycerides: 114 mg/dL
+VLDL Cholesterol: 23 mg/dL"
+P237,reports/report_237.png,Iron Studies,03/04/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,75,112,394,,,,,"LABORATORY REPORT
+Patient ID: P237
+Date: 03/04/2025
+Iron Studies
+Serum Iron: 75 ug/dL
+Ferritin: 112 ng/mL
+TIBC: 394 ug/dL"
+P238,reports/report_238.png,Liver Function Test,24/08/2025,,,,,,,,,,,,,,,,,,,,,,,9,15,0.77,123,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P238
+Date: 24/08/2025
+Liver Function Test
+SGOT (AST): 9 U/L
+SGPT (ALT): 15 U/L
+Bilirubin Total: 0.77 mg/dL
+Alkaline Phosphatase: 123 U/L"
+P239,reports/report_239.png,Kidney Function Test,05/10/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,1.75,66,8.1,32,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P239
+Date: 05/10/2025
+Kidney Function Test
+Creatinine: 1.75 mg/dL
+Urea: 66 mg/dL
+Uric Acid: 8.1 mg/dL
+BUN: 32 mg/dL"
+P240,reports/report_240.png,HbA1c / Diabetic Panel,19/09/2025,,,,,,,,,,,,,5.3,,,,,,,,,,,,,,,,,,,,,,,,,105,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P240
+Date: 19/09/2025
+HbA1c / Diabetic Panel
+HbA1c: 5.3 %
+Average Blood Glucose: 105 mg/dL"
+P241,reports/report_241.png,Urine Routine,07/05/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Pale Yellow,7.1,1.027,+,Trace,4,4,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P241
+Date: 07/05/2026
+Urine Routine & Microscopy
+Color: Pale Yellow
+pH: 7.1
+Specific Gravity: 1.027
+Protein: +
+Glucose: Trace
+Pus Cells: 4 /hpf
+RBC: 4 /hpf"
+P242,reports/report_242.png,Blood Glucose,10/06/2026,,,,,,,,,,,106,173,5.9,162,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P242
+Date: 10/06/2026
+Blood Glucose Profile
+Fasting Glucose: 106 mg/dL
+Post Meal Glucose: 173 mg/dL
+HbA1c: 5.9 %
+Random Glucose: 162 mg/dL"
+P243,reports/report_243.png,Kidney Function Test,24/01/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,0.79,28,4.5,11,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P243
+Date: 24/01/2025
+Kidney Function Test
+Creatinine: 0.79 mg/dL
+Urea: 28 mg/dL
+Uric Acid: 4.5 mg/dL
+BUN: 11 mg/dL"
+P244,reports/report_244.png,Vitamin Panel,04/01/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,10.6,167,2.1,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P244
+Date: 04/01/2025
+Vitamin Panel
+Vitamin D (25-OH): 10.6 ng/mL
+Vitamin B12: 167 pg/mL
+Folate: 2.1 ng/mL"
+P245,reports/report_245.png,Liver Function Test,25/11/2025,,,,,,,,,,,,,,,,,,,,,,,20,36,0.66,53,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P245
+Date: 25/11/2025
+Liver Function Test
+SGOT (AST): 20 U/L
+SGPT (ALT): 36 U/L
+Bilirubin Total: 0.66 mg/dL
+Alkaline Phosphatase: 53 U/L"
+P246,reports/report_246.png,Electrolyte Panel,11/11/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,120,5.7,90,19,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P246
+Date: 11/11/2026
+Electrolyte Panel
+Sodium (Na+): 120 mmol/L
+Potassium (K+): 5.7 mmol/L
+Chloride (Cl-): 90 mmol/L
+Bicarbonate (HCO3-): 19 mmol/L"
+P247,reports/report_247.png,Cardiac Markers,27/06/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.009,5,2.2,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P247
+Date: 27/06/2026
+Cardiac Markers
+Troponin I: 0.009 ng/mL
+CK-MB: 5 U/L
+CRP: 2.2 mg/L"
+P248,reports/report_248.png,Kidney Function Test,16/06/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,1.04,36,3.7,17,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P248
+Date: 16/06/2025
+Kidney Function Test
+Creatinine: 1.04 mg/dL
+Urea: 36 mg/dL
+Uric Acid: 3.7 mg/dL
+BUN: 17 mg/dL"
+P249,reports/report_249.png,Lipid Profile,12/05/2025,,,,,,,,,,,,,,,179,65,86,138,28,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P249
+Date: 12/05/2025
+Lipid Profile
+Total Cholesterol: 179 mg/dL
+HDL Cholesterol: 65 mg/dL
+LDL Cholesterol: 86 mg/dL
+Triglycerides: 138 mg/dL
+VLDL Cholesterol: 28 mg/dL"
+P250,reports/report_250.png,Iron Studies,03/09/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,44,15,441,,,,,"LABORATORY REPORT
+Patient ID: P250
+Date: 03/09/2025
+Iron Studies
+Serum Iron: 44 ug/dL
+Ferritin: 15 ng/mL
+TIBC: 441 ug/dL"
+P251,reports/report_251.png,Prescription,03/05/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dr. Kapoor,Azithromycin 250 mg - Once daily - 1 month,,,"PRESCRIPTION
+Patient ID: P251
+Date: 03/05/2025
+Prescription
+Doctor: Dr. Kapoor
+Medicine 1: Azithromycin 250 mg - Once daily - 1 month"
+P252,reports/report_252.png,Urine Routine,21/10/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Pale Yellow,6.3,1.013,Nil,Nil,2,0,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P252
+Date: 21/10/2026
+Urine Routine & Microscopy
+Color: Pale Yellow
+pH: 6.3
+Specific Gravity: 1.013
+Protein: Nil
+Glucose: Nil
+Pus Cells: 2 /hpf
+RBC: 0 /hpf"
+P253,reports/report_253.png,Liver Function Test,15/05/2026,,,,,,,,,,,,,,,,,,,,,,,40,7,0.5,78,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P253
+Date: 15/05/2026
+Liver Function Test
+SGOT (AST): 40 U/L
+SGPT (ALT): 7 U/L
+Bilirubin Total: 0.5 mg/dL
+Alkaline Phosphatase: 78 U/L"
+P254,reports/report_254.png,Electrolyte Panel,17/01/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,143,4.9,103,27,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P254
+Date: 17/01/2026
+Electrolyte Panel
+Sodium (Na+): 143 mmol/L
+Potassium (K+): 4.9 mmol/L
+Chloride (Cl-): 103 mmol/L
+Bicarbonate (HCO3-): 27 mmol/L"
+P255,reports/report_255.png,Rapid Test (Malaria/Dengue/Typhoid),25/03/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Malaria (MP),Negative,,,,,,,,,"LABORATORY REPORT
+Patient ID: P255
+Date: 25/03/2026
+Rapid Diagnostic Test
+Test: Malaria (MP)
+Result: Negative"
+P256,reports/report_256.png,Kidney Function Test,25/07/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,1.16,25,5.6,11,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P256
+Date: 25/07/2025
+Kidney Function Test
+Creatinine: 1.16 mg/dL
+Urea: 25 mg/dL
+Uric Acid: 5.6 mg/dL
+BUN: 11 mg/dL"
+P257,reports/report_257.png,CBC,21/06/2026,9.7,4188,140926,151,3.44,36.9,95.4,29.9,31.7,AB+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P257
+Date: 21/06/2026
+Complete Blood Count
+Hemoglobin: 9.7 g/dL
+WBC: 4188 /uL
+Platelets: 140926 /uL
+Glucose: 151 mg/dL
+RBC: 3.44 million/uL
+Hematocrit: 36.9 %
+MCV: 95.4 fL
+MCH: 29.9 pg
+MCHC: 31.7 g/dL
+Blood Group: AB+"
+P258,reports/report_258.png,Coagulation Profile,07/04/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,13.4,0.92,27.7,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P258
+Date: 07/04/2025
+Coagulation Profile
+Prothrombin Time (PT): 13.4 sec
+INR: 0.92
+APTT: 27.7 sec"
+P259,reports/report_259.png,Cardiac Markers,01/08/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.013,9,4.0,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P259
+Date: 01/08/2026
+Cardiac Markers
+Troponin I: 0.013 ng/mL
+CK-MB: 9 U/L
+CRP: 4.0 mg/L"
+P260,reports/report_260.png,Rapid Test (Malaria/Dengue/Typhoid),18/09/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Typhoid (Widal),Negative,,,,,,,,,"LABORATORY REPORT
+Patient ID: P260
+Date: 18/09/2026
+Rapid Diagnostic Test
+Test: Typhoid (Widal)
+Result: Negative"
+P261,reports/report_261.png,Vitamin Panel,01/05/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,12.7,128,2.8,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P261
+Date: 01/05/2026
+Vitamin Panel
+Vitamin D (25-OH): 12.7 ng/mL
+Vitamin B12: 128 pg/mL
+Folate: 2.8 ng/mL"
+P262,reports/report_262.png,Thyroid Profile,21/11/2026,,,,,,,,,,,,,,,,,,,,11.43,0.61,4.1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P262
+Date: 21/11/2026
+Thyroid Profile
+TSH: 11.43 uIU/mL
+T3: 0.61 ng/mL
+T4: 4.1 ug/dL"
+P263,reports/report_263.png,Urine Routine,08/02/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dark Yellow,7.9,1.023,Nil,+,4,10,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P263
+Date: 08/02/2026
+Urine Routine & Microscopy
+Color: Dark Yellow
+pH: 7.9
+Specific Gravity: 1.023
+Protein: Nil
+Glucose: +
+Pus Cells: 4 /hpf
+RBC: 10 /hpf"
+P264,reports/report_264.png,Prescription,25/06/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dr. Joshi,Cetirizine 10 mg - Once daily at night - 1 month,Amoxicillin 500 mg - Thrice daily - 7 days,,"PRESCRIPTION
+Patient ID: P264
+Date: 25/06/2026
+Prescription
+Doctor: Dr. Joshi
+Medicine 1: Cetirizine 10 mg - Once daily at night - 1 month
+Medicine 2: Amoxicillin 500 mg - Thrice daily - 7 days"
+P265,reports/report_265.png,Blood Glucose,06/03/2025,,,,,,,,,,,221,278,7.7,122,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P265
+Date: 06/03/2025
+Blood Glucose Profile
+Fasting Glucose: 221 mg/dL
+Post Meal Glucose: 278 mg/dL
+HbA1c: 7.7 %
+Random Glucose: 122 mg/dL"
+P266,reports/report_266.png,Coagulation Profile,11/09/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,12.7,1.17,29.7,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P266
+Date: 11/09/2025
+Coagulation Profile
+Prothrombin Time (PT): 12.7 sec
+INR: 1.17
+APTT: 29.7 sec"
+P267,reports/report_267.png,Electrolyte Panel,26/11/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,142,4.1,105,25,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P267
+Date: 26/11/2026
+Electrolyte Panel
+Sodium (Na+): 142 mmol/L
+Potassium (K+): 4.1 mmol/L
+Chloride (Cl-): 105 mmol/L
+Bicarbonate (HCO3-): 25 mmol/L"
+P268,reports/report_268.png,Vitamin Panel,09/10/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,36.0,818,9.4,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P268
+Date: 09/10/2026
+Vitamin Panel
+Vitamin D (25-OH): 36.0 ng/mL
+Vitamin B12: 818 pg/mL
+Folate: 9.4 ng/mL"
+P269,reports/report_269.png,Iron Studies,21/06/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,112,243,252,,,,,"LABORATORY REPORT
+Patient ID: P269
+Date: 21/06/2026
+Iron Studies
+Serum Iron: 112 ug/dL
+Ferritin: 243 ng/mL
+TIBC: 252 ug/dL"
+P270,reports/report_270.png,Cardiac Markers,12/06/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.006,24,4.2,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P270
+Date: 12/06/2026
+Cardiac Markers
+Troponin I: 0.006 ng/mL
+CK-MB: 24 U/L
+CRP: 4.2 mg/L"
+P271,reports/report_271.png,Prescription,23/12/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dr. Mehta,Metformin 1000 mg - Twice daily - 14 days,Cetirizine 10 mg - Once daily at night - 3 days,,"PRESCRIPTION
+Patient ID: P271
+Date: 23/12/2026
+Prescription
+Doctor: Dr. Mehta
+Medicine 1: Metformin 1000 mg - Twice daily - 14 days
+Medicine 2: Cetirizine 10 mg - Once daily at night - 3 days"
+P272,reports/report_272.png,Urine Routine,06/05/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Straw Colored,5.2,1.016,Nil,Nil,1,1,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P272
+Date: 06/05/2026
+Urine Routine & Microscopy
+Color: Straw Colored
+pH: 5.2
+Specific Gravity: 1.016
+Protein: Nil
+Glucose: Nil
+Pus Cells: 1 /hpf
+RBC: 1 /hpf"
+P273,reports/report_273.png,Coagulation Profile,09/01/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,15.5,1.61,40.9,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P273
+Date: 09/01/2025
+Coagulation Profile
+Prothrombin Time (PT): 15.5 sec
+INR: 1.61
+APTT: 40.9 sec"
+P274,reports/report_274.png,Lipid Profile,20/01/2025,,,,,,,,,,,,,,,169,50,69,95,19,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P274
+Date: 20/01/2025
+Lipid Profile
+Total Cholesterol: 169 mg/dL
+HDL Cholesterol: 50 mg/dL
+LDL Cholesterol: 69 mg/dL
+Triglycerides: 95 mg/dL
+VLDL Cholesterol: 19 mg/dL"
+P275,reports/report_275.png,Vitamin Panel,02/08/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,78.8,555,12.7,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P275
+Date: 02/08/2026
+Vitamin Panel
+Vitamin D (25-OH): 78.8 ng/mL
+Vitamin B12: 555 pg/mL
+Folate: 12.7 ng/mL"
+P276,reports/report_276.png,Kidney Function Test,16/10/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,2.57,69,8.5,40,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P276
+Date: 16/10/2025
+Kidney Function Test
+Creatinine: 2.57 mg/dL
+Urea: 69 mg/dL
+Uric Acid: 8.5 mg/dL
+BUN: 40 mg/dL"
+P277,reports/report_277.png,Lipid Profile,20/04/2025,,,,,,,,,,,,,,,221,35,195,251,50,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P277
+Date: 20/04/2025
+Lipid Profile
+Total Cholesterol: 221 mg/dL
+HDL Cholesterol: 35 mg/dL
+LDL Cholesterol: 195 mg/dL
+Triglycerides: 251 mg/dL
+VLDL Cholesterol: 50 mg/dL"
+P278,reports/report_278.png,Kidney Function Test,25/02/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,2.43,52,7.9,28,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P278
+Date: 25/02/2026
+Kidney Function Test
+Creatinine: 2.43 mg/dL
+Urea: 52 mg/dL
+Uric Acid: 7.9 mg/dL
+BUN: 28 mg/dL"
+P279,reports/report_279.png,HbA1c / Diabetic Panel,21/09/2026,,,,,,,,,,,,,7.5,,,,,,,,,,,,,,,,,,,,,,,,,168,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P279
+Date: 21/09/2026
+HbA1c / Diabetic Panel
+HbA1c: 7.5 %
+Average Blood Glucose: 168 mg/dL"
+P280,reports/report_280.png,Rapid Test (Malaria/Dengue/Typhoid),26/12/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dengue NS1,Positive,,,,,,,,,"LABORATORY REPORT
+Patient ID: P280
+Date: 26/12/2026
+Rapid Diagnostic Test
+Test: Dengue NS1
+Result: Positive"
+P281,reports/report_281.png,HbA1c / Diabetic Panel,07/03/2025,,,,,,,,,,,,,9.4,,,,,,,,,,,,,,,,,,,,,,,,,223,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P281
+Date: 07/03/2025
+HbA1c / Diabetic Panel
+HbA1c: 9.4 %
+Average Blood Glucose: 223 mg/dL"
+P282,reports/report_282.png,Liver Function Test,12/03/2026,,,,,,,,,,,,,,,,,,,,,,,22,18,0.86,78,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P282
+Date: 12/03/2026
+Liver Function Test
+SGOT (AST): 22 U/L
+SGPT (ALT): 18 U/L
+Bilirubin Total: 0.86 mg/dL
+Alkaline Phosphatase: 78 U/L"
+P283,reports/report_283.png,Liver Function Test,28/01/2026,,,,,,,,,,,,,,,,,,,,,,,50,118,3.01,221,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P283
+Date: 28/01/2026
+Liver Function Test
+SGOT (AST): 50 U/L
+SGPT (ALT): 118 U/L
+Bilirubin Total: 3.01 mg/dL
+Alkaline Phosphatase: 221 U/L"
+P284,reports/report_284.png,Lipid Profile,17/03/2026,,,,,,,,,,,,,,,196,66,91,70,14,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P284
+Date: 17/03/2026
+Lipid Profile
+Total Cholesterol: 196 mg/dL
+HDL Cholesterol: 66 mg/dL
+LDL Cholesterol: 91 mg/dL
+Triglycerides: 70 mg/dL
+VLDL Cholesterol: 14 mg/dL"
+P285,reports/report_285.png,Liver Function Test,27/04/2025,,,,,,,,,,,,,,,,,,,,,,,13,39,1.01,70,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P285
+Date: 27/04/2025
+Liver Function Test
+SGOT (AST): 13 U/L
+SGPT (ALT): 39 U/L
+Bilirubin Total: 1.01 mg/dL
+Alkaline Phosphatase: 70 U/L"
+P286,reports/report_286.png,Prescription,17/02/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dr. Iyer,Levothyroxine 50 mcg - Once daily on empty stomach - 7 days,Losartan 50 mg - Once daily - 5 days,Azithromycin 500 mg - Once daily - 5 days,"PRESCRIPTION
+Patient ID: P286
+Date: 17/02/2026
+Prescription
+Doctor: Dr. Iyer
+Medicine 1: Levothyroxine 50 mcg - Once daily on empty stomach - 7 days
+Medicine 2: Losartan 50 mg - Once daily - 5 days
+Medicine 3: Azithromycin 500 mg - Once daily - 5 days"
+P287,reports/report_287.png,Kidney Function Test,23/03/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,1.1,32,3.9,12,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P287
+Date: 23/03/2025
+Kidney Function Test
+Creatinine: 1.1 mg/dL
+Urea: 32 mg/dL
+Uric Acid: 3.9 mg/dL
+BUN: 12 mg/dL"
+P288,reports/report_288.png,Prescription,03/02/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dr. Singh,Omeprazole 40 mg - Once daily before breakfast - 7 days,,,"PRESCRIPTION
+Patient ID: P288
+Date: 03/02/2026
+Prescription
+Doctor: Dr. Singh
+Medicine 1: Omeprazole 40 mg - Once daily before breakfast - 7 days"
+P289,reports/report_289.png,Prescription,24/10/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dr. Bansal,Azithromycin 250 mg - Once daily - 1 month,,,"PRESCRIPTION
+Patient ID: P289
+Date: 24/10/2025
+Prescription
+Doctor: Dr. Bansal
+Medicine 1: Azithromycin 250 mg - Once daily - 1 month"
+P290,reports/report_290.png,Kidney Function Test,05/09/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,1.01,25,3.6,12,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P290
+Date: 05/09/2026
+Kidney Function Test
+Creatinine: 1.01 mg/dL
+Urea: 25 mg/dL
+Uric Acid: 3.6 mg/dL
+BUN: 12 mg/dL"
+P291,reports/report_291.png,Blood Glucose,27/11/2025,,,,,,,,,,,240,320,6.3,107,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P291
+Date: 27/11/2025
+Blood Glucose Profile
+Fasting Glucose: 240 mg/dL
+Post Meal Glucose: 320 mg/dL
+HbA1c: 6.3 %
+Random Glucose: 107 mg/dL"
+P292,reports/report_292.png,Liver Function Test,27/07/2026,,,,,,,,,,,,,,,,,,,,,,,29,35,0.89,133,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P292
+Date: 27/07/2026
+Liver Function Test
+SGOT (AST): 29 U/L
+SGPT (ALT): 35 U/L
+Bilirubin Total: 0.89 mg/dL
+Alkaline Phosphatase: 133 U/L"
+P293,reports/report_293.png,Lipid Profile,07/05/2025,,,,,,,,,,,,,,,231,30,165,267,53,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P293
+Date: 07/05/2025
+Lipid Profile
+Total Cholesterol: 231 mg/dL
+HDL Cholesterol: 30 mg/dL
+LDL Cholesterol: 165 mg/dL
+Triglycerides: 267 mg/dL
+VLDL Cholesterol: 53 mg/dL"
+P294,reports/report_294.png,Liver Function Test,20/01/2025,,,,,,,,,,,,,,,,,,,,,,,109,79,1.76,237,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P294
+Date: 20/01/2025
+Liver Function Test
+SGOT (AST): 109 U/L
+SGPT (ALT): 79 U/L
+Bilirubin Total: 1.76 mg/dL
+Alkaline Phosphatase: 237 U/L"
+P295,reports/report_295.png,Iron Studies,26/10/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,74,89,286,,,,,"LABORATORY REPORT
+Patient ID: P295
+Date: 26/10/2025
+Iron Studies
+Serum Iron: 74 ug/dL
+Ferritin: 89 ng/mL
+TIBC: 286 ug/dL"
+P296,reports/report_296.png,Rapid Test (Malaria/Dengue/Typhoid),15/06/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Malaria (MP),Negative,,,,,,,,,"LABORATORY REPORT
+Patient ID: P296
+Date: 15/06/2026
+Rapid Diagnostic Test
+Test: Malaria (MP)
+Result: Negative"
+P297,reports/report_297.png,Liver Function Test,18/04/2026,,,,,,,,,,,,,,,,,,,,,,,79,84,2.75,170,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P297
+Date: 18/04/2026
+Liver Function Test
+SGOT (AST): 79 U/L
+SGPT (ALT): 84 U/L
+Bilirubin Total: 2.75 mg/dL
+Alkaline Phosphatase: 170 U/L"
+P298,reports/report_298.png,Electrolyte Panel,19/06/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,138,4.7,99,26,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P298
+Date: 19/06/2026
+Electrolyte Panel
+Sodium (Na+): 138 mmol/L
+Potassium (K+): 4.7 mmol/L
+Chloride (Cl-): 99 mmol/L
+Bicarbonate (HCO3-): 26 mmol/L"
+P299,reports/report_299.png,Prescription,18/02/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dr. Reddy,Glimepiride 4 mg - Once daily before breakfast - 3 days,,,"PRESCRIPTION
+Patient ID: P299
+Date: 18/02/2026
+Prescription
+Doctor: Dr. Reddy
+Medicine 1: Glimepiride 4 mg - Once daily before breakfast - 3 days"
+P300,reports/report_300.png,Coagulation Profile,07/12/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,19.6,2.08,40.4,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P300
+Date: 07/12/2026
+Coagulation Profile
+Prothrombin Time (PT): 19.6 sec
+INR: 2.08
+APTT: 40.4 sec"
+P301,reports/report_301.png,Prescription,14/09/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dr. Bansal,Azithromycin 500 mg - Once daily - 7 days,Cetirizine 10 mg - Once daily at night - 1 month,,"PRESCRIPTION
+Patient ID: P301
+Date: 14/09/2025
+Prescription
+Doctor: Dr. Bansal
+Medicine 1: Azithromycin 500 mg - Once daily - 7 days
+Medicine 2: Cetirizine 10 mg - Once daily at night - 1 month"
+P302,reports/report_302.png,Iron Studies,22/08/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,35,12,484,,,,,"LABORATORY REPORT
+Patient ID: P302
+Date: 22/08/2026
+Iron Studies
+Serum Iron: 35 ug/dL
+Ferritin: 12 ng/mL
+TIBC: 484 ug/dL"
+P303,reports/report_303.png,Rapid Test (Malaria/Dengue/Typhoid),18/12/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dengue NS1,Negative,,,,,,,,,"LABORATORY REPORT
+Patient ID: P303
+Date: 18/12/2025
+Rapid Diagnostic Test
+Test: Dengue NS1
+Result: Negative"
+P304,reports/report_304.png,Cardiac Markers,08/08/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.014,3,3.0,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P304
+Date: 08/08/2025
+Cardiac Markers
+Troponin I: 0.014 ng/mL
+CK-MB: 3 U/L
+CRP: 3.0 mg/L"
+P305,reports/report_305.png,Electrolyte Panel,02/09/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,142,4.2,99,25,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P305
+Date: 02/09/2026
+Electrolyte Panel
+Sodium (Na+): 142 mmol/L
+Potassium (K+): 4.2 mmol/L
+Chloride (Cl-): 99 mmol/L
+Bicarbonate (HCO3-): 25 mmol/L"
+P306,reports/report_306.png,Liver Function Test,27/05/2026,,,,,,,,,,,,,,,,,,,,,,,82,73,2.23,291,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P306
+Date: 27/05/2026
+Liver Function Test
+SGOT (AST): 82 U/L
+SGPT (ALT): 73 U/L
+Bilirubin Total: 2.23 mg/dL
+Alkaline Phosphatase: 291 U/L"
+P307,reports/report_307.png,Rapid Test (Malaria/Dengue/Typhoid),01/05/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Malaria (MP),Positive,,,,,,,,,"LABORATORY REPORT
+Patient ID: P307
+Date: 01/05/2025
+Rapid Diagnostic Test
+Test: Malaria (MP)
+Result: Positive"
+P308,reports/report_308.png,Cardiac Markers,23/02/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.135,73,29.8,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P308
+Date: 23/02/2026
+Cardiac Markers
+Troponin I: 0.135 ng/mL
+CK-MB: 73 U/L
+CRP: 29.8 mg/L"
+P309,reports/report_309.png,Lipid Profile,11/02/2026,,,,,,,,,,,,,,,219,34,181,266,53,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P309
+Date: 11/02/2026
+Lipid Profile
+Total Cholesterol: 219 mg/dL
+HDL Cholesterol: 34 mg/dL
+LDL Cholesterol: 181 mg/dL
+Triglycerides: 266 mg/dL
+VLDL Cholesterol: 53 mg/dL"
+P310,reports/report_310.png,HbA1c / Diabetic Panel,13/08/2026,,,,,,,,,,,,,5.7,,,,,,,,,,,,,,,,,,,,,,,,,116,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P310
+Date: 13/08/2026
+HbA1c / Diabetic Panel
+HbA1c: 5.7 %
+Average Blood Glucose: 116 mg/dL"
+P311,reports/report_311.png,Urine Routine,01/06/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dark Yellow,6.6,1.019,Nil,Nil,1,2,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P311
+Date: 01/06/2025
+Urine Routine & Microscopy
+Color: Dark Yellow
+pH: 6.6
+Specific Gravity: 1.019
+Protein: Nil
+Glucose: Nil
+Pus Cells: 1 /hpf
+RBC: 2 /hpf"
+P312,reports/report_312.png,Thyroid Profile,27/03/2025,,,,,,,,,,,,,,,,,,,,2.23,0.84,5.7,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P312
+Date: 27/03/2025
+Thyroid Profile
+TSH: 2.23 uIU/mL
+T3: 0.84 ng/mL
+T4: 5.7 ug/dL"
+P313,reports/report_313.png,Blood Glucose,15/06/2026,,,,,,,,,,,240,304,6.3,191,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P313
+Date: 15/06/2026
+Blood Glucose Profile
+Fasting Glucose: 240 mg/dL
+Post Meal Glucose: 304 mg/dL
+HbA1c: 6.3 %
+Random Glucose: 191 mg/dL"
+P314,reports/report_314.png,Electrolyte Panel,13/08/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,139,5.0,106,25,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P314
+Date: 13/08/2026
+Electrolyte Panel
+Sodium (Na+): 139 mmol/L
+Potassium (K+): 5.0 mmol/L
+Chloride (Cl-): 106 mmol/L
+Bicarbonate (HCO3-): 25 mmol/L"
+P315,reports/report_315.png,Vitamin Panel,08/08/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,63.3,331,9.5,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P315
+Date: 08/08/2026
+Vitamin Panel
+Vitamin D (25-OH): 63.3 ng/mL
+Vitamin B12: 331 pg/mL
+Folate: 9.5 ng/mL"
+P316,reports/report_316.png,HbA1c / Diabetic Panel,23/07/2025,,,,,,,,,,,,,7.2,,,,,,,,,,,,,,,,,,,,,,,,,159,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P316
+Date: 23/07/2025
+HbA1c / Diabetic Panel
+HbA1c: 7.2 %
+Average Blood Glucose: 159 mg/dL"
+P317,reports/report_317.png,Lipid Profile,07/07/2026,,,,,,,,,,,,,,,176,53,113,60,12,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P317
+Date: 07/07/2026
+Lipid Profile
+Total Cholesterol: 176 mg/dL
+HDL Cholesterol: 53 mg/dL
+LDL Cholesterol: 113 mg/dL
+Triglycerides: 60 mg/dL
+VLDL Cholesterol: 12 mg/dL"
+P318,reports/report_318.png,Lipid Profile,14/11/2025,,,,,,,,,,,,,,,161,48,123,90,18,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P318
+Date: 14/11/2025
+Lipid Profile
+Total Cholesterol: 161 mg/dL
+HDL Cholesterol: 48 mg/dL
+LDL Cholesterol: 123 mg/dL
+Triglycerides: 90 mg/dL
+VLDL Cholesterol: 18 mg/dL"
+P319,reports/report_319.png,Blood Glucose,11/05/2026,,,,,,,,,,,82,135,5.5,207,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P319
+Date: 11/05/2026
+Blood Glucose Profile
+Fasting Glucose: 82 mg/dL
+Post Meal Glucose: 135 mg/dL
+HbA1c: 5.5 %
+Random Glucose: 207 mg/dL"
+P320,reports/report_320.png,Liver Function Test,25/11/2025,,,,,,,,,,,,,,,,,,,,,,,32,19,0.21,83,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P320
+Date: 25/11/2025
+Liver Function Test
+SGOT (AST): 32 U/L
+SGPT (ALT): 19 U/L
+Bilirubin Total: 0.21 mg/dL
+Alkaline Phosphatase: 83 U/L"
+P321,reports/report_321.png,Liver Function Test,13/02/2025,,,,,,,,,,,,,,,,,,,,,,,109,75,1.76,271,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P321
+Date: 13/02/2025
+Liver Function Test
+SGOT (AST): 109 U/L
+SGPT (ALT): 75 U/L
+Bilirubin Total: 1.76 mg/dL
+Alkaline Phosphatase: 271 U/L"
+P322,reports/report_322.png,Vitamin Panel,06/01/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,15.3,159,2.3,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P322
+Date: 06/01/2026
+Vitamin Panel
+Vitamin D (25-OH): 15.3 ng/mL
+Vitamin B12: 159 pg/mL
+Folate: 2.3 ng/mL"
+P323,reports/report_323.png,Kidney Function Test,07/03/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,0.95,12,4.9,18,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P323
+Date: 07/03/2025
+Kidney Function Test
+Creatinine: 0.95 mg/dL
+Urea: 12 mg/dL
+Uric Acid: 4.9 mg/dL
+BUN: 18 mg/dL"
+P324,reports/report_324.png,Rapid Test (Malaria/Dengue/Typhoid),10/05/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Typhoid (Widal),Negative,,,,,,,,,"LABORATORY REPORT
+Patient ID: P324
+Date: 10/05/2025
+Rapid Diagnostic Test
+Test: Typhoid (Widal)
+Result: Negative"
+P325,reports/report_325.png,HbA1c / Diabetic Panel,08/07/2026,,,,,,,,,,,,,5.7,,,,,,,,,,,,,,,,,,,,,,,,,116,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P325
+Date: 08/07/2026
+HbA1c / Diabetic Panel
+HbA1c: 5.7 %
+Average Blood Glucose: 116 mg/dL"
+P326,reports/report_326.png,Prescription,25/08/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dr. Khan,Losartan 50 mg - Once daily - 3 days,Pantoprazole 40 mg - Once daily - 10 days,,"PRESCRIPTION
+Patient ID: P326
+Date: 25/08/2025
+Prescription
+Doctor: Dr. Khan
+Medicine 1: Losartan 50 mg - Once daily - 3 days
+Medicine 2: Pantoprazole 40 mg - Once daily - 10 days"
+P327,reports/report_327.png,Lipid Profile,24/07/2025,,,,,,,,,,,,,,,220,30,143,224,45,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P327
+Date: 24/07/2025
+Lipid Profile
+Total Cholesterol: 220 mg/dL
+HDL Cholesterol: 30 mg/dL
+LDL Cholesterol: 143 mg/dL
+Triglycerides: 224 mg/dL
+VLDL Cholesterol: 45 mg/dL"
+P328,reports/report_328.png,Urine Routine,13/03/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Yellow,6.3,1.021,Nil,Nil,3,1,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P328
+Date: 13/03/2026
+Urine Routine & Microscopy
+Color: Yellow
+pH: 6.3
+Specific Gravity: 1.021
+Protein: Nil
+Glucose: Nil
+Pus Cells: 3 /hpf
+RBC: 1 /hpf"
+P329,reports/report_329.png,Electrolyte Panel,16/02/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,142,4.7,98,25,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P329
+Date: 16/02/2026
+Electrolyte Panel
+Sodium (Na+): 142 mmol/L
+Potassium (K+): 4.7 mmol/L
+Chloride (Cl-): 98 mmol/L
+Bicarbonate (HCO3-): 25 mmol/L"
+P330,reports/report_330.png,Liver Function Test,18/10/2025,,,,,,,,,,,,,,,,,,,,,,,25,8,0.76,120,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P330
+Date: 18/10/2025
+Liver Function Test
+SGOT (AST): 25 U/L
+SGPT (ALT): 8 U/L
+Bilirubin Total: 0.76 mg/dL
+Alkaline Phosphatase: 120 U/L"
+P331,reports/report_331.png,Thyroid Profile,26/12/2026,,,,,,,,,,,,,,,,,,,,4.27,1.79,7.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P331
+Date: 26/12/2026
+Thyroid Profile
+TSH: 4.27 uIU/mL
+T3: 1.79 ng/mL
+T4: 7.0 ug/dL"
+P332,reports/report_332.png,Urine Routine,06/03/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Pale Yellow,5.1,1.016,Nil,Nil,2,2,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P332
+Date: 06/03/2026
+Urine Routine & Microscopy
+Color: Pale Yellow
+pH: 5.1
+Specific Gravity: 1.016
+Protein: Nil
+Glucose: Nil
+Pus Cells: 2 /hpf
+RBC: 2 /hpf"
+P333,reports/report_333.png,Iron Studies,24/09/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,130,106,355,,,,,"LABORATORY REPORT
+Patient ID: P333
+Date: 24/09/2025
+Iron Studies
+Serum Iron: 130 ug/dL
+Ferritin: 106 ng/mL
+TIBC: 355 ug/dL"
+P334,reports/report_334.png,Rapid Test (Malaria/Dengue/Typhoid),20/06/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Malaria (MP),Negative,,,,,,,,,"LABORATORY REPORT
+Patient ID: P334
+Date: 20/06/2026
+Rapid Diagnostic Test
+Test: Malaria (MP)
+Result: Negative"
+P335,reports/report_335.png,Electrolyte Panel,25/08/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,122,5.9,90,19,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P335
+Date: 25/08/2026
+Electrolyte Panel
+Sodium (Na+): 122 mmol/L
+Potassium (K+): 5.9 mmol/L
+Chloride (Cl-): 90 mmol/L
+Bicarbonate (HCO3-): 19 mmol/L"
+P336,reports/report_336.png,Urine Routine,02/08/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Straw Colored,5.9,1.014,Nil,Nil,0,1,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P336
+Date: 02/08/2026
+Urine Routine & Microscopy
+Color: Straw Colored
+pH: 5.9
+Specific Gravity: 1.014
+Protein: Nil
+Glucose: Nil
+Pus Cells: 0 /hpf
+RBC: 1 /hpf"
+P337,reports/report_337.png,HbA1c / Diabetic Panel,02/09/2026,,,,,,,,,,,,,5.7,,,,,,,,,,,,,,,,,,,,,,,,,116,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P337
+Date: 02/09/2026
+HbA1c / Diabetic Panel
+HbA1c: 5.7 %
+Average Blood Glucose: 116 mg/dL"
+P338,reports/report_338.png,Cardiac Markers,08/08/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.865,68,29.4,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P338
+Date: 08/08/2026
+Cardiac Markers
+Troponin I: 0.865 ng/mL
+CK-MB: 68 U/L
+CRP: 29.4 mg/L"
+P339,reports/report_339.png,HbA1c / Diabetic Panel,23/10/2025,,,,,,,,,,,,,5.9,,,,,,,,,,,,,,,,,,,,,,,,,122,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P339
+Date: 23/10/2025
+HbA1c / Diabetic Panel
+HbA1c: 5.9 %
+Average Blood Glucose: 122 mg/dL"
+P340,reports/report_340.png,Lipid Profile,13/12/2025,,,,,,,,,,,,,,,233,29,182,294,59,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P340
+Date: 13/12/2025
+Lipid Profile
+Total Cholesterol: 233 mg/dL
+HDL Cholesterol: 29 mg/dL
+LDL Cholesterol: 182 mg/dL
+Triglycerides: 294 mg/dL
+VLDL Cholesterol: 59 mg/dL"
+P341,reports/report_341.png,Rapid Test (Malaria/Dengue/Typhoid),21/01/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Typhoid (Widal),Negative,,,,,,,,,"LABORATORY REPORT
+Patient ID: P341
+Date: 21/01/2026
+Rapid Diagnostic Test
+Test: Typhoid (Widal)
+Result: Negative"
+P342,reports/report_342.png,Cardiac Markers,16/05/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.017,7,3.3,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P342
+Date: 16/05/2026
+Cardiac Markers
+Troponin I: 0.017 ng/mL
+CK-MB: 7 U/L
+CRP: 3.3 mg/L"
+P343,reports/report_343.png,Cardiac Markers,21/05/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.198,71,19.0,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P343
+Date: 21/05/2026
+Cardiac Markers
+Troponin I: 0.198 ng/mL
+CK-MB: 71 U/L
+CRP: 19.0 mg/L"
+P344,reports/report_344.png,CBC,21/05/2025,12.4,8725,264922,97,5.6,42.7,85.7,30.0,35.5,B+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P344
+Date: 21/05/2025
+Complete Blood Count
+Hemoglobin: 12.4 g/dL
+WBC: 8725 /uL
+Platelets: 264922 /uL
+Glucose: 97 mg/dL
+RBC: 5.6 million/uL
+Hematocrit: 42.7 %
+MCV: 85.7 fL
+MCH: 30.0 pg
+MCHC: 35.5 g/dL
+Blood Group: B+"
+P345,reports/report_345.png,Rapid Test (Malaria/Dengue/Typhoid),03/07/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Typhoid (Widal),Negative,,,,,,,,,"LABORATORY REPORT
+Patient ID: P345
+Date: 03/07/2025
+Rapid Diagnostic Test
+Test: Typhoid (Widal)
+Result: Negative"
+P346,reports/report_346.png,Kidney Function Test,13/09/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,1.3,17,3.7,7,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P346
+Date: 13/09/2025
+Kidney Function Test
+Creatinine: 1.3 mg/dL
+Urea: 17 mg/dL
+Uric Acid: 3.7 mg/dL
+BUN: 7 mg/dL"
+P347,reports/report_347.png,Liver Function Test,17/02/2025,,,,,,,,,,,,,,,,,,,,,,,86,68,1.93,281,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P347
+Date: 17/02/2025
+Liver Function Test
+SGOT (AST): 86 U/L
+SGPT (ALT): 68 U/L
+Bilirubin Total: 1.93 mg/dL
+Alkaline Phosphatase: 281 U/L"
+P348,reports/report_348.png,HbA1c / Diabetic Panel,12/04/2025,,,,,,,,,,,,,6.3,,,,,,,,,,,,,,,,,,,,,,,,,134,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P348
+Date: 12/04/2025
+HbA1c / Diabetic Panel
+HbA1c: 6.3 %
+Average Blood Glucose: 134 mg/dL"
+P349,reports/report_349.png,Iron Studies,23/10/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,164,256,345,,,,,"LABORATORY REPORT
+Patient ID: P349
+Date: 23/10/2026
+Iron Studies
+Serum Iron: 164 ug/dL
+Ferritin: 256 ng/mL
+TIBC: 345 ug/dL"
+P350,reports/report_350.png,HbA1c / Diabetic Panel,10/09/2026,,,,,,,,,,,,,4.8,,,,,,,,,,,,,,,,,,,,,,,,,91,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P350
+Date: 10/09/2026
+HbA1c / Diabetic Panel
+HbA1c: 4.8 %
+Average Blood Glucose: 91 mg/dL"
+P351,reports/report_351.png,Blood Glucose,01/09/2025,,,,,,,,,,,239,291,6.6,142,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P351
+Date: 01/09/2025
+Blood Glucose Profile
+Fasting Glucose: 239 mg/dL
+Post Meal Glucose: 291 mg/dL
+HbA1c: 6.6 %
+Random Glucose: 142 mg/dL"
+P352,reports/report_352.png,CBC,14/06/2026,14.4,8090,171372,78,5.73,45.0,89.6,32.9,36.2,O-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P352
+Date: 14/06/2026
+Complete Blood Count
+Hemoglobin: 14.4 g/dL
+WBC: 8090 /uL
+Platelets: 171372 /uL
+Glucose: 78 mg/dL
+RBC: 5.73 million/uL
+Hematocrit: 45.0 %
+MCV: 89.6 fL
+MCH: 32.9 pg
+MCHC: 36.2 g/dL
+Blood Group: O-"
+P353,reports/report_353.png,Iron Studies,21/03/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,104,151,301,,,,,"LABORATORY REPORT
+Patient ID: P353
+Date: 21/03/2025
+Iron Studies
+Serum Iron: 104 ug/dL
+Ferritin: 151 ng/mL
+TIBC: 301 ug/dL"
+P354,reports/report_354.png,Prescription,03/07/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dr. Bansal,Cetirizine 10 mg - Once daily at night - 5 days,Amoxicillin 500 mg - Thrice daily - 3 days,Amlodipine 5 mg - Once daily - 5 days,"PRESCRIPTION
+Patient ID: P354
+Date: 03/07/2025
+Prescription
+Doctor: Dr. Bansal
+Medicine 1: Cetirizine 10 mg - Once daily at night - 5 days
+Medicine 2: Amoxicillin 500 mg - Thrice daily - 3 days
+Medicine 3: Amlodipine 5 mg - Once daily - 5 days"
+P355,reports/report_355.png,Blood Glucose,06/11/2025,,,,,,,,,,,94,161,4.9,92,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P355
+Date: 06/11/2025
+Blood Glucose Profile
+Fasting Glucose: 94 mg/dL
+Post Meal Glucose: 161 mg/dL
+HbA1c: 4.9 %
+Random Glucose: 92 mg/dL"
+P356,reports/report_356.png,Coagulation Profile,11/06/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,12.4,1.0,33.3,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P356
+Date: 11/06/2025
+Coagulation Profile
+Prothrombin Time (PT): 12.4 sec
+INR: 1.0
+APTT: 33.3 sec"
+P357,reports/report_357.png,HbA1c / Diabetic Panel,22/12/2025,,,,,,,,,,,,,7.6,,,,,,,,,,,,,,,,,,,,,,,,,171,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P357
+Date: 22/12/2025
+HbA1c / Diabetic Panel
+HbA1c: 7.6 %
+Average Blood Glucose: 171 mg/dL"
+P358,reports/report_358.png,HbA1c / Diabetic Panel,14/02/2025,,,,,,,,,,,,,5.3,,,,,,,,,,,,,,,,,,,,,,,,,105,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P358
+Date: 14/02/2025
+HbA1c / Diabetic Panel
+HbA1c: 5.3 %
+Average Blood Glucose: 105 mg/dL"
+P359,reports/report_359.png,Cardiac Markers,05/05/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.607,36,11.9,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P359
+Date: 05/05/2025
+Cardiac Markers
+Troponin I: 0.607 ng/mL
+CK-MB: 36 U/L
+CRP: 11.9 mg/L"
+P360,reports/report_360.png,Cardiac Markers,23/07/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.201,88,18.8,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P360
+Date: 23/07/2025
+Cardiac Markers
+Troponin I: 0.201 ng/mL
+CK-MB: 88 U/L
+CRP: 18.8 mg/L"
+P361,reports/report_361.png,Coagulation Profile,17/09/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,12.2,1.01,32.9,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P361
+Date: 17/09/2025
+Coagulation Profile
+Prothrombin Time (PT): 12.2 sec
+INR: 1.01
+APTT: 32.9 sec"
+P362,reports/report_362.png,Iron Studies,07/04/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,73,43,262,,,,,"LABORATORY REPORT
+Patient ID: P362
+Date: 07/04/2025
+Iron Studies
+Serum Iron: 73 ug/dL
+Ferritin: 43 ng/mL
+TIBC: 262 ug/dL"
+P363,reports/report_363.png,Lipid Profile,19/05/2025,,,,,,,,,,,,,,,159,45,80,90,18,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P363
+Date: 19/05/2025
+Lipid Profile
+Total Cholesterol: 159 mg/dL
+HDL Cholesterol: 45 mg/dL
+LDL Cholesterol: 80 mg/dL
+Triglycerides: 90 mg/dL
+VLDL Cholesterol: 18 mg/dL"
+P364,reports/report_364.png,Thyroid Profile,04/04/2026,,,,,,,,,,,,,,,,,,,,3.39,0.98,5.1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P364
+Date: 04/04/2026
+Thyroid Profile
+TSH: 3.39 uIU/mL
+T3: 0.98 ng/mL
+T4: 5.1 ug/dL"
+P365,reports/report_365.png,Rapid Test (Malaria/Dengue/Typhoid),18/04/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dengue NS1,Negative,,,,,,,,,"LABORATORY REPORT
+Patient ID: P365
+Date: 18/04/2026
+Rapid Diagnostic Test
+Test: Dengue NS1
+Result: Negative"
+P366,reports/report_366.png,Electrolyte Panel,25/10/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,129,6.4,92,16,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P366
+Date: 25/10/2026
+Electrolyte Panel
+Sodium (Na+): 129 mmol/L
+Potassium (K+): 6.4 mmol/L
+Chloride (Cl-): 92 mmol/L
+Bicarbonate (HCO3-): 16 mmol/L"
+P367,reports/report_367.png,CBC,20/06/2026,8.9,10313,102387,167,3.76,37.2,92.9,27.9,31.2,AB-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P367
+Date: 20/06/2026
+Complete Blood Count
+Hemoglobin: 8.9 g/dL
+WBC: 10313 /uL
+Platelets: 102387 /uL
+Glucose: 167 mg/dL
+RBC: 3.76 million/uL
+Hematocrit: 37.2 %
+MCV: 92.9 fL
+MCH: 27.9 pg
+MCHC: 31.2 g/dL
+Blood Group: AB-"
+P368,reports/report_368.png,Prescription,14/08/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dr. Verma,Omeprazole 20 mg - Once daily before breakfast - 1 month,,,"PRESCRIPTION
+Patient ID: P368
+Date: 14/08/2025
+Prescription
+Doctor: Dr. Verma
+Medicine 1: Omeprazole 20 mg - Once daily before breakfast - 1 month"
+P369,reports/report_369.png,Blood Glucose,26/12/2025,,,,,,,,,,,95,170,5.1,179,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P369
+Date: 26/12/2025
+Blood Glucose Profile
+Fasting Glucose: 95 mg/dL
+Post Meal Glucose: 170 mg/dL
+HbA1c: 5.1 %
+Random Glucose: 179 mg/dL"
+P370,reports/report_370.png,Kidney Function Test,18/11/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,1.04,27,3.7,19,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P370
+Date: 18/11/2026
+Kidney Function Test
+Creatinine: 1.04 mg/dL
+Urea: 27 mg/dL
+Uric Acid: 3.7 mg/dL
+BUN: 19 mg/dL"
+P371,reports/report_371.png,Thyroid Profile,09/01/2025,,,,,,,,,,,,,,,,,,,,2.83,1.96,7.1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P371
+Date: 09/01/2025
+Thyroid Profile
+TSH: 2.83 uIU/mL
+T3: 1.96 ng/mL
+T4: 7.1 ug/dL"
+P372,reports/report_372.png,Coagulation Profile,19/05/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,13.3,1.08,29.9,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P372
+Date: 19/05/2025
+Coagulation Profile
+Prothrombin Time (PT): 13.3 sec
+INR: 1.08
+APTT: 29.9 sec"
+P373,reports/report_373.png,Blood Glucose,27/05/2026,,,,,,,,,,,107,184,5.5,98,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P373
+Date: 27/05/2026
+Blood Glucose Profile
+Fasting Glucose: 107 mg/dL
+Post Meal Glucose: 184 mg/dL
+HbA1c: 5.5 %
+Random Glucose: 98 mg/dL"
+P374,reports/report_374.png,Iron Studies,10/01/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,135,56,384,,,,,"LABORATORY REPORT
+Patient ID: P374
+Date: 10/01/2026
+Iron Studies
+Serum Iron: 135 ug/dL
+Ferritin: 56 ng/mL
+TIBC: 384 ug/dL"
+P375,reports/report_375.png,CBC,12/11/2025,15.6,4531,298460,76,5.64,47.8,86.5,25.5,32.4,AB+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P375
+Date: 12/11/2025
+Complete Blood Count
+Hemoglobin: 15.6 g/dL
+WBC: 4531 /uL
+Platelets: 298460 /uL
+Glucose: 76 mg/dL
+RBC: 5.64 million/uL
+Hematocrit: 47.8 %
+MCV: 86.5 fL
+MCH: 25.5 pg
+MCHC: 32.4 g/dL
+Blood Group: AB+"
+P376,reports/report_376.png,Urine Routine,17/05/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Yellow,5.9,1.024,++,Trace,5,8,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P376
+Date: 17/05/2025
+Urine Routine & Microscopy
+Color: Yellow
+pH: 5.9
+Specific Gravity: 1.024
+Protein: ++
+Glucose: Trace
+Pus Cells: 5 /hpf
+RBC: 8 /hpf"
+P377,reports/report_377.png,Lipid Profile,10/10/2026,,,,,,,,,,,,,,,141,50,94,84,17,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P377
+Date: 10/10/2026
+Lipid Profile
+Total Cholesterol: 141 mg/dL
+HDL Cholesterol: 50 mg/dL
+LDL Cholesterol: 94 mg/dL
+Triglycerides: 84 mg/dL
+VLDL Cholesterol: 17 mg/dL"
+P378,reports/report_378.png,Urine Routine,11/07/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Pale Yellow,5.2,1.03,Nil,Nil,0,2,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P378
+Date: 11/07/2025
+Urine Routine & Microscopy
+Color: Pale Yellow
+pH: 5.2
+Specific Gravity: 1.03
+Protein: Nil
+Glucose: Nil
+Pus Cells: 0 /hpf
+RBC: 2 /hpf"
+P379,reports/report_379.png,Iron Studies,15/06/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,55,5,498,,,,,"LABORATORY REPORT
+Patient ID: P379
+Date: 15/06/2025
+Iron Studies
+Serum Iron: 55 ug/dL
+Ferritin: 5 ng/mL
+TIBC: 498 ug/dL"
+P380,reports/report_380.png,Rapid Test (Malaria/Dengue/Typhoid),01/12/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dengue NS1,Negative,,,,,,,,,"LABORATORY REPORT
+Patient ID: P380
+Date: 01/12/2025
+Rapid Diagnostic Test
+Test: Dengue NS1
+Result: Negative"
+P381,reports/report_381.png,HbA1c / Diabetic Panel,20/02/2025,,,,,,,,,,,,,6.6,,,,,,,,,,,,,,,,,,,,,,,,,142,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P381
+Date: 20/02/2025
+HbA1c / Diabetic Panel
+HbA1c: 6.6 %
+Average Blood Glucose: 142 mg/dL"
+P382,reports/report_382.png,HbA1c / Diabetic Panel,04/08/2025,,,,,,,,,,,,,8.6,,,,,,,,,,,,,,,,,,,,,,,,,200,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P382
+Date: 04/08/2025
+HbA1c / Diabetic Panel
+HbA1c: 8.6 %
+Average Blood Glucose: 200 mg/dL"
+P383,reports/report_383.png,Iron Studies,19/10/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,157,52,321,,,,,"LABORATORY REPORT
+Patient ID: P383
+Date: 19/10/2026
+Iron Studies
+Serum Iron: 157 ug/dL
+Ferritin: 52 ng/mL
+TIBC: 321 ug/dL"
+P384,reports/report_384.png,Kidney Function Test,05/10/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,1.15,14,4.1,7,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P384
+Date: 05/10/2025
+Kidney Function Test
+Creatinine: 1.15 mg/dL
+Urea: 14 mg/dL
+Uric Acid: 4.1 mg/dL
+BUN: 7 mg/dL"
+P385,reports/report_385.png,CBC,23/11/2025,15.5,4307,315460,105,4.49,44.2,86.9,26.9,31.2,O+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P385
+Date: 23/11/2025
+Complete Blood Count
+Hemoglobin: 15.5 g/dL
+WBC: 4307 /uL
+Platelets: 315460 /uL
+Glucose: 105 mg/dL
+RBC: 4.49 million/uL
+Hematocrit: 44.2 %
+MCV: 86.9 fL
+MCH: 26.9 pg
+MCHC: 31.2 g/dL
+Blood Group: O+"
+P386,reports/report_386.png,Iron Studies,13/02/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,33,17,490,,,,,"LABORATORY REPORT
+Patient ID: P386
+Date: 13/02/2025
+Iron Studies
+Serum Iron: 33 ug/dL
+Ferritin: 17 ng/mL
+TIBC: 490 ug/dL"
+P387,reports/report_387.png,Kidney Function Test,23/07/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,0.85,15,4.9,11,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P387
+Date: 23/07/2026
+Kidney Function Test
+Creatinine: 0.85 mg/dL
+Urea: 15 mg/dL
+Uric Acid: 4.9 mg/dL
+BUN: 11 mg/dL"
+P388,reports/report_388.png,Urine Routine,10/04/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Pale Yellow,6.5,1.017,Trace,+,9,10,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P388
+Date: 10/04/2025
+Urine Routine & Microscopy
+Color: Pale Yellow
+pH: 6.5
+Specific Gravity: 1.017
+Protein: Trace
+Glucose: +
+Pus Cells: 9 /hpf
+RBC: 10 /hpf"
+P389,reports/report_389.png,Kidney Function Test,26/06/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,0.62,36,5.1,7,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P389
+Date: 26/06/2025
+Kidney Function Test
+Creatinine: 0.62 mg/dL
+Urea: 36 mg/dL
+Uric Acid: 5.1 mg/dL
+BUN: 7 mg/dL"
+P390,reports/report_390.png,Prescription,07/05/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dr. Khan,Levothyroxine 25 mcg - Once daily on empty stomach - 7 days,Atorvastatin 10 mg - Once daily at night - 10 days,,"PRESCRIPTION
+Patient ID: P390
+Date: 07/05/2026
+Prescription
+Doctor: Dr. Khan
+Medicine 1: Levothyroxine 25 mcg - Once daily on empty stomach - 7 days
+Medicine 2: Atorvastatin 10 mg - Once daily at night - 10 days"
+P391,reports/report_391.png,HbA1c / Diabetic Panel,07/10/2026,,,,,,,,,,,,,6.3,,,,,,,,,,,,,,,,,,,,,,,,,134,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P391
+Date: 07/10/2026
+HbA1c / Diabetic Panel
+HbA1c: 6.3 %
+Average Blood Glucose: 134 mg/dL"
+P392,reports/report_392.png,Blood Glucose,10/12/2025,,,,,,,,,,,91,167,5.2,109,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P392
+Date: 10/12/2025
+Blood Glucose Profile
+Fasting Glucose: 91 mg/dL
+Post Meal Glucose: 167 mg/dL
+HbA1c: 5.2 %
+Random Glucose: 109 mg/dL"
+P393,reports/report_393.png,CBC,07/12/2026,12.2,6744,176269,80,4.54,48.8,95.5,29.8,32.9,O+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P393
+Date: 07/12/2026
+Complete Blood Count
+Hemoglobin: 12.2 g/dL
+WBC: 6744 /uL
+Platelets: 176269 /uL
+Glucose: 80 mg/dL
+RBC: 4.54 million/uL
+Hematocrit: 48.8 %
+MCV: 95.5 fL
+MCH: 29.8 pg
+MCHC: 32.9 g/dL
+Blood Group: O+"
+P394,reports/report_394.png,Coagulation Profile,24/10/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,17.7,1.81,52.1,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P394
+Date: 24/10/2025
+Coagulation Profile
+Prothrombin Time (PT): 17.7 sec
+INR: 1.81
+APTT: 52.1 sec"
+P395,reports/report_395.png,Liver Function Test,14/03/2026,,,,,,,,,,,,,,,,,,,,,,,29,36,0.32,70,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P395
+Date: 14/03/2026
+Liver Function Test
+SGOT (AST): 29 U/L
+SGPT (ALT): 36 U/L
+Bilirubin Total: 0.32 mg/dL
+Alkaline Phosphatase: 70 U/L"
+P396,reports/report_396.png,CBC,12/02/2026,15.1,4926,256702,99,4.91,43.4,87.1,26.3,32.8,A-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P396
+Date: 12/02/2026
+Complete Blood Count
+Hemoglobin: 15.1 g/dL
+WBC: 4926 /uL
+Platelets: 256702 /uL
+Glucose: 99 mg/dL
+RBC: 4.91 million/uL
+Hematocrit: 43.4 %
+MCV: 87.1 fL
+MCH: 26.3 pg
+MCHC: 32.8 g/dL
+Blood Group: A-"
+P397,reports/report_397.png,Cardiac Markers,15/01/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.592,66,29.2,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P397
+Date: 15/01/2025
+Cardiac Markers
+Troponin I: 0.592 ng/mL
+CK-MB: 66 U/L
+CRP: 29.2 mg/L"
+P398,reports/report_398.png,Coagulation Profile,13/06/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,11.8,0.94,29.7,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P398
+Date: 13/06/2025
+Coagulation Profile
+Prothrombin Time (PT): 11.8 sec
+INR: 0.94
+APTT: 29.7 sec"
+P399,reports/report_399.png,Urine Routine,17/06/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Yellow,7.5,1.013,+,Trace,4,6,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P399
+Date: 17/06/2025
+Urine Routine & Microscopy
+Color: Yellow
+pH: 7.5
+Specific Gravity: 1.013
+Protein: +
+Glucose: Trace
+Pus Cells: 4 /hpf
+RBC: 6 /hpf"
+P400,reports/report_400.png,Rapid Test (Malaria/Dengue/Typhoid),28/05/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Typhoid (Widal),Positive,1:80,,,,,,,,"LABORATORY REPORT
+Patient ID: P400
+Date: 28/05/2026
+Rapid Diagnostic Test
+Test: Typhoid (Widal)
+Result: Positive
+Titre: 1:80"
+P401,reports/report_401.png,Thyroid Profile,16/03/2026,,,,,,,,,,,,,,,,,,,,0.71,0.92,8.8,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P401
+Date: 16/03/2026
+Thyroid Profile
+TSH: 0.71 uIU/mL
+T3: 0.92 ng/mL
+T4: 8.8 ug/dL"
+P402,reports/report_402.png,Coagulation Profile,16/02/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,11.4,1.09,30.5,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P402
+Date: 16/02/2025
+Coagulation Profile
+Prothrombin Time (PT): 11.4 sec
+INR: 1.09
+APTT: 30.5 sec"
+P403,reports/report_403.png,Liver Function Test,16/09/2026,,,,,,,,,,,,,,,,,,,,,,,18,15,0.89,86,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P403
+Date: 16/09/2026
+Liver Function Test
+SGOT (AST): 18 U/L
+SGPT (ALT): 15 U/L
+Bilirubin Total: 0.89 mg/dL
+Alkaline Phosphatase: 86 U/L"
+P404,reports/report_404.png,Prescription,07/10/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dr. Rao,Cetirizine 10 mg - Once daily at night - 10 days,Levothyroxine 100 mcg - Once daily on empty stomach - 3 days,Atorvastatin 10 mg - Once daily at night - 3 days,"PRESCRIPTION
+Patient ID: P404
+Date: 07/10/2026
+Prescription
+Doctor: Dr. Rao
+Medicine 1: Cetirizine 10 mg - Once daily at night - 10 days
+Medicine 2: Levothyroxine 100 mcg - Once daily on empty stomach - 3 days
+Medicine 3: Atorvastatin 10 mg - Once daily at night - 3 days"
+P405,reports/report_405.png,Coagulation Profile,03/08/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,12.1,1.16,34.2,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P405
+Date: 03/08/2025
+Coagulation Profile
+Prothrombin Time (PT): 12.1 sec
+INR: 1.16
+APTT: 34.2 sec"
+P406,reports/report_406.png,Lipid Profile,03/07/2025,,,,,,,,,,,,,,,243,34,146,239,48,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P406
+Date: 03/07/2025
+Lipid Profile
+Total Cholesterol: 243 mg/dL
+HDL Cholesterol: 34 mg/dL
+LDL Cholesterol: 146 mg/dL
+Triglycerides: 239 mg/dL
+VLDL Cholesterol: 48 mg/dL"
+P407,reports/report_407.png,Liver Function Test,27/04/2026,,,,,,,,,,,,,,,,,,,,,,,32,28,1.08,126,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P407
+Date: 27/04/2026
+Liver Function Test
+SGOT (AST): 32 U/L
+SGPT (ALT): 28 U/L
+Bilirubin Total: 1.08 mg/dL
+Alkaline Phosphatase: 126 U/L"
+P408,reports/report_408.png,Urine Routine,05/01/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dark Yellow,6.7,1.013,Nil,Nil,3,1,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P408
+Date: 05/01/2026
+Urine Routine & Microscopy
+Color: Dark Yellow
+pH: 6.7
+Specific Gravity: 1.013
+Protein: Nil
+Glucose: Nil
+Pus Cells: 3 /hpf
+RBC: 1 /hpf"
+P409,reports/report_409.png,Coagulation Profile,05/03/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,12.4,0.93,31.7,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P409
+Date: 05/03/2025
+Coagulation Profile
+Prothrombin Time (PT): 12.4 sec
+INR: 0.93
+APTT: 31.7 sec"
+P410,reports/report_410.png,Lipid Profile,11/09/2026,,,,,,,,,,,,,,,198,49,105,56,11,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P410
+Date: 11/09/2026
+Lipid Profile
+Total Cholesterol: 198 mg/dL
+HDL Cholesterol: 49 mg/dL
+LDL Cholesterol: 105 mg/dL
+Triglycerides: 56 mg/dL
+VLDL Cholesterol: 11 mg/dL"
+P411,reports/report_411.png,Prescription,15/02/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dr. Singh,Atorvastatin 10 mg - Once daily at night - 14 days,Amlodipine 10 mg - Once daily - 10 days,,"PRESCRIPTION
+Patient ID: P411
+Date: 15/02/2025
+Prescription
+Doctor: Dr. Singh
+Medicine 1: Atorvastatin 10 mg - Once daily at night - 14 days
+Medicine 2: Amlodipine 10 mg - Once daily - 10 days"
+P412,reports/report_412.png,Cardiac Markers,24/08/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.321,59,15.7,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P412
+Date: 24/08/2025
+Cardiac Markers
+Troponin I: 0.321 ng/mL
+CK-MB: 59 U/L
+CRP: 15.7 mg/L"
+P413,reports/report_413.png,Kidney Function Test,19/07/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,0.7,38,5.6,8,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P413
+Date: 19/07/2026
+Kidney Function Test
+Creatinine: 0.7 mg/dL
+Urea: 38 mg/dL
+Uric Acid: 5.6 mg/dL
+BUN: 8 mg/dL"
+P414,reports/report_414.png,Coagulation Profile,17/09/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,21.5,2.36,39.3,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P414
+Date: 17/09/2025
+Coagulation Profile
+Prothrombin Time (PT): 21.5 sec
+INR: 2.36
+APTT: 39.3 sec"
+P415,reports/report_415.png,HbA1c / Diabetic Panel,03/02/2025,,,,,,,,,,,,,8.5,,,,,,,,,,,,,,,,,,,,,,,,,197,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P415
+Date: 03/02/2025
+HbA1c / Diabetic Panel
+HbA1c: 8.5 %
+Average Blood Glucose: 197 mg/dL"
+P416,reports/report_416.png,Prescription,27/05/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dr. Khan,Azithromycin 250 mg - Once daily - 1 month,,,"PRESCRIPTION
+Patient ID: P416
+Date: 27/05/2025
+Prescription
+Doctor: Dr. Khan
+Medicine 1: Azithromycin 250 mg - Once daily - 1 month"
+P417,reports/report_417.png,Prescription,05/10/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dr. Singh,Pantoprazole 40 mg - Once daily - 3 days,,,"PRESCRIPTION
+Patient ID: P417
+Date: 05/10/2025
+Prescription
+Doctor: Dr. Singh
+Medicine 1: Pantoprazole 40 mg - Once daily - 3 days"
+P418,reports/report_418.png,CBC,18/01/2026,10.1,15551,120330,117,3.74,38.4,104.3,28.5,33.2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P418
+Date: 18/01/2026
+Complete Blood Count
+Hemoglobin: 10.1 g/dL
+WBC: 15551 /uL
+Platelets: 120330 /uL
+Glucose: 117 mg/dL
+RBC: 3.74 million/uL
+Hematocrit: 38.4 %
+MCV: 104.3 fL
+MCH: 28.5 pg
+MCHC: 33.2 g/dL"
+P419,reports/report_419.png,Rapid Test (Malaria/Dengue/Typhoid),08/02/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dengue NS1,Positive,,,,,,,,,"LABORATORY REPORT
+Patient ID: P419
+Date: 08/02/2026
+Rapid Diagnostic Test
+Test: Dengue NS1
+Result: Positive"
+P420,reports/report_420.png,Cardiac Markers,24/12/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.007,3,1.0,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P420
+Date: 24/12/2025
+Cardiac Markers
+Troponin I: 0.007 ng/mL
+CK-MB: 3 U/L
+CRP: 1.0 mg/L"
+P421,reports/report_421.png,Liver Function Test,10/02/2025,,,,,,,,,,,,,,,,,,,,,,,57,105,2.7,222,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P421
+Date: 10/02/2025
+Liver Function Test
+SGOT (AST): 57 U/L
+SGPT (ALT): 105 U/L
+Bilirubin Total: 2.7 mg/dL
+Alkaline Phosphatase: 222 U/L"
+P422,reports/report_422.png,CBC,12/06/2026,14.8,10594,152180,88,4.57,40.4,89.4,29.4,34.3,A+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P422
+Date: 12/06/2026
+Complete Blood Count
+Hemoglobin: 14.8 g/dL
+WBC: 10594 /uL
+Platelets: 152180 /uL
+Glucose: 88 mg/dL
+RBC: 4.57 million/uL
+Hematocrit: 40.4 %
+MCV: 89.4 fL
+MCH: 29.4 pg
+MCHC: 34.3 g/dL
+Blood Group: A+"
+P423,reports/report_423.png,Blood Glucose,24/02/2025,,,,,,,,,,,202,263,7.5,208,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P423
+Date: 24/02/2025
+Blood Glucose Profile
+Fasting Glucose: 202 mg/dL
+Post Meal Glucose: 263 mg/dL
+HbA1c: 7.5 %
+Random Glucose: 208 mg/dL"
+P424,reports/report_424.png,Coagulation Profile,22/10/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,12.9,0.92,33.1,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P424
+Date: 22/10/2026
+Coagulation Profile
+Prothrombin Time (PT): 12.9 sec
+INR: 0.92
+APTT: 33.1 sec"
+P425,reports/report_425.png,HbA1c / Diabetic Panel,04/09/2026,,,,,,,,,,,,,5.1,,,,,,,,,,,,,,,,,,,,,,,,,99,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P425
+Date: 04/09/2026
+HbA1c / Diabetic Panel
+HbA1c: 5.1 %
+Average Blood Glucose: 99 mg/dL"
+P426,reports/report_426.png,Blood Glucose,21/07/2026,,,,,,,,,,,107,194,5.6,148,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P426
+Date: 21/07/2026
+Blood Glucose Profile
+Fasting Glucose: 107 mg/dL
+Post Meal Glucose: 194 mg/dL
+HbA1c: 5.6 %
+Random Glucose: 148 mg/dL"
+P427,reports/report_427.png,CBC,15/05/2025,14.8,4754,160656,71,5.47,42.8,86.8,33.0,35.4,AB-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P427
+Date: 15/05/2025
+Complete Blood Count
+Hemoglobin: 14.8 g/dL
+WBC: 4754 /uL
+Platelets: 160656 /uL
+Glucose: 71 mg/dL
+RBC: 5.47 million/uL
+Hematocrit: 42.8 %
+MCV: 86.8 fL
+MCH: 33.0 pg
+MCHC: 35.4 g/dL
+Blood Group: AB-"
+P428,reports/report_428.png,Vitamin Panel,10/11/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,11.8,145,2.6,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P428
+Date: 10/11/2026
+Vitamin Panel
+Vitamin D (25-OH): 11.8 ng/mL
+Vitamin B12: 145 pg/mL
+Folate: 2.6 ng/mL"
+P429,reports/report_429.png,Vitamin Panel,04/04/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,79.7,414,10.7,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P429
+Date: 04/04/2025
+Vitamin Panel
+Vitamin D (25-OH): 79.7 ng/mL
+Vitamin B12: 414 pg/mL
+Folate: 10.7 ng/mL"
+P430,reports/report_430.png,Iron Studies,06/10/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,94,257,353,,,,,"LABORATORY REPORT
+Patient ID: P430
+Date: 06/10/2026
+Iron Studies
+Serum Iron: 94 ug/dL
+Ferritin: 257 ng/mL
+TIBC: 353 ug/dL"
+P431,reports/report_431.png,Coagulation Profile,20/09/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,15.4,2.35,51.9,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P431
+Date: 20/09/2026
+Coagulation Profile
+Prothrombin Time (PT): 15.4 sec
+INR: 2.35
+APTT: 51.9 sec"
+P432,reports/report_432.png,Iron Studies,26/05/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,147,116,319,,,,,"LABORATORY REPORT
+Patient ID: P432
+Date: 26/05/2026
+Iron Studies
+Serum Iron: 147 ug/dL
+Ferritin: 116 ng/mL
+TIBC: 319 ug/dL"
+P433,reports/report_433.png,Rapid Test (Malaria/Dengue/Typhoid),27/02/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dengue NS1,Negative,,,,,,,,,"LABORATORY REPORT
+Patient ID: P433
+Date: 27/02/2026
+Rapid Diagnostic Test
+Test: Dengue NS1
+Result: Negative"
+P434,reports/report_434.png,Rapid Test (Malaria/Dengue/Typhoid),17/12/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Malaria (MP),Positive,,,,,,,,,"LABORATORY REPORT
+Patient ID: P434
+Date: 17/12/2025
+Rapid Diagnostic Test
+Test: Malaria (MP)
+Result: Positive"
+P435,reports/report_435.png,Prescription,16/01/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dr. Bansal,Cetirizine 10 mg - Once daily at night - 5 days,Atorvastatin 40 mg - Once daily at night - 10 days,Amlodipine 5 mg - Once daily - 10 days,"PRESCRIPTION
+Patient ID: P435
+Date: 16/01/2026
+Prescription
+Doctor: Dr. Bansal
+Medicine 1: Cetirizine 10 mg - Once daily at night - 5 days
+Medicine 2: Atorvastatin 40 mg - Once daily at night - 10 days
+Medicine 3: Amlodipine 5 mg - Once daily - 10 days"
+P436,reports/report_436.png,Lipid Profile,28/05/2025,,,,,,,,,,,,,,,150,59,115,136,27,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P436
+Date: 28/05/2025
+Lipid Profile
+Total Cholesterol: 150 mg/dL
+HDL Cholesterol: 59 mg/dL
+LDL Cholesterol: 115 mg/dL
+Triglycerides: 136 mg/dL
+VLDL Cholesterol: 27 mg/dL"
+P437,reports/report_437.png,Coagulation Profile,17/07/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,19.6,2.0,40.2,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P437
+Date: 17/07/2026
+Coagulation Profile
+Prothrombin Time (PT): 19.6 sec
+INR: 2.0
+APTT: 40.2 sec"
+P438,reports/report_438.png,HbA1c / Diabetic Panel,02/06/2026,,,,,,,,,,,,,5.2,,,,,,,,,,,,,,,,,,,,,,,,,102,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P438
+Date: 02/06/2026
+HbA1c / Diabetic Panel
+HbA1c: 5.2 %
+Average Blood Glucose: 102 mg/dL"
+P439,reports/report_439.png,CBC,18/02/2026,14.4,9074,349930,81,5.21,49.4,84.2,26.1,32.1,A-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P439
+Date: 18/02/2026
+Complete Blood Count
+Hemoglobin: 14.4 g/dL
+WBC: 9074 /uL
+Platelets: 349930 /uL
+Glucose: 81 mg/dL
+RBC: 5.21 million/uL
+Hematocrit: 49.4 %
+MCV: 84.2 fL
+MCH: 26.1 pg
+MCHC: 32.1 g/dL
+Blood Group: A-"
+P440,reports/report_440.png,HbA1c / Diabetic Panel,27/01/2025,,,,,,,,,,,,,5.2,,,,,,,,,,,,,,,,,,,,,,,,,102,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P440
+Date: 27/01/2025
+HbA1c / Diabetic Panel
+HbA1c: 5.2 %
+Average Blood Glucose: 102 mg/dL"
+P441,reports/report_441.png,Iron Studies,09/11/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,133,239,356,,,,,"LABORATORY REPORT
+Patient ID: P441
+Date: 09/11/2026
+Iron Studies
+Serum Iron: 133 ug/dL
+Ferritin: 239 ng/mL
+TIBC: 356 ug/dL"
+P442,reports/report_442.png,Vitamin Panel,07/02/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,65.2,563,3.1,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P442
+Date: 07/02/2026
+Vitamin Panel
+Vitamin D (25-OH): 65.2 ng/mL
+Vitamin B12: 563 pg/mL
+Folate: 3.1 ng/mL"
+P443,reports/report_443.png,Prescription,27/04/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dr. Iyer,Paracetamol 500 mg - Thrice daily - 7 days,Atorvastatin 10 mg - Once daily at night - 1 month,Metformin 1000 mg - Once daily - 7 days,"PRESCRIPTION
+Patient ID: P443
+Date: 27/04/2026
+Prescription
+Doctor: Dr. Iyer
+Medicine 1: Paracetamol 500 mg - Thrice daily - 7 days
+Medicine 2: Atorvastatin 10 mg - Once daily at night - 1 month
+Medicine 3: Metformin 1000 mg - Once daily - 7 days"
+P444,reports/report_444.png,Electrolyte Panel,06/09/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,136,3.8,99,25,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P444
+Date: 06/09/2026
+Electrolyte Panel
+Sodium (Na+): 136 mmol/L
+Potassium (K+): 3.8 mmol/L
+Chloride (Cl-): 99 mmol/L
+Bicarbonate (HCO3-): 25 mmol/L"
+P445,reports/report_445.png,Coagulation Profile,25/08/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,12.2,0.93,29.9,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P445
+Date: 25/08/2025
+Coagulation Profile
+Prothrombin Time (PT): 12.2 sec
+INR: 0.93
+APTT: 29.9 sec"
+P446,reports/report_446.png,Cardiac Markers,22/05/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.011,8,4.2,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P446
+Date: 22/05/2026
+Cardiac Markers
+Troponin I: 0.011 ng/mL
+CK-MB: 8 U/L
+CRP: 4.2 mg/L"
+P447,reports/report_447.png,Electrolyte Panel,06/06/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,143,3.6,100,28,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P447
+Date: 06/06/2026
+Electrolyte Panel
+Sodium (Na+): 143 mmol/L
+Potassium (K+): 3.6 mmol/L
+Chloride (Cl-): 100 mmol/L
+Bicarbonate (HCO3-): 28 mmol/L"
+P448,reports/report_448.png,Urine Routine,06/02/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dark Yellow,7.4,1.013,Nil,Nil,3,0,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P448
+Date: 06/02/2026
+Urine Routine & Microscopy
+Color: Dark Yellow
+pH: 7.4
+Specific Gravity: 1.013
+Protein: Nil
+Glucose: Nil
+Pus Cells: 3 /hpf
+RBC: 0 /hpf"
+P449,reports/report_449.png,Cardiac Markers,18/01/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.023,23,1.0,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P449
+Date: 18/01/2025
+Cardiac Markers
+Troponin I: 0.023 ng/mL
+CK-MB: 23 U/L
+CRP: 1.0 mg/L"
+P450,reports/report_450.png,Lipid Profile,23/05/2026,,,,,,,,,,,,,,,160,40,105,88,18,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P450
+Date: 23/05/2026
+Lipid Profile
+Total Cholesterol: 160 mg/dL
+HDL Cholesterol: 40 mg/dL
+LDL Cholesterol: 105 mg/dL
+Triglycerides: 88 mg/dL
+VLDL Cholesterol: 18 mg/dL"
+P451,reports/report_451.png,Thyroid Profile,24/05/2026,,,,,,,,,,,,,,,,,,,,7.12,0.69,3.7,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P451
+Date: 24/05/2026
+Thyroid Profile
+TSH: 7.12 uIU/mL
+T3: 0.69 ng/mL
+T4: 3.7 ug/dL"
+P452,reports/report_452.png,Blood Glucose,23/05/2025,,,,,,,,,,,149,202,6.6,113,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P452
+Date: 23/05/2025
+Blood Glucose Profile
+Fasting Glucose: 149 mg/dL
+Post Meal Glucose: 202 mg/dL
+HbA1c: 6.6 %
+Random Glucose: 113 mg/dL"
+P453,reports/report_453.png,Rapid Test (Malaria/Dengue/Typhoid),10/05/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dengue NS1,Negative,,,,,,,,,"LABORATORY REPORT
+Patient ID: P453
+Date: 10/05/2026
+Rapid Diagnostic Test
+Test: Dengue NS1
+Result: Negative"
+P454,reports/report_454.png,Iron Studies,21/04/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,48,10,475,,,,,"LABORATORY REPORT
+Patient ID: P454
+Date: 21/04/2025
+Iron Studies
+Serum Iron: 48 ug/dL
+Ferritin: 10 ng/mL
+TIBC: 475 ug/dL"
+P455,reports/report_455.png,Prescription,08/08/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dr. Sharma,Cetirizine 10 mg - Once daily at night - 5 days,Losartan 25 mg - Once daily - 5 days,,"PRESCRIPTION
+Patient ID: P455
+Date: 08/08/2026
+Prescription
+Doctor: Dr. Sharma
+Medicine 1: Cetirizine 10 mg - Once daily at night - 5 days
+Medicine 2: Losartan 25 mg - Once daily - 5 days"
+P456,reports/report_456.png,Iron Studies,17/05/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,144,132,254,,,,,"LABORATORY REPORT
+Patient ID: P456
+Date: 17/05/2025
+Iron Studies
+Serum Iron: 144 ug/dL
+Ferritin: 132 ng/mL
+TIBC: 254 ug/dL"
+P457,reports/report_457.png,Liver Function Test,14/11/2026,,,,,,,,,,,,,,,,,,,,,,,119,50,2.96,237,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P457
+Date: 14/11/2026
+Liver Function Test
+SGOT (AST): 119 U/L
+SGPT (ALT): 50 U/L
+Bilirubin Total: 2.96 mg/dL
+Alkaline Phosphatase: 237 U/L"
+P458,reports/report_458.png,Electrolyte Panel,01/09/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,139,4.2,97,28,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P458
+Date: 01/09/2026
+Electrolyte Panel
+Sodium (Na+): 139 mmol/L
+Potassium (K+): 4.2 mmol/L
+Chloride (Cl-): 97 mmol/L
+Bicarbonate (HCO3-): 28 mmol/L"
+P459,reports/report_459.png,Vitamin Panel,10/06/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,13.9,150,2.3,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P459
+Date: 10/06/2026
+Vitamin Panel
+Vitamin D (25-OH): 13.9 ng/mL
+Vitamin B12: 150 pg/mL
+Folate: 2.3 ng/mL"
+P460,reports/report_460.png,Rapid Test (Malaria/Dengue/Typhoid),01/09/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Malaria (MP),Negative,,,,,,,,,"LABORATORY REPORT
+Patient ID: P460
+Date: 01/09/2026
+Rapid Diagnostic Test
+Test: Malaria (MP)
+Result: Negative"
+P461,reports/report_461.png,Liver Function Test,26/05/2025,,,,,,,,,,,,,,,,,,,,,,,19,7,0.6,91,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P461
+Date: 26/05/2025
+Liver Function Test
+SGOT (AST): 19 U/L
+SGPT (ALT): 7 U/L
+Bilirubin Total: 0.6 mg/dL
+Alkaline Phosphatase: 91 U/L"
+P462,reports/report_462.png,Coagulation Profile,08/07/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,11.7,1.06,32.0,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P462
+Date: 08/07/2026
+Coagulation Profile
+Prothrombin Time (PT): 11.7 sec
+INR: 1.06
+APTT: 32.0 sec"
+P463,reports/report_463.png,Prescription,26/02/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dr. Verma,Amlodipine 10 mg - Once daily - 3 days,Metformin 850 mg - Twice daily - 7 days,Glimepiride 1 mg - Once daily before breakfast - 14 days,"PRESCRIPTION
+Patient ID: P463
+Date: 26/02/2026
+Prescription
+Doctor: Dr. Verma
+Medicine 1: Amlodipine 10 mg - Once daily - 3 days
+Medicine 2: Metformin 850 mg - Twice daily - 7 days
+Medicine 3: Glimepiride 1 mg - Once daily before breakfast - 14 days"
+P464,reports/report_464.png,Blood Glucose,23/08/2025,,,,,,,,,,,128,218,7.3,114,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P464
+Date: 23/08/2025
+Blood Glucose Profile
+Fasting Glucose: 128 mg/dL
+Post Meal Glucose: 218 mg/dL
+HbA1c: 7.3 %
+Random Glucose: 114 mg/dL"
+P465,reports/report_465.png,Rapid Test (Malaria/Dengue/Typhoid),15/06/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Malaria (MP),Negative,,,,,,,,,"LABORATORY REPORT
+Patient ID: P465
+Date: 15/06/2025
+Rapid Diagnostic Test
+Test: Malaria (MP)
+Result: Negative"
+P466,reports/report_466.png,Rapid Test (Malaria/Dengue/Typhoid),11/01/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Malaria (MP),Positive,,,,,,,,,"LABORATORY REPORT
+Patient ID: P466
+Date: 11/01/2026
+Rapid Diagnostic Test
+Test: Malaria (MP)
+Result: Positive"
+P467,reports/report_467.png,Prescription,08/04/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dr. Iyer,Amoxicillin 500 mg - Thrice daily - 14 days,,,"PRESCRIPTION
+Patient ID: P467
+Date: 08/04/2025
+Prescription
+Doctor: Dr. Iyer
+Medicine 1: Amoxicillin 500 mg - Thrice daily - 14 days"
+P468,reports/report_468.png,Iron Studies,10/06/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,27,18,447,,,,,"LABORATORY REPORT
+Patient ID: P468
+Date: 10/06/2026
+Iron Studies
+Serum Iron: 27 ug/dL
+Ferritin: 18 ng/mL
+TIBC: 447 ug/dL"
+P469,reports/report_469.png,HbA1c / Diabetic Panel,07/04/2025,,,,,,,,,,,,,5.2,,,,,,,,,,,,,,,,,,,,,,,,,102,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P469
+Date: 07/04/2025
+HbA1c / Diabetic Panel
+HbA1c: 5.2 %
+Average Blood Glucose: 102 mg/dL"
+P470,reports/report_470.png,Prescription,09/04/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dr. Iyer,Glimepiride 2 mg - Once daily before breakfast - 7 days,Cetirizine 10 mg - Once daily at night - 3 days,Amlodipine 10 mg - Once daily - 3 days,"PRESCRIPTION
+Patient ID: P470
+Date: 09/04/2025
+Prescription
+Doctor: Dr. Iyer
+Medicine 1: Glimepiride 2 mg - Once daily before breakfast - 7 days
+Medicine 2: Cetirizine 10 mg - Once daily at night - 3 days
+Medicine 3: Amlodipine 10 mg - Once daily - 3 days"
+P471,reports/report_471.png,Iron Studies,28/07/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,60,72,302,,,,,"LABORATORY REPORT
+Patient ID: P471
+Date: 28/07/2025
+Iron Studies
+Serum Iron: 60 ug/dL
+Ferritin: 72 ng/mL
+TIBC: 302 ug/dL"
+P472,reports/report_472.png,Electrolyte Panel,24/02/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,133,5.8,95,17,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P472
+Date: 24/02/2026
+Electrolyte Panel
+Sodium (Na+): 133 mmol/L
+Potassium (K+): 5.8 mmol/L
+Chloride (Cl-): 95 mmol/L
+Bicarbonate (HCO3-): 17 mmol/L"
+P473,reports/report_473.png,Iron Studies,02/02/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,90,102,348,,,,,"LABORATORY REPORT
+Patient ID: P473
+Date: 02/02/2026
+Iron Studies
+Serum Iron: 90 ug/dL
+Ferritin: 102 ng/mL
+TIBC: 348 ug/dL"
+P474,reports/report_474.png,Coagulation Profile,24/04/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,13.4,1.12,30.6,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P474
+Date: 24/04/2025
+Coagulation Profile
+Prothrombin Time (PT): 13.4 sec
+INR: 1.12
+APTT: 30.6 sec"
+P475,reports/report_475.png,HbA1c / Diabetic Panel,21/07/2026,,,,,,,,,,,,,5.7,,,,,,,,,,,,,,,,,,,,,,,,,116,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P475
+Date: 21/07/2026
+HbA1c / Diabetic Panel
+HbA1c: 5.7 %
+Average Blood Glucose: 116 mg/dL"
+P476,reports/report_476.png,Iron Studies,02/08/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,152,62,313,,,,,"LABORATORY REPORT
+Patient ID: P476
+Date: 02/08/2026
+Iron Studies
+Serum Iron: 152 ug/dL
+Ferritin: 62 ng/mL
+TIBC: 313 ug/dL"
+P477,reports/report_477.png,Prescription,10/03/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dr. Bansal,Azithromycin 500 mg - Once daily - 1 month,Pantoprazole 40 mg - Once daily - 7 days,,"PRESCRIPTION
+Patient ID: P477
+Date: 10/03/2025
+Prescription
+Doctor: Dr. Bansal
+Medicine 1: Azithromycin 500 mg - Once daily - 1 month
+Medicine 2: Pantoprazole 40 mg - Once daily - 7 days"
+P478,reports/report_478.png,HbA1c / Diabetic Panel,05/09/2026,,,,,,,,,,,,,5.3,,,,,,,,,,,,,,,,,,,,,,,,,105,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P478
+Date: 05/09/2026
+HbA1c / Diabetic Panel
+HbA1c: 5.3 %
+Average Blood Glucose: 105 mg/dL"
+P479,reports/report_479.png,Prescription,22/07/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dr. Iyer,Omeprazole 40 mg - Once daily before breakfast - 3 days,Atorvastatin 10 mg - Once daily at night - 14 days,,"PRESCRIPTION
+Patient ID: P479
+Date: 22/07/2026
+Prescription
+Doctor: Dr. Iyer
+Medicine 1: Omeprazole 40 mg - Once daily before breakfast - 3 days
+Medicine 2: Atorvastatin 10 mg - Once daily at night - 14 days"
+P480,reports/report_480.png,Rapid Test (Malaria/Dengue/Typhoid),08/06/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Typhoid (Widal),Negative,,,,,,,,,"LABORATORY REPORT
+Patient ID: P480
+Date: 08/06/2025
+Rapid Diagnostic Test
+Test: Typhoid (Widal)
+Result: Negative"
+P481,reports/report_481.png,Prescription,14/04/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dr. Iyer,Amlodipine 10 mg - Once daily - 5 days,Omeprazole 20 mg - Once daily before breakfast - 1 month,,"PRESCRIPTION
+Patient ID: P481
+Date: 14/04/2026
+Prescription
+Doctor: Dr. Iyer
+Medicine 1: Amlodipine 10 mg - Once daily - 5 days
+Medicine 2: Omeprazole 20 mg - Once daily before breakfast - 1 month"
+P482,reports/report_482.png,Thyroid Profile,24/01/2025,,,,,,,,,,,,,,,,,,,,9.32,0.72,4.4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P482
+Date: 24/01/2025
+Thyroid Profile
+TSH: 9.32 uIU/mL
+T3: 0.72 ng/mL
+T4: 4.4 ug/dL"
+P483,reports/report_483.png,Iron Studies,25/08/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,105,273,290,,,,,"LABORATORY REPORT
+Patient ID: P483
+Date: 25/08/2025
+Iron Studies
+Serum Iron: 105 ug/dL
+Ferritin: 273 ng/mL
+TIBC: 290 ug/dL"
+P484,reports/report_484.png,CBC,16/02/2025,11.7,3149,108169,214,3.33,38.5,88.3,33.9,31.4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P484
+Date: 16/02/2025
+Complete Blood Count
+Hemoglobin: 11.7 g/dL
+WBC: 3149 /uL
+Platelets: 108169 /uL
+Glucose: 214 mg/dL
+RBC: 3.33 million/uL
+Hematocrit: 38.5 %
+MCV: 88.3 fL
+MCH: 33.9 pg
+MCHC: 31.4 g/dL"
+P485,reports/report_485.png,Urine Routine,14/10/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dark Yellow,7.3,1.024,Trace,+,14,9,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P485
+Date: 14/10/2026
+Urine Routine & Microscopy
+Color: Dark Yellow
+pH: 7.3
+Specific Gravity: 1.024
+Protein: Trace
+Glucose: +
+Pus Cells: 14 /hpf
+RBC: 9 /hpf"
+P486,reports/report_486.png,Rapid Test (Malaria/Dengue/Typhoid),27/12/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dengue NS1,Negative,,,,,,,,,"LABORATORY REPORT
+Patient ID: P486
+Date: 27/12/2025
+Rapid Diagnostic Test
+Test: Dengue NS1
+Result: Negative"
+P487,reports/report_487.png,Lipid Profile,14/05/2025,,,,,,,,,,,,,,,198,52,86,68,14,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P487
+Date: 14/05/2025
+Lipid Profile
+Total Cholesterol: 198 mg/dL
+HDL Cholesterol: 52 mg/dL
+LDL Cholesterol: 86 mg/dL
+Triglycerides: 68 mg/dL
+VLDL Cholesterol: 14 mg/dL"
+P488,reports/report_488.png,Coagulation Profile,11/05/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,12.8,1.16,26.4,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P488
+Date: 11/05/2026
+Coagulation Profile
+Prothrombin Time (PT): 12.8 sec
+INR: 1.16
+APTT: 26.4 sec"
+P489,reports/report_489.png,HbA1c / Diabetic Panel,22/12/2026,,,,,,,,,,,,,5.7,,,,,,,,,,,,,,,,,,,,,,,,,116,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P489
+Date: 22/12/2026
+HbA1c / Diabetic Panel
+HbA1c: 5.7 %
+Average Blood Glucose: 116 mg/dL"
+P490,reports/report_490.png,Lipid Profile,04/01/2025,,,,,,,,,,,,,,,189,59,108,123,25,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P490
+Date: 04/01/2025
+Lipid Profile
+Total Cholesterol: 189 mg/dL
+HDL Cholesterol: 59 mg/dL
+LDL Cholesterol: 108 mg/dL
+Triglycerides: 123 mg/dL
+VLDL Cholesterol: 25 mg/dL"
+P491,reports/report_491.png,Vitamin Panel,17/10/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,13.7,137,2.3,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P491
+Date: 17/10/2026
+Vitamin Panel
+Vitamin D (25-OH): 13.7 ng/mL
+Vitamin B12: 137 pg/mL
+Folate: 2.3 ng/mL"
+P492,reports/report_492.png,Lipid Profile,11/10/2026,,,,,,,,,,,,,,,183,57,95,141,28,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P492
+Date: 11/10/2026
+Lipid Profile
+Total Cholesterol: 183 mg/dL
+HDL Cholesterol: 57 mg/dL
+LDL Cholesterol: 95 mg/dL
+Triglycerides: 141 mg/dL
+VLDL Cholesterol: 28 mg/dL"
+P493,reports/report_493.png,Prescription,27/06/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dr. Kapoor,Amoxicillin 500 mg - Twice daily - 7 days,Amlodipine 5 mg - Once daily - 7 days,Omeprazole 20 mg - Once daily before breakfast - 5 days,"PRESCRIPTION
+Patient ID: P493
+Date: 27/06/2026
+Prescription
+Doctor: Dr. Kapoor
+Medicine 1: Amoxicillin 500 mg - Twice daily - 7 days
+Medicine 2: Amlodipine 5 mg - Once daily - 7 days
+Medicine 3: Omeprazole 20 mg - Once daily before breakfast - 5 days"
+P494,reports/report_494.png,Blood Glucose,18/12/2026,,,,,,,,,,,100,190,5.2,154,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P494
+Date: 18/12/2026
+Blood Glucose Profile
+Fasting Glucose: 100 mg/dL
+Post Meal Glucose: 190 mg/dL
+HbA1c: 5.2 %
+Random Glucose: 154 mg/dL"
+P495,reports/report_495.png,Lipid Profile,09/10/2025,,,,,,,,,,,,,,,276,36,184,200,40,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P495
+Date: 09/10/2025
+Lipid Profile
+Total Cholesterol: 276 mg/dL
+HDL Cholesterol: 36 mg/dL
+LDL Cholesterol: 184 mg/dL
+Triglycerides: 200 mg/dL
+VLDL Cholesterol: 40 mg/dL"
+P496,reports/report_496.png,Cardiac Markers,18/02/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.012,24,2.9,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P496
+Date: 18/02/2025
+Cardiac Markers
+Troponin I: 0.012 ng/mL
+CK-MB: 24 U/L
+CRP: 2.9 mg/L"
+P497,reports/report_497.png,Coagulation Profile,16/02/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,12.6,1.1,28.0,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P497
+Date: 16/02/2025
+Coagulation Profile
+Prothrombin Time (PT): 12.6 sec
+INR: 1.1
+APTT: 28.0 sec"
+P498,reports/report_498.png,Kidney Function Test,13/05/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,2.59,67,8.1,35,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P498
+Date: 13/05/2025
+Kidney Function Test
+Creatinine: 2.59 mg/dL
+Urea: 67 mg/dL
+Uric Acid: 8.1 mg/dL
+BUN: 35 mg/dL"
+P499,reports/report_499.png,Lipid Profile,01/08/2025,,,,,,,,,,,,,,,152,54,97,95,19,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P499
+Date: 01/08/2025
+Lipid Profile
+Total Cholesterol: 152 mg/dL
+HDL Cholesterol: 54 mg/dL
+LDL Cholesterol: 97 mg/dL
+Triglycerides: 95 mg/dL
+VLDL Cholesterol: 19 mg/dL"
+P500,reports/report_500.png,Iron Studies,20/03/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,44,12,430,,,,,"LABORATORY REPORT
+Patient ID: P500
+Date: 20/03/2026
+Iron Studies
+Serum Iron: 44 ug/dL
+Ferritin: 12 ng/mL
+TIBC: 430 ug/dL"
+P501,reports/report_501.png,Kidney Function Test,18/04/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,2.43,58,7.8,39,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P501
+Date: 18/04/2026
+Kidney Function Test
+Creatinine: 2.43 mg/dL
+Urea: 58 mg/dL
+Uric Acid: 7.8 mg/dL
+BUN: 39 mg/dL"
+P502,reports/report_502.png,Coagulation Profile,05/09/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,17.7,2.53,40.8,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P502
+Date: 05/09/2026
+Coagulation Profile
+Prothrombin Time (PT): 17.7 sec
+INR: 2.53
+APTT: 40.8 sec"
+P503,reports/report_503.png,Cardiac Markers,18/10/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.817,64,37.0,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P503
+Date: 18/10/2026
+Cardiac Markers
+Troponin I: 0.817 ng/mL
+CK-MB: 64 U/L
+CRP: 37.0 mg/L"
+P504,reports/report_504.png,Coagulation Profile,25/08/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,12.4,1.03,26.7,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P504
+Date: 25/08/2025
+Coagulation Profile
+Prothrombin Time (PT): 12.4 sec
+INR: 1.03
+APTT: 26.7 sec"
+P505,reports/report_505.png,Coagulation Profile,28/01/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,16.2,2.45,38.6,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P505
+Date: 28/01/2025
+Coagulation Profile
+Prothrombin Time (PT): 16.2 sec
+INR: 2.45
+APTT: 38.6 sec"
+P506,reports/report_506.png,Lipid Profile,20/10/2026,,,,,,,,,,,,,,,145,50,103,116,23,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P506
+Date: 20/10/2026
+Lipid Profile
+Total Cholesterol: 145 mg/dL
+HDL Cholesterol: 50 mg/dL
+LDL Cholesterol: 103 mg/dL
+Triglycerides: 116 mg/dL
+VLDL Cholesterol: 23 mg/dL"
+P507,reports/report_507.png,Vitamin Panel,12/01/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,17.1,144,2.2,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P507
+Date: 12/01/2026
+Vitamin Panel
+Vitamin D (25-OH): 17.1 ng/mL
+Vitamin B12: 144 pg/mL
+Folate: 2.2 ng/mL"
+P508,reports/report_508.png,Vitamin Panel,12/10/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,15.6,179,1.6,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P508
+Date: 12/10/2026
+Vitamin Panel
+Vitamin D (25-OH): 15.6 ng/mL
+Vitamin B12: 179 pg/mL
+Folate: 1.6 ng/mL"
+P509,reports/report_509.png,CBC,26/01/2025,12.6,6741,382679,104,4.77,48.7,100.6,29.7,32.1,AB-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P509
+Date: 26/01/2025
+Complete Blood Count
+Hemoglobin: 12.6 g/dL
+WBC: 6741 /uL
+Platelets: 382679 /uL
+Glucose: 104 mg/dL
+RBC: 4.77 million/uL
+Hematocrit: 48.7 %
+MCV: 100.6 fL
+MCH: 29.7 pg
+MCHC: 32.1 g/dL
+Blood Group: AB-"
+P510,reports/report_510.png,Coagulation Profile,28/01/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,17.9,2.75,45.8,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P510
+Date: 28/01/2026
+Coagulation Profile
+Prothrombin Time (PT): 17.9 sec
+INR: 2.75
+APTT: 45.8 sec"
+P511,reports/report_511.png,Kidney Function Test,05/05/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,0.98,19,5.7,10,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P511
+Date: 05/05/2025
+Kidney Function Test
+Creatinine: 0.98 mg/dL
+Urea: 19 mg/dL
+Uric Acid: 5.7 mg/dL
+BUN: 10 mg/dL"
+P512,reports/report_512.png,HbA1c / Diabetic Panel,10/12/2026,,,,,,,,,,,,,8.0,,,,,,,,,,,,,,,,,,,,,,,,,182,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P512
+Date: 10/12/2026
+HbA1c / Diabetic Panel
+HbA1c: 8.0 %
+Average Blood Glucose: 182 mg/dL"
+P513,reports/report_513.png,CBC,12/10/2025,8.8,2932,144689,133,3.57,38.1,84.1,29.4,33.1,A+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P513
+Date: 12/10/2025
+Complete Blood Count
+Hemoglobin: 8.8 g/dL
+WBC: 2932 /uL
+Platelets: 144689 /uL
+Glucose: 133 mg/dL
+RBC: 3.57 million/uL
+Hematocrit: 38.1 %
+MCV: 84.1 fL
+MCH: 29.4 pg
+MCHC: 33.1 g/dL
+Blood Group: A+"
+P514,reports/report_514.png,Thyroid Profile,02/09/2026,,,,,,,,,,,,,,,,,,,,3.73,1.75,6.5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P514
+Date: 02/09/2026
+Thyroid Profile
+TSH: 3.73 uIU/mL
+T3: 1.75 ng/mL
+T4: 6.5 ug/dL"
+P515,reports/report_515.png,Prescription,15/06/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dr. Joshi,Cetirizine 10 mg - Once daily at night - 14 days,Levothyroxine 50 mcg - Once daily on empty stomach - 7 days,,"PRESCRIPTION
+Patient ID: P515
+Date: 15/06/2026
+Prescription
+Doctor: Dr. Joshi
+Medicine 1: Cetirizine 10 mg - Once daily at night - 14 days
+Medicine 2: Levothyroxine 50 mcg - Once daily on empty stomach - 7 days"
+P516,reports/report_516.png,Cardiac Markers,03/04/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.008,9,4.9,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P516
+Date: 03/04/2025
+Cardiac Markers
+Troponin I: 0.008 ng/mL
+CK-MB: 9 U/L
+CRP: 4.9 mg/L"
+P517,reports/report_517.png,Iron Studies,27/05/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,126,120,325,,,,,"LABORATORY REPORT
+Patient ID: P517
+Date: 27/05/2025
+Iron Studies
+Serum Iron: 126 ug/dL
+Ferritin: 120 ng/mL
+TIBC: 325 ug/dL"
+P518,reports/report_518.png,Prescription,26/03/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dr. Bansal,Losartan 50 mg - Once daily - 14 days,,,"PRESCRIPTION
+Patient ID: P518
+Date: 26/03/2026
+Prescription
+Doctor: Dr. Bansal
+Medicine 1: Losartan 50 mg - Once daily - 14 days"
+P519,reports/report_519.png,Prescription,06/08/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dr. Sharma,Losartan 50 mg - Once daily - 10 days,Amlodipine 5 mg - Once daily - 7 days,,"PRESCRIPTION
+Patient ID: P519
+Date: 06/08/2025
+Prescription
+Doctor: Dr. Sharma
+Medicine 1: Losartan 50 mg - Once daily - 10 days
+Medicine 2: Amlodipine 5 mg - Once daily - 7 days"
+P520,reports/report_520.png,CBC,22/01/2025,16.1,10329,351346,88,5.31,48.9,97.0,30.7,32.5,A-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P520
+Date: 22/01/2025
+Complete Blood Count
+Hemoglobin: 16.1 g/dL
+WBC: 10329 /uL
+Platelets: 351346 /uL
+Glucose: 88 mg/dL
+RBC: 5.31 million/uL
+Hematocrit: 48.9 %
+MCV: 97.0 fL
+MCH: 30.7 pg
+MCHC: 32.5 g/dL
+Blood Group: A-"
+P521,reports/report_521.png,Thyroid Profile,19/08/2026,,,,,,,,,,,,,,,,,,,,10.58,0.74,3.8,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P521
+Date: 19/08/2026
+Thyroid Profile
+TSH: 10.58 uIU/mL
+T3: 0.74 ng/mL
+T4: 3.8 ug/dL"
+P522,reports/report_522.png,CBC,04/08/2025,15.5,7346,237647,112,5.21,47.3,100.0,27.3,34.1,B+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P522
+Date: 04/08/2025
+Complete Blood Count
+Hemoglobin: 15.5 g/dL
+WBC: 7346 /uL
+Platelets: 237647 /uL
+Glucose: 112 mg/dL
+RBC: 5.21 million/uL
+Hematocrit: 47.3 %
+MCV: 100.0 fL
+MCH: 27.3 pg
+MCHC: 34.1 g/dL
+Blood Group: B+"
+P523,reports/report_523.png,Kidney Function Test,12/03/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,0.78,25,5.1,10,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P523
+Date: 12/03/2026
+Kidney Function Test
+Creatinine: 0.78 mg/dL
+Urea: 25 mg/dL
+Uric Acid: 5.1 mg/dL
+BUN: 10 mg/dL"
+P524,reports/report_524.png,Cardiac Markers,15/01/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.03,16,1.8,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P524
+Date: 15/01/2025
+Cardiac Markers
+Troponin I: 0.03 ng/mL
+CK-MB: 16 U/L
+CRP: 1.8 mg/L"
+P525,reports/report_525.png,Coagulation Profile,27/12/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,13.2,1.18,33.0,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P525
+Date: 27/12/2025
+Coagulation Profile
+Prothrombin Time (PT): 13.2 sec
+INR: 1.18
+APTT: 33.0 sec"
+P526,reports/report_526.png,Lipid Profile,21/10/2026,,,,,,,,,,,,,,,158,66,128,141,28,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P526
+Date: 21/10/2026
+Lipid Profile
+Total Cholesterol: 158 mg/dL
+HDL Cholesterol: 66 mg/dL
+LDL Cholesterol: 128 mg/dL
+Triglycerides: 141 mg/dL
+VLDL Cholesterol: 28 mg/dL"
+P527,reports/report_527.png,CBC,25/03/2026,13.2,5084,218441,91,5.34,43.7,91.2,28.5,32.5,O+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P527
+Date: 25/03/2026
+Complete Blood Count
+Hemoglobin: 13.2 g/dL
+WBC: 5084 /uL
+Platelets: 218441 /uL
+Glucose: 91 mg/dL
+RBC: 5.34 million/uL
+Hematocrit: 43.7 %
+MCV: 91.2 fL
+MCH: 28.5 pg
+MCHC: 32.5 g/dL
+Blood Group: O+"
+P528,reports/report_528.png,Liver Function Test,28/03/2026,,,,,,,,,,,,,,,,,,,,,,,30,14,0.52,117,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P528
+Date: 28/03/2026
+Liver Function Test
+SGOT (AST): 30 U/L
+SGPT (ALT): 14 U/L
+Bilirubin Total: 0.52 mg/dL
+Alkaline Phosphatase: 117 U/L"
+P529,reports/report_529.png,Coagulation Profile,22/08/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,11.4,1.04,28.5,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P529
+Date: 22/08/2026
+Coagulation Profile
+Prothrombin Time (PT): 11.4 sec
+INR: 1.04
+APTT: 28.5 sec"
+P530,reports/report_530.png,Rapid Test (Malaria/Dengue/Typhoid),27/10/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Malaria (MP),Positive,,,,,,,,,"LABORATORY REPORT
+Patient ID: P530
+Date: 27/10/2025
+Rapid Diagnostic Test
+Test: Malaria (MP)
+Result: Positive"
+P531,reports/report_531.png,Cardiac Markers,14/10/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.644,79,15.4,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P531
+Date: 14/10/2026
+Cardiac Markers
+Troponin I: 0.644 ng/mL
+CK-MB: 79 U/L
+CRP: 15.4 mg/L"
+P532,reports/report_532.png,CBC,17/05/2026,12.8,5792,281929,99,4.68,47.1,83.1,31.4,33.0,B-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P532
+Date: 17/05/2026
+Complete Blood Count
+Hemoglobin: 12.8 g/dL
+WBC: 5792 /uL
+Platelets: 281929 /uL
+Glucose: 99 mg/dL
+RBC: 4.68 million/uL
+Hematocrit: 47.1 %
+MCV: 83.1 fL
+MCH: 31.4 pg
+MCHC: 33.0 g/dL
+Blood Group: B-"
+P533,reports/report_533.png,Liver Function Test,07/02/2025,,,,,,,,,,,,,,,,,,,,,,,30,28,0.82,123,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P533
+Date: 07/02/2025
+Liver Function Test
+SGOT (AST): 30 U/L
+SGPT (ALT): 28 U/L
+Bilirubin Total: 0.82 mg/dL
+Alkaline Phosphatase: 123 U/L"
+P534,reports/report_534.png,Prescription,02/03/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dr. Joshi,Levothyroxine 50 mcg - Once daily on empty stomach - 14 days,,,"PRESCRIPTION
+Patient ID: P534
+Date: 02/03/2025
+Prescription
+Doctor: Dr. Joshi
+Medicine 1: Levothyroxine 50 mcg - Once daily on empty stomach - 14 days"
+P535,reports/report_535.png,HbA1c / Diabetic Panel,13/06/2026,,,,,,,,,,,,,5.2,,,,,,,,,,,,,,,,,,,,,,,,,102,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P535
+Date: 13/06/2026
+HbA1c / Diabetic Panel
+HbA1c: 5.2 %
+Average Blood Glucose: 102 mg/dL"
+P536,reports/report_536.png,Kidney Function Test,10/08/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,2.34,72,8.8,26,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P536
+Date: 10/08/2025
+Kidney Function Test
+Creatinine: 2.34 mg/dL
+Urea: 72 mg/dL
+Uric Acid: 8.8 mg/dL
+BUN: 26 mg/dL"
+P537,reports/report_537.png,Blood Glucose,17/08/2026,,,,,,,,,,,74,122,5.7,105,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P537
+Date: 17/08/2026
+Blood Glucose Profile
+Fasting Glucose: 74 mg/dL
+Post Meal Glucose: 122 mg/dL
+HbA1c: 5.7 %
+Random Glucose: 105 mg/dL"
+P538,reports/report_538.png,Lipid Profile,28/10/2025,,,,,,,,,,,,,,,186,46,105,68,14,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P538
+Date: 28/10/2025
+Lipid Profile
+Total Cholesterol: 186 mg/dL
+HDL Cholesterol: 46 mg/dL
+LDL Cholesterol: 105 mg/dL
+Triglycerides: 68 mg/dL
+VLDL Cholesterol: 14 mg/dL"
+P539,reports/report_539.png,HbA1c / Diabetic Panel,16/07/2026,,,,,,,,,,,,,8.5,,,,,,,,,,,,,,,,,,,,,,,,,197,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P539
+Date: 16/07/2026
+HbA1c / Diabetic Panel
+HbA1c: 8.5 %
+Average Blood Glucose: 197 mg/dL"
+P540,reports/report_540.png,Urine Routine,11/11/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dark Yellow,5.6,1.017,Nil,+,15,4,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P540
+Date: 11/11/2025
+Urine Routine & Microscopy
+Color: Dark Yellow
+pH: 5.6
+Specific Gravity: 1.017
+Protein: Nil
+Glucose: +
+Pus Cells: 15 /hpf
+RBC: 4 /hpf"
+P541,reports/report_541.png,Electrolyte Panel,03/11/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,142,4.5,100,22,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P541
+Date: 03/11/2025
+Electrolyte Panel
+Sodium (Na+): 142 mmol/L
+Potassium (K+): 4.5 mmol/L
+Chloride (Cl-): 100 mmol/L
+Bicarbonate (HCO3-): 22 mmol/L"
+P542,reports/report_542.png,Coagulation Profile,11/04/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,11.5,1.01,29.7,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P542
+Date: 11/04/2025
+Coagulation Profile
+Prothrombin Time (PT): 11.5 sec
+INR: 1.01
+APTT: 29.7 sec"
+P543,reports/report_543.png,HbA1c / Diabetic Panel,18/07/2026,,,,,,,,,,,,,5.6,,,,,,,,,,,,,,,,,,,,,,,,,114,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P543
+Date: 18/07/2026
+HbA1c / Diabetic Panel
+HbA1c: 5.6 %
+Average Blood Glucose: 114 mg/dL"
+P544,reports/report_544.png,Blood Glucose,02/01/2026,,,,,,,,,,,82,137,5.7,170,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P544
+Date: 02/01/2026
+Blood Glucose Profile
+Fasting Glucose: 82 mg/dL
+Post Meal Glucose: 137 mg/dL
+HbA1c: 5.7 %
+Random Glucose: 170 mg/dL"
+P545,reports/report_545.png,Kidney Function Test,03/03/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,0.63,12,6.2,10,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P545
+Date: 03/03/2026
+Kidney Function Test
+Creatinine: 0.63 mg/dL
+Urea: 12 mg/dL
+Uric Acid: 6.2 mg/dL
+BUN: 10 mg/dL"
+P546,reports/report_546.png,Lipid Profile,11/08/2025,,,,,,,,,,,,,,,198,54,101,57,11,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P546
+Date: 11/08/2025
+Lipid Profile
+Total Cholesterol: 198 mg/dL
+HDL Cholesterol: 54 mg/dL
+LDL Cholesterol: 101 mg/dL
+Triglycerides: 57 mg/dL
+VLDL Cholesterol: 11 mg/dL"
+P547,reports/report_547.png,HbA1c / Diabetic Panel,09/01/2026,,,,,,,,,,,,,5.9,,,,,,,,,,,,,,,,,,,,,,,,,122,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P547
+Date: 09/01/2026
+HbA1c / Diabetic Panel
+HbA1c: 5.9 %
+Average Blood Glucose: 122 mg/dL"
+P548,reports/report_548.png,Lipid Profile,17/03/2026,,,,,,,,,,,,,,,149,46,127,81,16,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P548
+Date: 17/03/2026
+Lipid Profile
+Total Cholesterol: 149 mg/dL
+HDL Cholesterol: 46 mg/dL
+LDL Cholesterol: 127 mg/dL
+Triglycerides: 81 mg/dL
+VLDL Cholesterol: 16 mg/dL"
+P549,reports/report_549.png,Thyroid Profile,03/03/2025,,,,,,,,,,,,,,,,,,,,4.23,0.89,6.9,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P549
+Date: 03/03/2025
+Thyroid Profile
+TSH: 4.23 uIU/mL
+T3: 0.89 ng/mL
+T4: 6.9 ug/dL"
+P550,reports/report_550.png,Liver Function Test,12/08/2026,,,,,,,,,,,,,,,,,,,,,,,40,30,0.44,107,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P550
+Date: 12/08/2026
+Liver Function Test
+SGOT (AST): 40 U/L
+SGPT (ALT): 30 U/L
+Bilirubin Total: 0.44 mg/dL
+Alkaline Phosphatase: 107 U/L"
+P551,reports/report_551.png,CBC,21/07/2026,12.1,7749,255234,86,4.48,40.5,79.3,27.8,35.5,O-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P551
+Date: 21/07/2026
+Complete Blood Count
+Hemoglobin: 12.1 g/dL
+WBC: 7749 /uL
+Platelets: 255234 /uL
+Glucose: 86 mg/dL
+RBC: 4.48 million/uL
+Hematocrit: 40.5 %
+MCV: 79.3 fL
+MCH: 27.8 pg
+MCHC: 35.5 g/dL
+Blood Group: O-"
+P552,reports/report_552.png,Prescription,14/11/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dr. Verma,Losartan 50 mg - Once daily - 10 days,Omeprazole 40 mg - Once daily before breakfast - 1 month,Levothyroxine 50 mcg - Once daily on empty stomach - 10 days,"PRESCRIPTION
+Patient ID: P552
+Date: 14/11/2025
+Prescription
+Doctor: Dr. Verma
+Medicine 1: Losartan 50 mg - Once daily - 10 days
+Medicine 2: Omeprazole 40 mg - Once daily before breakfast - 1 month
+Medicine 3: Levothyroxine 50 mcg - Once daily on empty stomach - 10 days"
+P553,reports/report_553.png,Lipid Profile,04/07/2025,,,,,,,,,,,,,,,152,63,117,147,29,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P553
+Date: 04/07/2025
+Lipid Profile
+Total Cholesterol: 152 mg/dL
+HDL Cholesterol: 63 mg/dL
+LDL Cholesterol: 117 mg/dL
+Triglycerides: 147 mg/dL
+VLDL Cholesterol: 29 mg/dL"
+P554,reports/report_554.png,Urine Routine,15/05/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Pale Yellow,7.0,1.016,Trace,+,6,3,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P554
+Date: 15/05/2026
+Urine Routine & Microscopy
+Color: Pale Yellow
+pH: 7.0
+Specific Gravity: 1.016
+Protein: Trace
+Glucose: +
+Pus Cells: 6 /hpf
+RBC: 3 /hpf"
+P555,reports/report_555.png,Liver Function Test,16/03/2025,,,,,,,,,,,,,,,,,,,,,,,34,7,0.39,120,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P555
+Date: 16/03/2025
+Liver Function Test
+SGOT (AST): 34 U/L
+SGPT (ALT): 7 U/L
+Bilirubin Total: 0.39 mg/dL
+Alkaline Phosphatase: 120 U/L"
+P556,reports/report_556.png,Coagulation Profile,16/03/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,12.0,1.04,29.3,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P556
+Date: 16/03/2026
+Coagulation Profile
+Prothrombin Time (PT): 12.0 sec
+INR: 1.04
+APTT: 29.3 sec"
+P557,reports/report_557.png,HbA1c / Diabetic Panel,08/08/2026,,,,,,,,,,,,,7.1,,,,,,,,,,,,,,,,,,,,,,,,,157,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P557
+Date: 08/08/2026
+HbA1c / Diabetic Panel
+HbA1c: 7.1 %
+Average Blood Glucose: 157 mg/dL"
+P558,reports/report_558.png,Lipid Profile,16/08/2025,,,,,,,,,,,,,,,233,30,191,288,58,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P558
+Date: 16/08/2025
+Lipid Profile
+Total Cholesterol: 233 mg/dL
+HDL Cholesterol: 30 mg/dL
+LDL Cholesterol: 191 mg/dL
+Triglycerides: 288 mg/dL
+VLDL Cholesterol: 58 mg/dL"
+P559,reports/report_559.png,Cardiac Markers,09/02/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.337,61,29.4,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P559
+Date: 09/02/2025
+Cardiac Markers
+Troponin I: 0.337 ng/mL
+CK-MB: 61 U/L
+CRP: 29.4 mg/L"
+P560,reports/report_560.png,Liver Function Test,07/06/2026,,,,,,,,,,,,,,,,,,,,,,,23,39,0.88,60,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P560
+Date: 07/06/2026
+Liver Function Test
+SGOT (AST): 23 U/L
+SGPT (ALT): 39 U/L
+Bilirubin Total: 0.88 mg/dL
+Alkaline Phosphatase: 60 U/L"
+P561,reports/report_561.png,CBC,18/01/2025,12.4,9411,187629,93,5.83,40.4,78.2,31.7,32.4,A+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P561
+Date: 18/01/2025
+Complete Blood Count
+Hemoglobin: 12.4 g/dL
+WBC: 9411 /uL
+Platelets: 187629 /uL
+Glucose: 93 mg/dL
+RBC: 5.83 million/uL
+Hematocrit: 40.4 %
+MCV: 78.2 fL
+MCH: 31.7 pg
+MCHC: 32.4 g/dL
+Blood Group: A+"
+P562,reports/report_562.png,Vitamin Panel,05/09/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,49.4,348,4.7,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P562
+Date: 05/09/2025
+Vitamin Panel
+Vitamin D (25-OH): 49.4 ng/mL
+Vitamin B12: 348 pg/mL
+Folate: 4.7 ng/mL"
+P563,reports/report_563.png,Kidney Function Test,05/07/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,1.1,22,6.0,18,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P563
+Date: 05/07/2025
+Kidney Function Test
+Creatinine: 1.1 mg/dL
+Urea: 22 mg/dL
+Uric Acid: 6.0 mg/dL
+BUN: 18 mg/dL"
+P564,reports/report_564.png,Prescription,08/02/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dr. Iyer,Levothyroxine 25 mcg - Once daily on empty stomach - 5 days,Cetirizine 10 mg - Once daily at night - 5 days,,"PRESCRIPTION
+Patient ID: P564
+Date: 08/02/2025
+Prescription
+Doctor: Dr. Iyer
+Medicine 1: Levothyroxine 25 mcg - Once daily on empty stomach - 5 days
+Medicine 2: Cetirizine 10 mg - Once daily at night - 5 days"
+P565,reports/report_565.png,CBC,13/02/2026,14.2,7049,197877,93,5.2,44.2,91.4,28.6,35.0,A-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P565
+Date: 13/02/2026
+Complete Blood Count
+Hemoglobin: 14.2 g/dL
+WBC: 7049 /uL
+Platelets: 197877 /uL
+Glucose: 93 mg/dL
+RBC: 5.2 million/uL
+Hematocrit: 44.2 %
+MCV: 91.4 fL
+MCH: 28.6 pg
+MCHC: 35.0 g/dL
+Blood Group: A-"
+P566,reports/report_566.png,Rapid Test (Malaria/Dengue/Typhoid),11/08/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dengue NS1,Negative,,,,,,,,,"LABORATORY REPORT
+Patient ID: P566
+Date: 11/08/2026
+Rapid Diagnostic Test
+Test: Dengue NS1
+Result: Negative"
+P567,reports/report_567.png,Cardiac Markers,24/02/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.011,6,1.0,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P567
+Date: 24/02/2025
+Cardiac Markers
+Troponin I: 0.011 ng/mL
+CK-MB: 6 U/L
+CRP: 1.0 mg/L"
+P568,reports/report_568.png,Cardiac Markers,13/03/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.023,10,3.2,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P568
+Date: 13/03/2026
+Cardiac Markers
+Troponin I: 0.023 ng/mL
+CK-MB: 10 U/L
+CRP: 3.2 mg/L"
+P569,reports/report_569.png,HbA1c / Diabetic Panel,20/06/2025,,,,,,,,,,,,,8.9,,,,,,,,,,,,,,,,,,,,,,,,,208,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P569
+Date: 20/06/2025
+HbA1c / Diabetic Panel
+HbA1c: 8.9 %
+Average Blood Glucose: 208 mg/dL"
+P570,reports/report_570.png,Prescription,16/08/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dr. Mehta,Azithromycin 500 mg - Once daily - 3 days,Paracetamol 650 mg - As needed - 3 days,Cetirizine 10 mg - Once daily at night - 7 days,"PRESCRIPTION
+Patient ID: P570
+Date: 16/08/2026
+Prescription
+Doctor: Dr. Mehta
+Medicine 1: Azithromycin 500 mg - Once daily - 3 days
+Medicine 2: Paracetamol 650 mg - As needed - 3 days
+Medicine 3: Cetirizine 10 mg - Once daily at night - 7 days"
+P571,reports/report_571.png,Kidney Function Test,28/05/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,1.49,85,7.4,33,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P571
+Date: 28/05/2026
+Kidney Function Test
+Creatinine: 1.49 mg/dL
+Urea: 85 mg/dL
+Uric Acid: 7.4 mg/dL
+BUN: 33 mg/dL"
+P572,reports/report_572.png,Cardiac Markers,15/04/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.64,83,33.5,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P572
+Date: 15/04/2026
+Cardiac Markers
+Troponin I: 0.64 ng/mL
+CK-MB: 83 U/L
+CRP: 33.5 mg/L"
+P573,reports/report_573.png,Liver Function Test,27/03/2025,,,,,,,,,,,,,,,,,,,,,,,112,50,2.85,291,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P573
+Date: 27/03/2025
+Liver Function Test
+SGOT (AST): 112 U/L
+SGPT (ALT): 50 U/L
+Bilirubin Total: 2.85 mg/dL
+Alkaline Phosphatase: 291 U/L"
+P574,reports/report_574.png,Thyroid Profile,07/04/2025,,,,,,,,,,,,,,,,,,,,9.56,0.59,4.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P574
+Date: 07/04/2025
+Thyroid Profile
+TSH: 9.56 uIU/mL
+T3: 0.59 ng/mL
+T4: 4.0 ug/dL"
+P575,reports/report_575.png,HbA1c / Diabetic Panel,21/05/2026,,,,,,,,,,,,,5.9,,,,,,,,,,,,,,,,,,,,,,,,,122,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P575
+Date: 21/05/2026
+HbA1c / Diabetic Panel
+HbA1c: 5.9 %
+Average Blood Glucose: 122 mg/dL"
+P576,reports/report_576.png,Vitamin Panel,16/09/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,31.1,379,14.6,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P576
+Date: 16/09/2026
+Vitamin Panel
+Vitamin D (25-OH): 31.1 ng/mL
+Vitamin B12: 379 pg/mL
+Folate: 14.6 ng/mL"
+P577,reports/report_577.png,Electrolyte Panel,22/05/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,129,5.9,96,19,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P577
+Date: 22/05/2025
+Electrolyte Panel
+Sodium (Na+): 129 mmol/L
+Potassium (K+): 5.9 mmol/L
+Chloride (Cl-): 96 mmol/L
+Bicarbonate (HCO3-): 19 mmol/L"
+P578,reports/report_578.png,Lipid Profile,23/04/2026,,,,,,,,,,,,,,,167,54,120,84,17,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P578
+Date: 23/04/2026
+Lipid Profile
+Total Cholesterol: 167 mg/dL
+HDL Cholesterol: 54 mg/dL
+LDL Cholesterol: 120 mg/dL
+Triglycerides: 84 mg/dL
+VLDL Cholesterol: 17 mg/dL"
+P579,reports/report_579.png,Liver Function Test,02/07/2025,,,,,,,,,,,,,,,,,,,,,,,12,32,0.45,103,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P579
+Date: 02/07/2025
+Liver Function Test
+SGOT (AST): 12 U/L
+SGPT (ALT): 32 U/L
+Bilirubin Total: 0.45 mg/dL
+Alkaline Phosphatase: 103 U/L"
+P580,reports/report_580.png,Coagulation Profile,26/12/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,12.2,0.91,28.6,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P580
+Date: 26/12/2025
+Coagulation Profile
+Prothrombin Time (PT): 12.2 sec
+INR: 0.91
+APTT: 28.6 sec"
+P581,reports/report_581.png,Lipid Profile,11/07/2026,,,,,,,,,,,,,,,172,51,84,130,26,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P581
+Date: 11/07/2026
+Lipid Profile
+Total Cholesterol: 172 mg/dL
+HDL Cholesterol: 51 mg/dL
+LDL Cholesterol: 84 mg/dL
+Triglycerides: 130 mg/dL
+VLDL Cholesterol: 26 mg/dL"
+P582,reports/report_582.png,Kidney Function Test,27/12/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,0.68,40,5.6,12,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P582
+Date: 27/12/2026
+Kidney Function Test
+Creatinine: 0.68 mg/dL
+Urea: 40 mg/dL
+Uric Acid: 5.6 mg/dL
+BUN: 12 mg/dL"
+P583,reports/report_583.png,Thyroid Profile,21/08/2026,,,,,,,,,,,,,,,,,,,,9.06,0.66,3.7,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P583
+Date: 21/08/2026
+Thyroid Profile
+TSH: 9.06 uIU/mL
+T3: 0.66 ng/mL
+T4: 3.7 ug/dL"
+P584,reports/report_584.png,Blood Glucose,02/03/2025,,,,,,,,,,,85,136,4.8,217,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P584
+Date: 02/03/2025
+Blood Glucose Profile
+Fasting Glucose: 85 mg/dL
+Post Meal Glucose: 136 mg/dL
+HbA1c: 4.8 %
+Random Glucose: 217 mg/dL"
+P585,reports/report_585.png,Blood Glucose,27/02/2026,,,,,,,,,,,110,166,5.3,199,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P585
+Date: 27/02/2026
+Blood Glucose Profile
+Fasting Glucose: 110 mg/dL
+Post Meal Glucose: 166 mg/dL
+HbA1c: 5.3 %
+Random Glucose: 199 mg/dL"
+P586,reports/report_586.png,Urine Routine,01/04/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Straw Colored,5.0,1.028,Nil,Nil,2,2,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P586
+Date: 01/04/2026
+Urine Routine & Microscopy
+Color: Straw Colored
+pH: 5.0
+Specific Gravity: 1.028
+Protein: Nil
+Glucose: Nil
+Pus Cells: 2 /hpf
+RBC: 2 /hpf"
+P587,reports/report_587.png,Coagulation Profile,03/11/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,20.2,2.18,46.4,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P587
+Date: 03/11/2025
+Coagulation Profile
+Prothrombin Time (PT): 20.2 sec
+INR: 2.18
+APTT: 46.4 sec"
+P588,reports/report_588.png,Kidney Function Test,25/09/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,0.78,35,6.1,10,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P588
+Date: 25/09/2025
+Kidney Function Test
+Creatinine: 0.78 mg/dL
+Urea: 35 mg/dL
+Uric Acid: 6.1 mg/dL
+BUN: 10 mg/dL"
+P589,reports/report_589.png,Prescription,24/10/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dr. Kapoor,Losartan 50 mg - Once daily - 10 days,,,"PRESCRIPTION
+Patient ID: P589
+Date: 24/10/2026
+Prescription
+Doctor: Dr. Kapoor
+Medicine 1: Losartan 50 mg - Once daily - 10 days"
+P590,reports/report_590.png,Urine Routine,19/06/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dark Yellow,5.1,1.021,Nil,Nil,2,2,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P590
+Date: 19/06/2025
+Urine Routine & Microscopy
+Color: Dark Yellow
+pH: 5.1
+Specific Gravity: 1.021
+Protein: Nil
+Glucose: Nil
+Pus Cells: 2 /hpf
+RBC: 2 /hpf"
+P591,reports/report_591.png,Blood Glucose,28/07/2025,,,,,,,,,,,110,182,5.8,171,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P591
+Date: 28/07/2025
+Blood Glucose Profile
+Fasting Glucose: 110 mg/dL
+Post Meal Glucose: 182 mg/dL
+HbA1c: 5.8 %
+Random Glucose: 171 mg/dL"
+P592,reports/report_592.png,Coagulation Profile,17/08/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,18.7,2.43,38.7,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P592
+Date: 17/08/2025
+Coagulation Profile
+Prothrombin Time (PT): 18.7 sec
+INR: 2.43
+APTT: 38.7 sec"
+P593,reports/report_593.png,Lipid Profile,05/06/2025,,,,,,,,,,,,,,,142,48,69,74,15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P593
+Date: 05/06/2025
+Lipid Profile
+Total Cholesterol: 142 mg/dL
+HDL Cholesterol: 48 mg/dL
+LDL Cholesterol: 69 mg/dL
+Triglycerides: 74 mg/dL
+VLDL Cholesterol: 15 mg/dL"
+P594,reports/report_594.png,Urine Routine,22/12/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dark Yellow,5.9,1.024,+,+,13,8,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P594
+Date: 22/12/2026
+Urine Routine & Microscopy
+Color: Dark Yellow
+pH: 5.9
+Specific Gravity: 1.024
+Protein: +
+Glucose: +
+Pus Cells: 13 /hpf
+RBC: 8 /hpf"
+P595,reports/report_595.png,CBC,11/05/2025,9.1,9172,105259,230,3.76,34.2,89.8,31.1,34.9,O-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P595
+Date: 11/05/2025
+Complete Blood Count
+Hemoglobin: 9.1 g/dL
+WBC: 9172 /uL
+Platelets: 105259 /uL
+Glucose: 230 mg/dL
+RBC: 3.76 million/uL
+Hematocrit: 34.2 %
+MCV: 89.8 fL
+MCH: 31.1 pg
+MCHC: 34.9 g/dL
+Blood Group: O-"
+P596,reports/report_596.png,Prescription,12/08/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dr. Rao,Atorvastatin 10 mg - Once daily at night - 5 days,Azithromycin 250 mg - Once daily - 5 days,Levothyroxine 25 mcg - Once daily on empty stomach - 3 days,"PRESCRIPTION
+Patient ID: P596
+Date: 12/08/2026
+Prescription
+Doctor: Dr. Rao
+Medicine 1: Atorvastatin 10 mg - Once daily at night - 5 days
+Medicine 2: Azithromycin 250 mg - Once daily - 5 days
+Medicine 3: Levothyroxine 25 mcg - Once daily on empty stomach - 3 days"
+P597,reports/report_597.png,Iron Studies,27/07/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,141,155,328,,,,,"LABORATORY REPORT
+Patient ID: P597
+Date: 27/07/2026
+Iron Studies
+Serum Iron: 141 ug/dL
+Ferritin: 155 ng/mL
+TIBC: 328 ug/dL"
+P598,reports/report_598.png,Coagulation Profile,19/05/2025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,12.6,1.17,28.9,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P598
+Date: 19/05/2025
+Coagulation Profile
+Prothrombin Time (PT): 12.6 sec
+INR: 1.17
+APTT: 28.9 sec"
+P599,reports/report_599.png,Blood Glucose,11/09/2025,,,,,,,,,,,91,158,5.3,134,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P599
+Date: 11/09/2025
+Blood Glucose Profile
+Fasting Glucose: 91 mg/dL
+Post Meal Glucose: 158 mg/dL
+HbA1c: 5.3 %
+Random Glucose: 134 mg/dL"
+P600,reports/report_600.png,Cardiac Markers,26/03/2026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.008,18,0.7,,,,,,,,,,,"LABORATORY REPORT
+Patient ID: P600
+Date: 26/03/2026
+Cardiac Markers
+Troponin I: 0.008 ng/mL
+CK-MB: 18 U/L
+CRP: 0.7 mg/L"
